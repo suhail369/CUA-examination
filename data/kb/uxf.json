@@ -1,0 +1,893 @@
+{
+  "module": "UXF",
+  "title": "User Experience Foundations",
+  "summary": "UXF covers the human science behind UX design: how people see, think, remember and move (the VIMM model), how users differ, and how to read research critically. Each topic ends with design relevance - concrete rules, thresholds and named laws that justify design decisions. It also frames UX as usability plus persuasion (PET) with measurable business value.",
+  "sections": [
+    {
+      "title": "Section 1: Introduction",
+      "overview": "Sets out what the UX field is, where it came from and why it pays. Introduces the usability/PET split, human-centred design and the VIMM model, and shows what research studies look like and how they inform design.",
+      "concepts": [
+        {
+          "name": "A multidisciplinary field",
+          "detail": "The discipline has carried many names - applied psychology, engineering psychology, human factors engineering, ergonomics, usability engineering, information architecture, interaction design, UX and CX design. Its roots are placed around 1940.",
+          "pages": "5, 8"
+        },
+        {
+          "name": "CX versus UX",
+          "detail": "Customer Experience covers every interaction a customer has with an organisation; User Experience is the digital portion. Design thinking (innovation), CX/UX design (system, channel and product design), journey mapping (tactical improvements) and business as usual (routine campaigns) are all needed and must not be confused.",
+          "pages": "6-7"
+        },
+        {
+          "name": "Usability and PET",
+          "detail": "UX has two halves. Usability (performance engineering) covers browse, search, consume, comprehend and interact - can people do it. PET (persuasion, emotion, trust) covers engage, connect, persuade, convert and return - will people do it.",
+          "pages": "22-23"
+        },
+        {
+          "name": "Columbia Obstruction Device",
+          "detail": "A motivation illustration: a hungry rodent must cross an electrified grid to reach cheese, weighing the pain against the reward. It stands for the drive/blocker trade-off behind persuasion design.",
+          "pages": "22"
+        },
+        {
+          "name": "Relativity and the contrast principle",
+          "detail": "People judge amounts relative to a reference. Expressing a price against a small daily cost, or placing a shipping fee next to a large saving, changes how big it feels.",
+          "pages": "24-25"
+        },
+        {
+          "name": "Human-centred design",
+          "detail": "Design is anchored on attention and decision. Decisions are shaped by unconscious learning, motivation, arousal and emotion as well as by visual, intellectual, memory and motor processing.",
+          "pages": "26"
+        },
+        {
+          "name": "VIMM model",
+          "detail": "Visual - optimise visual comprehension (match screen flow to task flow, good grouping and labeling, no gratuitous colour). Intellectual - simplify decision making (previews and easy escapes, consistent controls, good feedback). Memory - minimise memory load (visible options, recognition over recall, defaults). Motor - minimise movement time and interactions (short distances and large targets, optimise input devices, natural response mappings; a later slide adds reducing windows and steps).",
+          "pages": "27, 262"
+        },
+        {
+          "name": "Measurable impact",
+          "detail": "Designs should be useful, usable and compelling. Usable is measured by speed, accuracy, training (self-evidence), satisfaction and safety. Compelling is measured by conversion, up-sell/cross-sell and retention.",
+          "pages": "34"
+        },
+        {
+          "name": "Value of UX",
+          "detail": "Cited figures: a CX focus raises willingness to pay by 14.4%, reduces reluctance to switch brands by 15.8% and lifts likelihood to recommend by 16.6%; over eleven years CX leaders beat the S&P 500 by 45 points. The economics slogan is pay 10%, get over 85% in usability, and the cost of change climbs from conception to production.",
+          "pages": "32-35"
+        },
+        {
+          "name": "Carolina Designs Realty case",
+          "detail": "Problems were fragmented navigation, hard-to-skim content and dated style. Research on users' decision process and mental models showed many PET hypotheses were wrong. The redesign produced a 47% revenue increase (an extra $3.7 million) over three months.",
+          "pages": "36-37"
+        },
+        {
+          "name": "Typical UCD activities",
+          "detail": "Work runs from review and research (expert review, competitive review, user research) through UX strategy and structural design to detailed design with standards, across channels.",
+          "pages": "38"
+        },
+        {
+          "name": "Research examples",
+          "detail": "Index menus are searched faster than horizontal or vertical cascading menus, with horizontal worst. To make a change noticeable, adding a new object works better than changing an object's colour.",
+          "pages": "39-42"
+        }
+      ],
+      "principles": [
+        "It is easy to make things hard and hard to make things easy (p. 9).",
+        "Make control movements mirror their effect - natural response mappings (pp. 12-13).",
+        "Avoid three or more nouns in a row; they read slowly and can be ambiguous (p. 29).",
+        "For typed codes and commands, avoid using the same finger twice in a row; alternating hands is faster (\"Search\" is good, \"Look\" is bad) (p. 31).",
+        "Use the contrast principle: show a large saving so a cost beside it looks small (p. 25).",
+        "To flag a change on screen, add a new object rather than recolour an existing one (p. 42).",
+        "Match the display to the judgement needed: a speedometer supports continuous assessment; an RPM gauge mainly flags over-speed (p. 41).",
+        "Check designs for global acceptability; what signals happiness differs by culture (p. 20)."
+      ],
+      "methods": [
+        {
+          "name": "User-centred design process",
+          "when": "As the overall frame for any UX project.",
+          "steps": [
+            "Review and research: expert review, competitive review, user research",
+            "Set UX strategy across channels",
+            "Create the structural design",
+            "Do detailed design using standards"
+          ],
+          "pages": "38"
+        }
+      ]
+    },
+    {
+      "title": "Section 2: Visual",
+      "overview": "Explains how vision actually works - foveation, scanning, attention capture, colour and pattern recognition - and what each implies for layout, legibility and graphics. Supplies several hard numbers for font size, colour deficiency and contrast.",
+      "concepts": [
+        {
+          "name": "Perception, fovea and foveation",
+          "detail": "Humans sense only a narrow band of the electromagnetic spectrum, and seeing is not like a camera. Cones are concentrated in the central fovea, so only a small area is seen sharply. To foveate is to aim the eyes so that an object falls on the fovea.",
+          "pages": "50-55"
+        },
+        {
+          "name": "Fixations and saccades",
+          "detail": "Vision is not continuous: the eyes alternate between stops (fixations) and rapid jumps (saccades). Input during saccades is blurred and usually ignored. Rapid Serial Visual Presentation shows words one at a time so no scanning is needed.",
+          "pages": "56-57"
+        },
+        {
+          "name": "Visual link analysis",
+          "detail": "Models the expected visual scan between related items - for example aligning data sets - and then arranges the display so that scan is efficient.",
+          "pages": "58"
+        },
+        {
+          "name": "Eye tracking (oculometers)",
+          "detail": "Now affordable in under-screen, wearable and mobile forms. Its main value is showing what people do not view. Fixation count measures search efficiency (many fixations mean a hard scan); fixation duration measures cognitive load. In a medical-chart study these measures moved together with response time and error rate.",
+          "pages": "59-66"
+        },
+        {
+          "name": "Scanning behaviour",
+          "detail": "People form expectations of where things appear, attend to what is new and unique, skip useless content like banner ads, dislike diagonal scans, and start at the upper left yet spend most time in the centre while avoiding edges. Websites are not generally scanned in an F shape; patterns depend on the task, expectation and interest.",
+          "pages": "68-70, 79-80"
+        },
+        {
+          "name": "What attracts the scan",
+          "detail": "People, big numbers and bright colours attract the eye. The scan goes first to complex areas, saturated colours, dark areas and human faces.",
+          "pages": "67, 71, 84"
+        },
+        {
+          "name": "Faces",
+          "detail": "The fusiform face area lets us identify faces faster than objects and sits near the amygdala. Viewers focus on the eyes and also look where a face is looking (106-participant study). Photos of real people are treated as important, but task-oriented users may ignore faces.",
+          "pages": "72-78"
+        },
+        {
+          "name": "Perceived size and visual angle",
+          "detail": "20/20 vision resolves text subtending 5 minutes of arc. Reading speed is optimal at about 17 minutes of arc. Shortcut: viewing distance divided by 200 gives a good x-height.",
+          "pages": "85-88"
+        },
+        {
+          "name": "Orienting and startle response",
+          "detail": "Sudden movement, sound or sensation reflexively captures attention and arouses the sympathetic nervous system (pupil dilation, raised heart rate, alertness) while parasympathetic activity drops. Motion therefore distracts.",
+          "pages": "89-93"
+        },
+        {
+          "name": "Colour deficiency",
+          "detail": "Red/green confusion affects about 7-10% of men (Caucasian 8%, Asian 5%, African 4%). Deuteranopia (green, M cone) 6.2% of men and 0.36% of women; protanopia (red, L cone) 2.6% and 0.04%; tritanopia (blue, S cone) is very rare. The Ishihara test screens for it.",
+          "pages": "96-99"
+        },
+        {
+          "name": "Colour and legibility effects",
+          "detail": "Purkinje shift: relative colour sensitivity changes as light dims. Chromatic aberration: the eye cannot focus red and blue at the same point, causing blur. Chromostereopsis: red and blue together appear to float or vibrate. Small-field tritanopia: the fovea is weak for blue, so blue text is hard to read though blue is a good background. Stroop effect: conflict between a colour and its meaning slows and confuses.",
+          "pages": "94-95, 100-103"
+        },
+        {
+          "name": "Canonic perspective and pattern recognition",
+          "detail": "Objects have an expected view - usually front, slightly elevated, rotated a little left - that appears to be universal across cultures. Shape is the most important cue for identifying objects, and reading is a form of shape processing. People resolve ambiguous images one way, and see what they expect and understand.",
+          "pages": "107-126"
+        }
+      ],
+      "principles": [
+        "Design layouts to minimise the visual work of scanning (p. 66).",
+        "Find out what users expect to see where, and design to support that expectation (p. 84).",
+        "Point a face toward the product to direct attention; face the viewer to build emotional connection (p. 77).",
+        "Avoid wiggly content, limit animation, and give users manual control of carousels and video (p. 93).",
+        "Always design in monochrome first, then add colour to enhance (p. 106).",
+        "Use redundant coding - more than one cue for the same signal (p. 98).",
+        "Avoid red or blue on black, yellow on white, pure blue on red, and red on blue (p. 106).",
+        "Keep colour consistent with its meaning and use only the colour codes people expect (p. 95)."
+      ],
+      "methods": [
+        {
+          "name": "Eye tracking",
+          "when": "To learn what users miss and how hard a display is to scan.",
+          "steps": [
+            "Record gaze with an oculometer while users do tasks",
+            "Look for areas that get little or no scanning",
+            "Read fixation count as search efficiency",
+            "Read fixation duration as cognitive load"
+          ],
+          "pages": "59-65"
+        },
+        {
+          "name": "Font size by visual angle",
+          "when": "When setting text size for a known viewing distance.",
+          "steps": [
+            "Establish the viewing distance",
+            "Aim for about 17 minutes of arc for optimal reading",
+            "Or divide the distance by 200 to get the x-height",
+            "Check icon and image legibility too"
+          ],
+          "pages": "85-88"
+        },
+        {
+          "name": "Contrast checking",
+          "when": "To verify text legibility against a standard.",
+          "steps": [
+            "Measure the contrast ratio with a checker tool",
+            "WCAG 2.0 AA: 4.5:1 normal text, 3:1 large text",
+            "WCAG 2.0 AAA: 7:1 normal text, 4.5:1 large text"
+          ],
+          "pages": "104"
+        },
+        {
+          "name": "Visual (affordance) testing",
+          "when": "To confirm an icon or picture is in the expected, canonic form.",
+          "steps": [
+            "Draw the object from its canonic perspective",
+            "Test the image with users to confirm they recognise it quickly"
+          ],
+          "pages": "112"
+        }
+      ]
+    },
+    {
+      "title": "Section 3: Intellectual",
+      "overview": "Covers the limits of attention and decision speed, how people pick signals out of noise, and how stress changes performance. The recurring message is that users cannot multitask, need time to react and to stop, and regress under stress.",
+      "concepts": [
+        {
+          "name": "Levels of control",
+          "detail": "Not every action is a conscious decision: responses can come from spinal reflexes, the lower brain or the prefrontal cortex.",
+          "pages": "131"
+        },
+        {
+          "name": "Selective attention and inattentional blindness",
+          "detail": "People can lock onto one stream and miss everything else, and are unaware of how limited their attention is. The upside is the ability to ignore distraction and keep focus.",
+          "pages": "132-133"
+        },
+        {
+          "name": "Single-channel processing",
+          "detail": "Attention can be in only one place. A person can respond to one thing and perceive another, but cannot respond to two at once. Reading while hearing words is hard; a motor task while listening is easier. Apparent multitasking relies on one task being automatic or on rapid switching, which is risky.",
+          "pages": "134-137"
+        },
+        {
+          "name": "Driving and email study",
+          "detail": "Listening to emails did not worsen driving, but replying to them by speech did (Truschin et al., 2014).",
+          "pages": "136"
+        },
+        {
+          "name": "Reaction time by channel",
+          "detail": "Approximate times: sound 150 ms, sight 200 ms, smell 300 ms, pain 700 ms. Faster when practised, forewarned or the stimulus is intense; slower when tired, drugged or the response movement is complex. Increases about 20 ms per decade (2 ms a year), with no increase in errors with age.",
+          "pages": "139-140"
+        },
+        {
+          "name": "Hick-Hyman Law",
+          "detail": "Time to respond rises with the number of alternative stimuli or choices, with a curve that flattens. An augmented-reality example shows too much information at once slowing reactions.",
+          "pages": "141"
+        },
+        {
+          "name": "Psychological refractory period",
+          "detail": "There is a delay in stopping a response once it has begun; a second stimulus arriving during the first response gets a delayed response.",
+          "pages": "142, 148"
+        },
+        {
+          "name": "Reaction times add up",
+          "detail": "Every stimulus-response pair in a task costs time, so the total across steps is a large part of work time. A bank account-opening redesign cut 47+ screens on 3 systems (1 hr 13 min) to about 14 steps on 1 system (15-17 min).",
+          "pages": "143-147"
+        },
+        {
+          "name": "Signal detection theory",
+          "detail": "Explains how people decide whether a signal is present against background noise. ROC curves plot hits against false alarms; d-prime expresses discrimination and beta the response bias toward saying yes or no.",
+          "pages": "149-151"
+        },
+        {
+          "name": "Limits on coding",
+          "detail": "More than 5-6 colours in a display degrades detection. Users can discriminate only about 5-9 levels within any one channel (sound, colour, vibration).",
+          "pages": "153-154"
+        },
+        {
+          "name": "Stress and General Adaptation Syndrome",
+          "detail": "Stressors include noise, vibration, heat, cold, dim light, anxiety, frustration, anger and time pressure, and they combine. Selye's model runs from onset shock through compensation and resistance to decompensation. Effects: regression to child-like performance, tunnel vision, loss of fine motor skill, weaker short-term memory, cognitive narrowing and repeating a failing strategy. Highly learned skills hold up best.",
+          "pages": "158-161"
+        },
+        {
+          "name": "Yerkes-Dodson Law (1908)",
+          "detail": "Performance follows an inverted U against stimulation: bored and tired when low, focused and engaged in the middle, stressed and restless when high.",
+          "pages": "162, 166"
+        }
+      ],
+      "principles": [
+        "Do not expect people to do two things at once (p. 137).",
+        "Expect at least 200 ms to respond - longer when things are unexpected, complex or painful - and expect time to stop (p. 148).",
+        "Make what must be noticed stand out; use less highlighting so it works when needed (p. 157).",
+        "When a channel is crowded, switch channel: sound, vibration, or at least colour to movement (p. 157).",
+        "To prevent errors do not load working memory, give perceptual cues, show both the user action and the system response, remind people of steps, and let them self-detect and self-correct (p. 163).",
+        "Design for established habits; users fall back on training (p. 164).",
+        "Raise stimulation for bored users and lower it for overwhelmed users (p. 166).",
+        "For high-stress use, design for efficiency and simplicity, as if for a child (p. 166)."
+      ],
+      "methods": [
+        {
+          "name": "Reaction-time tracking",
+          "when": "To find where accumulated response delays slow a task.",
+          "steps": [
+            "Pick a task and list each stimulus and the response to it",
+            "Count or time each stimulus-response pair, excluding the work content itself",
+            "Compare designs on the total and remove unnecessary steps"
+          ],
+          "pages": "145-146"
+        }
+      ]
+    },
+    {
+      "title": "Section 4: Memory",
+      "overview": "Describes three memory systems with decreasing detail and accuracy, and shows that memory is reconstructed, not replayed. Gives design rules for not burdening memory and techniques that help users remember, then covers schemata and confirmation bias.",
+      "concepts": [
+        {
+          "name": "Three memory systems",
+          "detail": "Sensory memory feeds working (short-term) memory, which feeds long-term memory through transfer and rehearsal, with forgetting possible at each stage. Detail and accuracy fall at every step; memory is not a video recording.",
+          "pages": "171-172"
+        },
+        {
+          "name": "Sensory Information Storage",
+          "detail": "Holds raw sensory input at very high resolution for a brief, physiologically fixed time: iconic (vision) under 1 s, echoic (sound) 3-4 s, haptic (touch) about 10 s. Sperling: after a 50 ms display of 9 letters people report about 4, but about 8 with a cue tone within 100 ms.",
+          "pages": "173-175"
+        },
+        {
+          "name": "Phi phenomenon and backward masking",
+          "detail": "The brain fills gaps between successive images, producing apparent motion - the basis of animation, where timing matters. New content can overwrite what is still in sensory memory (backward masking), so users need a moment to process.",
+          "pages": "176-178"
+        },
+        {
+          "name": "Short-term (working) memory",
+          "detail": "Holds the interpretation of sensory input for about 15-20 seconds. Classic capacity 7 plus or minus 2; recent research 4 plus or minus 1. It is fragile, displaced by new information, extended by repetition and improved by chunking; encoding usually involves several sensory modalities.",
+          "pages": "180-182, 196"
+        },
+        {
+          "name": "Designs that tax short-term memory",
+          "detail": "Examples: long one-time passcodes (shorten to 4 digits or auto-read), an interrupting login (remind the user of the request afterwards), scrolling to compare plans, wizards that hide earlier steps, key information on another page, and form data lost on navigation.",
+          "pages": "183-187, 191"
+        },
+        {
+          "name": "Response times",
+          "detail": "Recommended: about 150 ms for a response to an on-screen action and at most 2 seconds between screens unless a longer wait is expected and an in-progress message is shown.",
+          "pages": "188"
+        },
+        {
+          "name": "Interruptions",
+          "detail": "Gloria Mark's research: knowledge workers switch tasks about every three minutes, spend only about 11 minutes on a project before being interrupted, and need about 25 minutes to return fully to the original task.",
+          "pages": "189"
+        },
+        {
+          "name": "Long-term memory",
+          "detail": "Holds information from 20 seconds to a lifetime through physical change in the brain. No known capacity limit, but limits on getting information in and out; only the interpretation of an event is retrieved.",
+          "pages": "197"
+        },
+        {
+          "name": "Reconstructive memory",
+          "detail": "Memories are rebuilt from stored fragments, mixed with other memories and filled in with probable events. Loftus and Palmer: \"smashed\" versus \"hit\" raised speed estimates (41 vs 34 mph) and false reports of broken glass (32% vs 14%).",
+          "pages": "199-202"
+        },
+        {
+          "name": "Recall versus recognition",
+          "detail": "Recall retrieves without cues; recognition identifies with cues and is easier. Metaphor and skeuomorphism reuse what people already know; new uses should not conflict with known word meanings.",
+          "pages": "203-206"
+        },
+        {
+          "name": "Aids to remembering",
+          "detail": "Memory depends on the source and the encoding activity (multiple senses, prior knowledge). The 3-4 rule: 3-4 chunks of 3-4 items. Spaced repetition with attempts at recall and increasing delays; method of loci; mnemonics and acronyms; primacy and recency (interference causes the suffix effect); Zeigarnik effect for unfinished items.",
+          "pages": "207-218"
+        },
+        {
+          "name": "Schemata, confirmation bias and the filter bubble",
+          "detail": "A schema is a packet of information with fixed and variable cues; schemas nest, can be concrete or abstract, and shape encoding and retrieval. Confirmation bias is interpreting information to fit existing beliefs; personalisation technology intensifies it as a filter bubble. Existing schemas are hard to change.",
+          "pages": "219-226"
+        }
+      ],
+      "principles": [
+        "Do not make users remember; human memory is expensive and computer memory is nearly free (p. 218).",
+        "Display needed information instead of relying on short-term memory, and keep screens uncluttered (p. 187).",
+        "Carry information forward across wizard steps and keep context when navigating (pp. 186, 191).",
+        "Provide \"you are here\" cues such as highlighted navigation and breadcrumbs for a sense of place (p. 190).",
+        "Prefer recognition to recall (p. 206).",
+        "Observe behaviour; do not rely on self-reports of remembered behaviour (p. 202).",
+        "Word interview questions with care - wording can change what people remember (pp. 200, 202).",
+        "Know the user's schema, design around it, and attach new knowledge to it (p. 223)."
+      ],
+      "methods": [
+        {
+          "name": "Chunking (3-4 rule)",
+          "when": "When presenting information that must be held in mind or learned.",
+          "steps": [
+            "Group related items",
+            "Use 3-4 chunks",
+            "Keep 3-4 items in each chunk"
+          ],
+          "pages": "180, 208"
+        },
+        {
+          "name": "Spaced repetition with recall",
+          "when": "When users need to retain material long term.",
+          "steps": [
+            "Repeat the material, varying content and timing",
+            "Ask the user to try to recall it, not just re-read it",
+            "Lengthen the interval between repetitions each time"
+          ],
+          "pages": "209-211"
+        },
+        {
+          "name": "Method of loci",
+          "when": "To memorise a list using spatial memory.",
+          "steps": [
+            "Imagine a familiar journey or place",
+            "Place each item at a point along it using vivid imagery",
+            "Retrieve by mentally walking the route"
+          ],
+          "pages": "212"
+        },
+        {
+          "name": "Mnemonics and acronyms",
+          "when": "To remember arbitrary sets or sequences.",
+          "steps": [
+            "Create an artificial representation such as a phrase from initial letters",
+            "Rehearse the phrase and map it back to the items"
+          ],
+          "pages": "213-214"
+        }
+      ]
+    },
+    {
+      "title": "Section 5: Motor",
+      "overview": "Looks at how people move, how fast they can perform common input tasks, and how to predict movement time with Fitts' Law. Closes with the physical side: touch targets, biomechanics and anthropometry.",
+      "concepts": [
+        {
+          "name": "Types of movement",
+          "detail": "Movement is produced at different levels: voluntary movement, learned motor programs and reflexes, alongside automatic regulation by the sympathetic and parasympathetic systems.",
+          "pages": "233"
+        },
+        {
+          "name": "Human speed limits",
+          "detail": "Words per minute: handwriting 30, smart watch 35, smartphone 85, typing 150, conversational speech 215, reading aloud 300, silent reading 590, RSVP 700.",
+          "pages": "234"
+        },
+        {
+          "name": "Voice versus keyboard",
+          "detail": "On mobile, speech input was about 2.9 times faster than the keyboard (English 153 vs 52 wpm; Chinese 123 vs 43 wpm) but left slightly more errors (English 0.55% vs 0.35%; Mandarin 2.06% vs 1.22%).",
+          "pages": "235"
+        },
+        {
+          "name": "Fitts' Law",
+          "detail": "Movement time depends on the distance to the target and the target's width along the axis of motion, with constants for the device's start/stop time and speed. Smaller and farther targets take longer - a speed-accuracy trade-off. Larger targets give diminishing returns.",
+          "pages": "238, 246"
+        },
+        {
+          "name": "Limits of usability testing",
+          "detail": "Testing reveals what does and does not work; improving a design relies on UX principles and innovation. A design that is better at first may be overtaken by one that performs better with experience.",
+          "pages": "239-242"
+        },
+        {
+          "name": "Modelling expert performance",
+          "detail": "Task durations calculated with a Fitts' Law model indicate expert-user performance and allow designs to be compared task by task.",
+          "pages": "243"
+        },
+        {
+          "name": "Touch targets",
+          "detail": "The adult index finger is about 16-20 mm wide. The device records the centre of the touched area, so the visible and touched targets differ, and text links are often too small. Minimum reliable target 6 mm; 8 mm if the user is moving or distracted.",
+          "pages": "244-245"
+        },
+        {
+          "name": "Biomechanics",
+          "detail": "Tool design changes leverage (moment arm) and therefore load on the body. Posture affects back strain, and repeated motion causes injuries such as carpal tunnel syndrome.",
+          "pages": "247-251"
+        },
+        {
+          "name": "Holding a phone",
+          "detail": "Field observation: 49% one hand, 36% cradle, 15% two hands. About 88.4% of people are right-handed, 10.6% left-handed and 1% ambidextrous. Thumb reach divides the screen into comfort, stretch and risk zones.",
+          "pages": "252-253"
+        },
+        {
+          "name": "Anthropometry",
+          "detail": "Body-size data are used to fit designs to people, normally from the 5th to the 95th percentile. Diagrams may not reflect the positions users really adopt.",
+          "pages": "254, 256-257"
+        },
+        {
+          "name": "Display height and angle",
+          "detail": "Displays should be perpendicular to the line of sight where feasible, tilted at most 0-20 degrees from vertical. In the example, display height is 70-80 cm above the ground.",
+          "pages": "255"
+        }
+      ],
+      "principles": [
+        "Choose the most efficient entry method and use known speeds to estimate work time (p. 236).",
+        "Make targets big and movements short (p. 246).",
+        "Do not enlarge targets indefinitely; returns diminish and screen space runs out (p. 238).",
+        "Use at least 6 mm touch targets, 8 mm when users are moving or distracted (p. 245).",
+        "Think through the physical load on the user; anything repeated for a long time causes damage, so build variety of movement into jobs (p. 251).",
+        "Design for the 5th to 95th percentile, or wider when stakes are high (p. 257).",
+        "Base measurements on how people actually position themselves (p. 257)."
+      ],
+      "methods": [
+        {
+          "name": "Fitts' Law time estimation",
+          "when": "To predict pointing time or compare the expert efficiency of alternative designs.",
+          "steps": [
+            "Identify each pointing movement in the task",
+            "Use the distance to the target and its width to calculate movement time",
+            "Sum the times per task and compare designs"
+          ],
+          "pages": "238, 243"
+        },
+        {
+          "name": "Anthropometric fit",
+          "when": "When a design has physical dimensions or reach requirements.",
+          "steps": [
+            "Look up body-dimension data for the user population",
+            "Design for the 5th to 95th percentile, or more if high stakes",
+            "Verify against real postures and positions"
+          ],
+          "pages": "254-257"
+        }
+      ]
+    },
+    {
+      "title": "Section 6: Know Thy User",
+      "overview": "Asks whether the general principles hold for everyone and answers that designs must be tailored to segments, cultures and abilities. Introduces user profiles, UX objects, ecosystem research with PET analysis, and an accessibility checklist.",
+      "concepts": [
+        {
+          "name": "Segments",
+          "detail": "Users are divided into groups with shared characteristics; the example splits health consumers by lean toward status quo or innovation and by level of healthcare use. Different segments may need different designs.",
+          "pages": "263-265"
+        },
+        {
+          "name": "User research versus market research",
+          "detail": "Marketing usually supplies an initial set of segments and research. UX needs more and different data, so it adapts the segments and carries out its own research as well.",
+          "pages": "266, 281"
+        },
+        {
+          "name": "PET analysis",
+          "detail": "Interview statements are grouped into drives (for example social status, freedom/control, envy, efficacy, fulfilling responsibility, self-respect, aligning with peers or prior experience) and blocks (money, complexity of design, lack of exclusivity, lack of control).",
+          "pages": "267"
+        },
+        {
+          "name": "User profiles",
+          "detail": "Go beyond the story-level persona to aggregate data: demographics, mental models, skills, knowledge and cultural aspects.",
+          "pages": "268"
+        },
+        {
+          "name": "Eleven UX objects",
+          "detail": "Projects, UX specifications, executive intent, needs and opportunities, user profiles, scenarios, environments, artifacts, UX methods, UI standards, and tools/research/training. All are interlinked, giving leveraged linkages.",
+          "pages": "269-270"
+        },
+        {
+          "name": "Key object definitions",
+          "detail": "Executive intent: high-level organisational objectives UX must address. Environments: places users work, including physical and social factors. Artifacts: tools or objects of interest that you are not designing. Scenarios: activities completed by one or more user types.",
+          "pages": "270"
+        },
+        {
+          "name": "Ecosystem research",
+          "detail": "The optimal approach pairs ecosystem research with PET interviews, modelling the people, places, tools and channels around the user. Research is recycled and reused so the organisation builds an ever more detailed ecosystem model.",
+          "pages": "271-273"
+        },
+        {
+          "name": "Cross-cultural issues",
+          "detail": "Meaning varies by culture - the OK hand gesture ranges from approval to money, zero, three, an insult or a threat depending on country. Designing for several countries is far more than translation.",
+          "pages": "274, 281"
+        },
+        {
+          "name": "Who accessibility helps",
+          "detail": "Visual (low vision, blindness, colour blindness), auditory (deafness, hard of hearing), cognitive and neurological (learning disability, memory impairment, ADHD, seizure disorder) and physical or motor disabilities (arthritis, RSI, reduced dexterity). It also helps in situational limits: glare, slow connections, noisy settings.",
+          "pages": "275-276"
+        },
+        {
+          "name": "Accessibility checklist",
+          "detail": "Based on WCAG (2.1 is named as the latest) and grouped by interaction style: keyboard use, magnification, screen reader, and deafness and cognitive issues. Not every point applies, so prepare a relevant checklist.",
+          "pages": "277-280"
+        }
+      ],
+      "principles": [
+        "Customise the design for specific types of people and know your target segments (p. 281).",
+        "Treat marketing segments as a starting point and expect to do serious UX research on top (p. 281).",
+        "Reuse research to build a cumulative model of the customer ecosystem (p. 273).",
+        "Make all functions keyboard-operable, keep focus visible and never trap it (p. 277).",
+        "Allow zoom to 200% without loss and do not use images for text except logos (p. 278).",
+        "Provide alternatives for non-text content and do not rely on colour or location alone (p. 279).",
+        "Put flashing or moving content under user control and give enough time to read and act (p. 280).",
+        "Accessibility is more than Section 508 compliance; weigh economics and legal requirements (p. 281)."
+      ],
+      "methods": [
+        {
+          "name": "Ecosystem research with PET interview",
+          "when": "When you need a full picture of users' context and motivations.",
+          "steps": [
+            "Study the people, environments, artifacts and channels around the user",
+            "Interview for drives and blocks",
+            "Record findings as linked UX objects",
+            "Reuse and extend the model on later projects"
+          ],
+          "pages": "267, 271-273"
+        },
+        {
+          "name": "Segmentation",
+          "when": "At the start of a project to decide whom to design for.",
+          "steps": [
+            "Take the initial segments from marketing",
+            "Modify or expand them for UX purposes",
+            "Decide whether segments need different designs"
+          ],
+          "pages": "263-265, 281"
+        },
+        {
+          "name": "Accessibility checklist review",
+          "when": "To check a design against WCAG by interaction style.",
+          "steps": [
+            "Select the checkpoints relevant to the product",
+            "Check keyboard use",
+            "Check magnification",
+            "Check screen-reader support",
+            "Check deafness and cognitive items"
+          ],
+          "pages": "277-280"
+        }
+      ]
+    },
+    {
+      "title": "Section 7: Research",
+      "overview": "Teaches how to be a critical consumer of research: check validity and bias, separate statistical from practical significance, look at the shape of the data, and never read causation into correlation. Lists where UX research is published.",
+      "concepts": [
+        {
+          "name": "Why research matters",
+          "detail": "Research findings underpin UX engineering, especially for complex systems, and allow better design decisions than opinion.",
+          "pages": "288, 315"
+        },
+        {
+          "name": "Validity",
+          "detail": "A study must measure what it is meant to measure; one wrong word can undermine it. A self-rated skill scale is weaker than items asking about specific things a person can do or name.",
+          "pages": "289, 298"
+        },
+        {
+          "name": "Biases in questions",
+          "detail": "Lack of content validity (asking the wrong question), loaded questions (assuming too much) and recall bias (depending on accurate memory of earlier events). Self-reported usage data should be questioned.",
+          "pages": "290-291"
+        },
+        {
+          "name": "Biases in answers",
+          "detail": "Response bias: answering as the questioner seems to want. Acquiescence bias: yea-saying, agreeing when in doubt. Social desirability bias: answering to look good by over-reporting good and under-reporting undesirable behaviour.",
+          "pages": "291"
+        },
+        {
+          "name": "Chatbot avatar study",
+          "detail": "Participants rated a text chatbot above an avatar chatbot and were more physiologically aroused (electrodermal activity, facial muscle tension, heart rate) with the avatar, attributed to an Uncanny Valley effect. The caveat is that this particular avatar design may be the cause.",
+          "pages": "292-296"
+        },
+        {
+          "name": "Hawthorne effect",
+          "detail": "Any change produces at least a temporary improvement simply because people are being paid attention to - painting walls red helps, and so does green.",
+          "pages": "297-298"
+        },
+        {
+          "name": "Statistical significance",
+          "detail": "Most psychologists accept p < .05, at which one study in 20 is chance. For high-stakes work use a stricter level such as p < .01. Small-sample statements like \"7 of 12 liked it\" need caution.",
+          "pages": "299-302, 305"
+        },
+        {
+          "name": "Practical significance",
+          "detail": "A statistically significant difference can be too small to matter; significant does not mean important.",
+          "pages": "303-305"
+        },
+        {
+          "name": "Shape of the data",
+          "detail": "Be sceptical of \"average\". Data sets with the same mean and standard deviation can be distributed very differently, and parametric statistics (t-tests, ANOVA, regression) assume a normal distribution, which is not always true.",
+          "pages": "306-307"
+        },
+        {
+          "name": "Correlation versus causation",
+          "detail": "Two measures moving together does not show that one causes the other.",
+          "pages": "308-309, 313"
+        },
+        {
+          "name": "Misleading presentation",
+          "detail": "Broken or truncated scales and inconsistent axes distort how differences look; check the scale before reading a chart.",
+          "pages": "310-312"
+        },
+        {
+          "name": "Quality of sources",
+          "detail": "Publication alone does not make something accepted knowledge. Weigh journal quality (APA journals are the gold standard in psychology), peer review, longevity, and bodies of work summarised in reviews and meta-analyses. Sources span computer science, psychology, marketing, human factors and economics.",
+          "pages": "313-314"
+        }
+      ],
+      "principles": [
+        "Make sure the research measures what you intend it to measure (p. 298).",
+        "Eliminate confounding variables and biases, or you may prove the wrong answer (p. 298).",
+        "Remember the Hawthorne effect when a change appears to work (p. 298).",
+        "Check that a result is not just chance, and tighten the threshold when stakes are high (p. 305).",
+        "Look at the distribution, not only the mean (p. 307).",
+        "Correlation does not equal causation (p. 313).",
+        "Unclear methods are a red flag; quality research is transparent about measures, procedure and results (p. 313).",
+        "Read the conclusions for alternative explanations and weaknesses (p. 313)."
+      ],
+      "methods": [
+        {
+          "name": "Evaluating a research paper",
+          "when": "Before relying on a published finding in design work.",
+          "steps": [
+            "Judge the quality of the journal and whether it is peer reviewed",
+            "Check the method is transparent and the measures are valid",
+            "Look for bias and confounds",
+            "Check statistical and practical significance and the shape of the data",
+            "Read the limitations and alternative explanations"
+          ],
+          "pages": "313"
+        }
+      ]
+    },
+    {
+      "title": "Section 8: Summary",
+      "overview": "Wraps up with the outlook for the field, a recap of VIMM as the core model, and routes for further growth through advanced education, training and certification.",
+      "concepts": [
+        {
+          "name": "CX stack",
+          "detail": "By analogy with a technology stack, the CX stack layers the customer's ecosystem, unique motivation, persuasion architecture, cross-channel alignment, and touch points and user interfaces.",
+          "pages": "320-321"
+        },
+        {
+          "name": "Growth of the field",
+          "detail": "The UI/UX design market is put at USD 2.20 billion in 2025, projected to reach USD 9.28 billion by 2030 (33.35% CAGR), as enterprises treat digital experience as a source of competitive advantage.",
+          "pages": "322"
+        },
+        {
+          "name": "VIMM recap",
+          "detail": "The core model to retain: Visual - optimise visual comprehension; Intellectual - simplify decision making; Memory - minimise memory load; Motor - minimise movement time and interactions.",
+          "pages": "323"
+        },
+        {
+          "name": "Career path",
+          "detail": "A UX career combines domain expertise (BFSI, medical, eCommerce, government), specific capabilities (research, cross-culture, experimental design, survey design, tools) and a ladder of work types: usability testing, detailed design, user interface structure, persuasion strategy, innovation, UX strategy and customer journey mapping.",
+          "pages": "326, 331"
+        },
+        {
+          "name": "Types of training and education",
+          "detail": "Four types are identified: solid foundation, university degree, hands-on practice and advanced topics.",
+          "pages": "327-328"
+        },
+        {
+          "name": "CUA and CXA certification",
+          "detail": "The CUA track has four courses: UX Foundations (2 days), User-Centered Analysis and Conceptual Design (3), The Science and Art of Effective Web and Application Design (3) and Practical Usability Testing (2). The CXA track covers PET design, the PET Architect, omni-channel UX strategy and innovation, and institutionalising a mature UX practice.",
+          "pages": "329"
+        },
+        {
+          "name": "What certification tests",
+          "detail": "The certifications are not a test of having attended the courses; experienced practitioners can pass without taking any of them. Certification of organisations and of designs also exists.",
+          "pages": "330-331"
+        }
+      ],
+      "principles": [
+        "Use VIMM as the organising checklist for any design review (p. 323).",
+        "Grow a career up the value ladder from testing and detailed design toward strategy (pp. 326, 331).",
+        "Combine a solid foundation with hands-on practice and advanced topics (p. 327).",
+        "Certification assesses competence, not course attendance (p. 330)."
+      ],
+      "methods": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Acquiescence bias",
+      "definition": "A response bias in which survey respondents tend to agree with statements, especially when unsure."
+    },
+    {
+      "term": "Anthropometry",
+      "definition": "Measurement of human body sizes and how those dimensions are distributed in a population."
+    },
+    {
+      "term": "Backward masking",
+      "definition": "New sensory content overwriting earlier content before it has been processed."
+    },
+    {
+      "term": "Biomechanics",
+      "definition": "Study of the mechanics and dynamics of the muscles and skeleton, used to judge physical load."
+    },
+    {
+      "term": "Canonic perspective",
+      "definition": "The standard, expected view from which people picture an object."
+    },
+    {
+      "term": "Chromatic aberration",
+      "definition": "Blur that arises because the eye cannot bring colours such as red and blue to focus at the same point."
+    },
+    {
+      "term": "Chromostereopsis",
+      "definition": "A floating or vibrating appearance when colours from opposite ends of the spectrum, such as red and blue, are adjacent."
+    },
+    {
+      "term": "Chunking",
+      "definition": "Grouping items into meaningful units so more can be held in short-term memory."
+    },
+    {
+      "term": "Confirmation bias",
+      "definition": "Noticing and interpreting information in ways that support what one already believes."
+    },
+    {
+      "term": "Contrast principle",
+      "definition": "Judging something as smaller or larger depending on what it is shown next to."
+    },
+    {
+      "term": "Fitts' Law",
+      "definition": "Model predicting that movement time to a target depends on its distance and its size."
+    },
+    {
+      "term": "Fixation",
+      "definition": "A pause in eye movement during which the eye takes in a visual object."
+    },
+    {
+      "term": "Fovea",
+      "definition": "The central area of the retina responsible for sharp vision and most colour perception."
+    },
+    {
+      "term": "Hawthorne effect",
+      "definition": "A temporary change in behaviour caused by being studied or attended to, whatever the change made."
+    },
+    {
+      "term": "Hick-Hyman Law",
+      "definition": "Decision time increases as the number of possible choices increases."
+    },
+    {
+      "term": "Inattentional blindness",
+      "definition": "Failing to notice something in plain view because attention is engaged elsewhere."
+    },
+    {
+      "term": "Method of loci",
+      "definition": "Memory technique that places items at imagined locations along a familiar route."
+    },
+    {
+      "term": "Orienting response",
+      "definition": "Reflexive turning of attention and the senses toward a novel or sudden stimulus."
+    },
+    {
+      "term": "PET",
+      "definition": "Persuasion, emotion and trust - the half of UX concerned with whether people will act."
+    },
+    {
+      "term": "Phi phenomenon",
+      "definition": "Illusion of continuous motion created when separate images appear in quick succession."
+    },
+    {
+      "term": "Primacy effect",
+      "definition": "Better memory for the first items experienced in a sequence."
+    },
+    {
+      "term": "Psychological refractory period",
+      "definition": "The delay before a person can stop one response and make a different one."
+    },
+    {
+      "term": "Recall",
+      "definition": "Retrieving information from memory without any cue; harder than recognition."
+    },
+    {
+      "term": "Recency effect",
+      "definition": "Better memory for the most recent items, unless later interference occurs."
+    },
+    {
+      "term": "Recognition",
+      "definition": "Identifying information when a cue is present; easier than recall."
+    },
+    {
+      "term": "Reconstructive memory",
+      "definition": "Memory rebuilt from fragments combined with logic and later information, making it unreliable."
+    },
+    {
+      "term": "Redundant coding",
+      "definition": "Conveying the same signal through more than one cue, such as colour plus shape or sound."
+    },
+    {
+      "term": "Saccade",
+      "definition": "A rapid jump of the eyes between fixations."
+    },
+    {
+      "term": "Schema",
+      "definition": "A packet of knowledge with fixed and variable cues, built from experience, that shapes encoding and retrieval."
+    },
+    {
+      "term": "Signal detection theory",
+      "definition": "Account of how people distinguish meaningful signals from background noise."
+    },
+    {
+      "term": "Small-field tritanopia",
+      "definition": "The fovea's low sensitivity to blue, which makes small blue text or icons hard to see."
+    },
+    {
+      "term": "Social desirability bias",
+      "definition": "Answering in a way that will be viewed favourably by others."
+    },
+    {
+      "term": "Stroop effect",
+      "definition": "Slower, more error-prone responses when a colour conflicts with the meaning attached to it."
+    },
+    {
+      "term": "VIMM",
+      "definition": "Model of human capability used to organise design principles: Visual, Intellectual, Memory, Motor."
+    },
+    {
+      "term": "Yerkes-Dodson Law",
+      "definition": "Performance rises with arousal up to a point and falls when arousal is too high."
+    }
+  ]
+}

@@ -1,0 +1,1038 @@
+{
+  "module": "UT",
+  "title": "Practical Usability Testing",
+  "summary": "A practical course on planning, running, analysing and reporting usability tests across the product lifecycle, from concept and early prototypes to validation and live-site analytics. It covers labs and tools, sample size and recruiting, protocol design, moderated and unmoderated techniques, statistics for reporting, and facilitation skills.",
+  "sections": [
+    {
+      "title": "Section 1: Why and When to Test",
+      "overview": "Defines usability testing, its purpose (feedback) and its return on investment, then maps test types onto the product lifecycle from concept through operation. Contrasts formative with summative testing and small-scale qualitative with large-scale quantitative approaches.",
+      "concepts": [
+        {
+          "name": "Definition of usability testing",
+          "detail": "Real users doing real tasks on a real system. It is not team members, colleagues or friends giving opinions about an imagined design.",
+          "pages": "9"
+        },
+        {
+          "name": "Purpose and objectives",
+          "detail": "The purpose is feedback: finding out whether the design works, diagnosing problems, comparing alternatives and verifying goals. It reveals where people get stuck, why, and how they perceive the design.",
+          "pages": "8, 10, 15"
+        },
+        {
+          "name": "Behaviour over opinion",
+          "detail": "Subjective ratings mislead: people report satisfaction with poor designs, downplay problems and do not act as they say they will. Observing task performance is therefore essential.",
+          "pages": "11"
+        },
+        {
+          "name": "UT roles",
+          "detail": "Participant (an actual potential user, not a designer or developer), facilitator (leads sessions and often the whole project) and observer (records events, never interacts with the participant, contributes to the report).",
+          "pages": "12"
+        },
+        {
+          "name": "Focus of a test",
+          "detail": "A test can evaluate navigation (organisation, menus, labels), presentation (layout, fonts, colour), content (page content, task functionality) and interaction (affordance, widgets, task flow, feedback).",
+          "pages": "14"
+        },
+        {
+          "name": "ROI: early fixes",
+          "detail": "Fixing in design costs about $1 versus $10-100 after development (10-100x). Early testing prevents over-complex navigation, redundant features and rework.",
+          "pages": "16-17"
+        },
+        {
+          "name": "Soft vs hard dollars",
+          "detail": "Soft: loyalty/NPS, word-of-mouth referrals, productivity. Hard: fewer support calls, lower development spend, fewer redo cases, increased sales.",
+          "pages": "19-21"
+        },
+        {
+          "name": "Lifecycle test types",
+          "detail": "Concept testing (is there a real need?), structural design testing (can users say what it does and how to navigate?), prototype usability testing (where do people get stuck?), build/validation testing (ready for release?), operational testing and metrics (is the live product doing what was expected?).",
+          "pages": "23-49"
+        },
+        {
+          "name": "Formative vs summative",
+          "detail": "Formative testing happens during development to check design objectives, find design bugs and validate decisions. Summative testing happens at the end to confirm the product achieved its goals; it may time tasks and does not use probing.",
+          "pages": "44, 50"
+        },
+        {
+          "name": "Small-scale qualitative testing",
+          "detail": "Finds issues and insights with small samples, relying on expert observation and judgement. It is the right technique for iterating a design, not 'UT-lite', and is not for measurement, comparison or generalisation.",
+          "pages": "51-54"
+        },
+        {
+          "name": "Large-scale quantitative testing",
+          "detail": "Validates design choices and predicts success. Needs large samples, permits statistical significance and generalisation, and may rely on surveys and analytics to reach the numbers.",
+          "pages": "51-52, 55-56"
+        },
+        {
+          "name": "Techniques that do not improve design",
+          "detail": "Executive and peer review, focus groups and user acceptance testing are contrasted with usability testing as methods that do not improve the design.",
+          "pages": "60"
+        }
+      ],
+      "principles": [
+        "Test early and often; do not wait until the end to find usability problems (pp. 23, 50)",
+        "Do not build a usable wrong thing: validate the concept before the design (p. 24)",
+        "If the user cannot find a function, it effectively is not there (p. 33)",
+        "For qualitative studies, tell management it is exploratory and do not report statistics or generalise (p. 54)",
+        "For quantitative studies, use large samples and do report statistics, success rates and comparisons (p. 56)",
+        "Even brilliant execution cannot rescue a flawed concept (p. 28)",
+        "Research decisions must be practical: complexity, translation, hard recruiting and multiple platforms all raise cost (p. 22)"
+      ],
+      "methods": [
+        {
+          "name": "Concept testing",
+          "when": "Before design, to learn whether potential users need and understand the product.",
+          "steps": [
+            "Describe the concept to representative users, usually via specialised interviews",
+            "Explore drives and blocks (e.g. perceived risk)",
+            "Compare likely uptake with the business objectives",
+            "Recommend proceed, pivot or stop"
+          ],
+          "pages": "25-32, 145"
+        },
+        {
+          "name": "Structural design testing",
+          "when": "Once a high-level structure exists, to confirm it is self-evident.",
+          "steps": [
+            "Show the initial display and ask what it does and how to navigate",
+            "Run a reverse card sort on the categories",
+            "Regroup or relabel categories users could not pick",
+            "Optionally check brand perception of the visual design"
+          ],
+          "pages": "33-39"
+        },
+        {
+          "name": "Build (summative) testing",
+          "when": "At the end of development, to decide on release.",
+          "steps": [
+            "Set completion and time criteria",
+            "Have representative users attempt tasks without probing",
+            "Record success, difficulty or failure and timing",
+            "Recommend release or not"
+          ],
+          "pages": "44-46"
+        }
+      ]
+    },
+    {
+      "title": "Section 2: UT Labs and Tools",
+      "overview": "Covers where tests can be run (formal labs, informal spaces, homes, simulations, public places, remotely) and the trade-offs of each. Reviews recording tools, biometric measures and note-taking options.",
+      "concepts": [
+        {
+          "name": "Usability lab",
+          "detail": "A place to observe a test plus equipment to record it; may be permanent, mobile or portable, simple or sophisticated. A testing room simulates the user's environment, and observers sit in a separate observation/control room.",
+          "pages": "67-71"
+        },
+        {
+          "name": "Formal lab trade-offs",
+          "detail": "Strengths: control over equipment and security, visibility for UX research, convenient for observers, team workspace. Limitations: costly to build and maintain, travel, and one-way mirrors or unfamiliar surroundings may affect performance.",
+          "pages": "72"
+        },
+        {
+          "name": "Testing without a lab",
+          "detail": "A conference room, a cubicle or the user's own computer is enough. Home testing adds context-of-use information and may be required by accrediting bodies, but is hard to complete.",
+          "pages": "73-74"
+        },
+        {
+          "name": "Simulated environments",
+          "detail": "Used when the real setting is dangerous, inaccessible or restricted by legal or privacy concerns. May be physical, game-based or virtual reality.",
+          "pages": "75"
+        },
+        {
+          "name": "Guerrilla testing",
+          "detail": "Brief tests with people approached in public. Fast, affordable, few scheduling problems and natural setting; but less accurate, inconsistent, uncontrolled, limited to a few tasks, prone to sampling people like yourself, and often not permitted by businesses.",
+          "pages": "76-77"
+        },
+        {
+          "name": "Cookie testing",
+          "detail": "A table with treats near a busy area. Best for internal products or when incentives are not allowed; suited to a single task or impressions of options.",
+          "pages": "78"
+        },
+        {
+          "name": "Remote testing: moderated vs unmoderated",
+          "detail": "Moderated: real-time facilitation by audio/video, must be scheduled, allows follow-up questions; use for dispersed participants or cost/time limits. Unmoderated: participant works alone with prepared materials at any time; use for large samples and simple issues that need no probing.",
+          "pages": "79-81"
+        },
+        {
+          "name": "Recording tools",
+          "detail": "Video-conference tools, screen-capture tools and dedicated testing platforms. Reviewing recordings takes extra time, so record mainly when a video is needed to make a point, observers cannot watch live, or a backup is wanted.",
+          "pages": "82-85"
+        },
+        {
+          "name": "Eye tracking",
+          "detail": "Shows scanning patterns, when elements are noticed and what holds attention, via fixation charts (scan paths) and heat maps. It covers foveal vision only and cannot say what is actually seen or why; fixation may mean interest or confusion.",
+          "pages": "88-93"
+        },
+        {
+          "name": "Arousal and emotion measures",
+          "detail": "Heart rate, galvanic skin response and respiration indicate sympathetic arousal, which may lag the event and be positive or negative. Facial coding and fEMG capture expression, but expressions can be controlled and vary by culture.",
+          "pages": "87, 94-95"
+        },
+        {
+          "name": "EEG",
+          "detail": "Detects electrical brain activity and second-by-second interest, but needs expensive equipment and experts, and activity is often too widespread to assign to specific areas.",
+          "pages": "96"
+        },
+        {
+          "name": "Note-taking and data logging",
+          "detail": "Options include pen and paper, annotated screenshots, digital pens, word processors, spreadsheets and AI transcription. A data log should follow the order of the test questions, with room for notes and cells for errors, clicks and times.",
+          "pages": "98-101"
+        }
+      ],
+      "principles": [
+        "You do not need a formal usability lab to run a usability test (p. 73)",
+        "Labs should be designed to fit the local culture (p. 69)",
+        "Observers may talk to the facilitator but never to the participant (p. 81)",
+        "Biometrics tell you 'what' but not 'why', and may not tell you how to design (p. 97)",
+        "Remote tools usually require the participant to download software (p. 83)",
+        "Choose the note-taking tool that suits the data you expect; keyboard clicks can distract a participant in the room (pp. 98, 100)"
+      ],
+      "methods": [
+        {
+          "name": "Guerrilla usability test",
+          "when": "To test assumptions quickly and cheaply with the public.",
+          "steps": [
+            "Approach a person, introduce yourself and invite them",
+            "Collect basic details to confirm a persona match",
+            "Give a small number of tasks and observe",
+            "Ask about the experience",
+            "Thank and reward them"
+          ],
+          "pages": "76"
+        },
+        {
+          "name": "Moderated remote test",
+          "when": "When participants are dispersed or budget/time rules out face-to-face.",
+          "steps": [
+            "Schedule a time for facilitator and participant",
+            "Participant opens the prototype and shares screen and face",
+            "Facilitator controls recording and talks with the participant",
+            "Observers watch and message only the facilitator"
+          ],
+          "pages": "79-81"
+        }
+      ]
+    },
+    {
+      "title": "Section 3: Designing a Usability Test",
+      "overview": "Explains who to recruit and how many, how to recruit and schedule them, and how to build a protocol from UX and organisational issues using tasks and scenarios. Also covers comparison designs, pilot testing, the data to collect and the roles in the room.",
+      "concepts": [
+        {
+          "name": "Choosing participants",
+          "detail": "Recruit people like the eventual users, across a broad range, including those likely to face accessibility problems and underserved groups. Avoid the development team (useful only for piloting) and designers or developers unless they are the target users.",
+          "pages": "107"
+        },
+        {
+          "name": "What participants can tell you",
+          "detail": "You can learn expectations, vocabulary, problems and what works. You cannot learn how to design the interface, so do not ask how to improve the design.",
+          "pages": "108-109"
+        },
+        {
+          "name": "Diminishing returns",
+          "detail": "A UI has a finite set of issues; each additional participant repeats known issues and uncovers fewer new ones while costing the same.",
+          "pages": "110"
+        },
+        {
+          "name": "Sample size debate and guidelines",
+          "detail": "Nielsen: 5 users find about 80%; Spool: only 35% with 5; Faulkner: 55-100% variance. Industry average is 11 per study. Quick guide: 5 qualitative, 40 quantitative, 3-4 per group for multiple audiences, 2 minimum for agile teams.",
+          "pages": "111"
+        },
+        {
+          "name": "Adjusting sample size",
+          "detail": "Increase for summative, quantitative, critical or dangerous designs, inexperienced teams, hi-fi sites, multiple user groups and near-complete problem discovery. Decrease for formative, qualitative, tight budgets, low-fi designs and experienced teams.",
+          "pages": "112-113"
+        },
+        {
+          "name": "Recruiting requirements and screener",
+          "detail": "Selection follows personas. Document groups, characteristics and numbers, get approval, then write the screener: introduction, screening questions, confirmation of qualified people and termination of others.",
+          "pages": "116-120"
+        },
+        {
+          "name": "Recruiter options",
+          "detail": "In-house recruiting is cheaper and gives control but takes time. Agencies cost about $125 per recruit, bring expertise and databases of willing candidates.",
+          "pages": "119"
+        },
+        {
+          "name": "Incentives and scheduling",
+          "detail": "About $100 per hour for external participants; gift cards for remote; food for internal staff; some organisations forbid incentives. Sessions run about an hour with 15-30 minutes between; backups take the last slot of the day, floaters cover half a day.",
+          "pages": "121-122"
+        },
+        {
+          "name": "Tasks vs scenarios",
+          "detail": "Tasks are brief and direct, for when no background is needed. Scenarios add a story, motivation and context plus an action, use the user's words, are unambiguous, and never give the steps or the answer.",
+          "pages": "125-127"
+        },
+        {
+          "name": "Comparison studies",
+          "detail": "The aim is usually to learn what is good in each design rather than crown a winner. Within-subjects (everyone tests all designs) needs counterbalancing; between-subjects (one design each) does not.",
+          "pages": "129-130"
+        },
+        {
+          "name": "Qualitative vs quantitative data",
+          "detail": "Qualitative: observation-based ratings (2 success, 1 difficulty, 0 fail) and insights into paths, mental model and errors. Quantitative: success, error and efficiency metrics. Comments are subjective but worth collecting, and quotes are stronger in the first person.",
+          "pages": "135-137"
+        },
+        {
+          "name": "Facilitator, observer and guest roles",
+          "detail": "The facilitator puts the participant at ease, handles paperwork, runs the protocol and talks as little as possible. The observer takes notes, tracks metrics and equipment and prompts the facilitator. Guests watch without interfering; their questions go via the observer to the facilitator.",
+          "pages": "138-140"
+        }
+      ],
+      "principles": [
+        "Run more studies rather than bigger studies; several small rounds beat one big test (pp. 111, 114)",
+        "Base protocol questions on UX and organisational issues, and get stakeholder consensus on the tasks (pp. 123-124)",
+        "Include expected responses, expected paths and measurement criteria in the protocol (p. 131)",
+        "Pilot the complete test a few days ahead, and normally discard the pilot data (p. 133)",
+        "End with post-test questions and give people time to think before answering (p. 128)",
+        "Get approval for the research before writing the screener (p. 118)",
+        "Pay backups even when they are cancelled (p. 122)"
+      ],
+      "methods": [
+        {
+          "name": "Iterative rounds of testing",
+          "when": "When improving a design under a fixed participant budget.",
+          "steps": [
+            "Test with about five users",
+            "Redesign to fix the issues found",
+            "Test again with five new users",
+            "Repeat for a third round"
+          ],
+          "pages": "114"
+        },
+        {
+          "name": "Developing the protocol",
+          "when": "When turning research goals into test questions.",
+          "steps": [
+            "List UX and organisational issues",
+            "Identify critical or frequent tasks",
+            "Get stakeholder agreement",
+            "Write tasks or scenarios for approved tasks",
+            "Add expected responses, paths and rating criteria",
+            "Add post-test questions"
+          ],
+          "pages": "123-132"
+        },
+        {
+          "name": "Pilot test",
+          "when": "After preparation, before the real sessions.",
+          "steps": [
+            "Run the whole test with all materials",
+            "Use a real participant if possible",
+            "Check flow and time the session",
+            "Revise materials and re-pilot if needed"
+          ],
+          "pages": "133"
+        }
+      ]
+    },
+    {
+      "title": "Section 4: Early Prototype Testing",
+      "overview": "Looks at testing before detailed design: concept testing, benchmarking existing designs, and testing low-fidelity prototypes. Introduces four early techniques: expectancy, performance, visual affordance and brand definition tests.",
+      "concepts": [
+        {
+          "name": "Concept testing",
+          "detail": "Not strictly usability testing. It asks whether the product is needed and understood, usually through specialised interviews, and fits lean-startup and MVP validation.",
+          "pages": "145"
+        },
+        {
+          "name": "Early testing of existing designs",
+          "detail": "Used for benchmarking (metrics to compare with a new version) and as a starting point that documents weaknesses, strengths and missing features. Uses performance tests with small samples; matching participants to the persona is critical.",
+          "pages": "146-147"
+        },
+        {
+          "name": "Early prototype test",
+          "detail": "A test of the UI's foundation, often on paper or wireframes. It checks fit with the mental model and workflow, content organisation, high-level navigation and new interactive elements, and is the most cost-effective kind of test.",
+          "pages": "148"
+        },
+        {
+          "name": "Purpose of prototyping",
+          "detail": "Prototypes exist to support iteration, so use fast, easily edited tools and control the effort invested. Resistance to change grows with the effort already put in, from sketches up to production pages.",
+          "pages": "149"
+        },
+        {
+          "name": "Low-fidelity prototypes",
+          "detail": "Quick to change, free of technology constraints, focused on page design and task flow, and both users and designers are more open to critique. They may confuse some users and do not test controls, realistic technical behaviour or graphics.",
+          "pages": "150"
+        },
+        {
+          "name": "Test-to-question mapping",
+          "detail": "Initial mental model: expectancy test. Navigation design: performance test. Affordance: visual affordance test. Brand message: brand definition test.",
+          "pages": "152"
+        },
+        {
+          "name": "Expectancy test",
+          "detail": "Asks for the participant's initial understanding of the purpose, value and benefit of the product, usually first in the session. It reveals mental model, vocabulary and experience level, though novices may not grasp what a wireframe represents.",
+          "pages": "153-156"
+        },
+        {
+          "name": "Performance test",
+          "detail": "Participants work through scenarios while thinking aloud; the focus is on performance, not opinions. It reveals navigation problems and effective features, but cannot cover every task and thinking aloud slows people down.",
+          "pages": "157-158"
+        },
+        {
+          "name": "Visual affordance test",
+          "detail": "Affordance is the visual quality that tells users how an object is used; non-clickable items that look clickable have false affordances. The test checks whether interactive elements are seen as interactive and can be run cheaply with click tracking.",
+          "pages": "160-163"
+        },
+        {
+          "name": "Brand definition test",
+          "detail": "Participants pick words (for example five from a list) that describe their impression of the design. It informs the mental model and is cheap to run unmoderated, but may be seen as encroaching on marketing research.",
+          "pages": "164-166"
+        }
+      ],
+      "principles": [
+        "Run the expectancy test before performance tasks (p. 153)",
+        "Do not ask for think-aloud or other questions when behaviour is timed or rapid interaction is required (p. 157)",
+        "Keep prototypes fast to create and easy to edit; use the tool your colleagues use (p. 149)",
+        "Focus on performance, not opinions (p. 157)",
+        "Visual affordance testing works best alongside other performance tests (p. 163)",
+        "Consider cultural context and digital literacy when interpreting first impressions (p. 153)"
+      ],
+      "methods": [
+        {
+          "name": "Expectancy test",
+          "when": "To evaluate the initial mental model.",
+          "steps": [
+            "Show the interface before any tasks",
+            "Ask what the participant thinks it does",
+            "Ask what they expect under each main category",
+            "Note vocabulary and mismatches"
+          ],
+          "pages": "153-155"
+        },
+        {
+          "name": "Performance test",
+          "when": "To evaluate navigation design.",
+          "steps": [
+            "Present scenarios",
+            "Encourage thinking aloud unless timing",
+            "Watch and listen",
+            "Record path, problems and rating"
+          ],
+          "pages": "157-158"
+        },
+        {
+          "name": "Visual affordance test",
+          "when": "To check that clickable elements look clickable.",
+          "steps": [
+            "Show the screen",
+            "Ask where the participant could click",
+            "Ask what they expect an element to do",
+            "Compare with the real interactive elements"
+          ],
+          "pages": "160-163"
+        },
+        {
+          "name": "Brand definition test",
+          "when": "To check the brand message conveyed.",
+          "steps": [
+            "Show the design",
+            "Provide a list of descriptive words",
+            "Ask the participant to select a few that fit their impression",
+            "Tally against the target brand perception"
+          ],
+          "pages": "164-165"
+        }
+      ]
+    },
+    {
+      "title": "Section 5: Advanced Prototype Testing",
+      "overview": "Covers testing of medium and high-fidelity prototypes for detailed design, using a Texas Instruments education site as a case study. Ends with summative validation testing and how it differs from user acceptance testing.",
+      "concepts": [
+        {
+          "name": "Early vs advanced prototypes",
+          "detail": "Early prototypes suit testing navigation and labelling systems; advanced prototypes suit testing detailed design such as page-level navigation, presentation, content and interaction.",
+          "pages": "171"
+        },
+        {
+          "name": "Advanced prototype test",
+          "detail": "A test of the detailed design on medium or high-fidelity, often semi-functioning, prototypes. It validates the mental model and navigation, evaluates page flow, interaction and detail, uncovers technology issues and covers pages missing from earlier prototypes.",
+          "pages": "172"
+        },
+        {
+          "name": "Page-level details tested",
+          "detail": "Content, page flow, editorial style, page-level controls and interaction, graphics and consistency.",
+          "pages": "172"
+        },
+        {
+          "name": "Strengths and limitations",
+          "detail": "Strengths: deeper feedback, realistic appearance and interaction, validates technical feasibility, enables realistic accessibility testing. Limitations: development investment, harder to change, and users are less likely to be critical.",
+          "pages": "173"
+        },
+        {
+          "name": "Test-to-question mapping",
+          "detail": "Actual usage: free exploration test. Content organisation and navigation: performance test. Layout, task flow, controls and content: visual affordance test or eye tracking. Also WCAG validation, touch-target testing, core web vitals and multi-device testing.",
+          "pages": "174"
+        },
+        {
+          "name": "Performance tests on advanced prototypes",
+          "detail": "Same scenario-based approach as early tests, but participants interact more. Additional issues appear: layout, terminology, typography, colour, graphics, controls, error handling and link placement.",
+          "pages": "175"
+        },
+        {
+          "name": "Usability criteria",
+          "detail": "Measurable targets set in advance, as in the case study: 70% completing each task, 80% able to buy a calculator, 95% able to find classroom exercises, and average ratings of 4 out of 5 for ease of use and satisfaction.",
+          "pages": "178"
+        },
+        {
+          "name": "Summative validation",
+          "detail": "Risk management to avoid releasing a problematic product. It only measures (timing, success or failure, satisfaction ratings) without probes, comparing against benchmarks such as earlier versions or competitors.",
+          "pages": "182-183"
+        },
+        {
+          "name": "UAT vs validation",
+          "detail": "UAT is done by QA staff to confirm the software matches written requirements and all parts work. Validation has representative users attempt common, frequent, critical and suspect tasks on the finished design.",
+          "pages": "184"
+        }
+      ],
+      "principles": [
+        "Do not probe in a validation test; just measure (p. 182)",
+        "Set usability criteria before testing so results can be judged against them (p. 178)",
+        "Formative evaluation guides the design; summative evaluation assesses the finished experience (p. 182)",
+        "Validation tasks should include known common problems, high-frequency, critical and suspect tasks (p. 184)",
+        "Expect users to be less critical of polished prototypes (p. 173)"
+      ],
+      "methods": [
+        {
+          "name": "Free exploration test",
+          "when": "To see how an advanced prototype would actually be used.",
+          "steps": [
+            "Give the participant the prototype without set scenarios",
+            "Observe what they choose to explore",
+            "Note how choices are made"
+          ],
+          "pages": "174"
+        },
+        {
+          "name": "Validation test",
+          "when": "At the end of development to manage release risk.",
+          "steps": [
+            "Define benchmarks and criteria",
+            "Select common, frequent, critical and suspect tasks",
+            "Have representative users attempt them without probing",
+            "Record time, success or failure and satisfaction ratings"
+          ],
+          "pages": "182-184"
+        }
+      ]
+    },
+    {
+      "title": "Section 6: Analysis and Reporting",
+      "overview": "Presents a six-step process from raw session data to follow-up, with guidance on prioritising findings, writing recommendations and choosing a reporting format. Closes with when and how to use descriptive versus inferential statistics.",
+      "concepts": [
+        {
+          "name": "Six steps",
+          "detail": "1 Tabulate data. 2 Analyse data and list findings. 3 Prioritise findings. 4 Create redesign recommendations. 5 Create a management presentation or report. 6 Follow up.",
+          "pages": "217"
+        },
+        {
+          "name": "Step 1: Tabulate",
+          "detail": "Consolidate ratings, paths, comments, measures and your own insights into a spreadsheet, adding observers' input. Avoid jumping to redesign at this point, and sanity-check the numbers since about 90% of business spreadsheets contain an error.",
+          "pages": "189-191"
+        },
+        {
+          "name": "Step 2: Analyse",
+          "detail": "Identify what worked and what did not, and why; compare with criteria; look for common errors, successful cues, and differences by group or outliers. Observations can be grouped by categories such as Visual/Intellectual/Memory/Motor or Navigation/Content/Presentation/Interaction.",
+          "pages": "192-197"
+        },
+        {
+          "name": "Step 3: Prioritise",
+          "detail": "Rank by effect on business and UX objectives, number of people affected, time lost, learnability, errors, satisfaction and effectiveness. One person can do it, but a business-plus-UX team is better.",
+          "pages": "198-200"
+        },
+        {
+          "name": "Step 4: Recommend",
+          "detail": "Brainstorm the exact problem, its root cause (mental model mismatch, human-factors limits, unfamiliarity, confusing elements) and a specific sketched solution. Recommendations must be effective, usable and implementable.",
+          "pages": "201-203"
+        },
+        {
+          "name": "Step 5: Delivery formats",
+          "detail": "Quick list (immediate, but short-term focus), Top 10 list (simple, may omit results), full report (thorough, but long and slow), presentation (engaging, hard to schedule), working meeting (real-time, little documentation).",
+          "pages": "204"
+        },
+        {
+          "name": "Report structure and content",
+          "detail": "Introduction, executive summary, findings and recommendations by task or page, recap and next steps. Include positive findings, charts, screenshots, highlight videos, one high-priority finding per slide, wireframes of fixes and developer level-of-effort estimates.",
+          "pages": "205-213"
+        },
+        {
+          "name": "Step 6: Follow up",
+          "detail": "Meet key managers, act as the user advocate within development, plan further research and keep the executive champion informed. Compromise on minor issues but hold firm on key UX issues.",
+          "pages": "216"
+        },
+        {
+          "name": "Descriptive vs inferential statistics",
+          "detail": "Descriptive statistics (counts, percentages, averages, standard deviations) describe only the sample. Inferential statistics (margin of error, confidence level, t-tests, ANOVA) make claims about the population and need large samples.",
+          "pages": "218-219"
+        },
+        {
+          "name": "Margin of error and confidence level",
+          "detail": "Margin of error is the plus-or-minus sampling error between sample and population; confidence level is the accepted risk of error. Example: 5 of 10 gives 24-76% at 95% confidence, while 30 of 60 gives 38-62%.",
+          "pages": "222-224"
+        },
+        {
+          "name": "Reporting small qualitative studies",
+          "detail": "Frame the study as expert, exploratory and observational. Use video clips and obvious trends, avoid counts or percentages that suggest false precision, and present the solution.",
+          "pages": "220-221"
+        }
+      ],
+      "principles": [
+        "For qualitative data present observations, not statistics; for quantitative data present margin of error and confidence interval (p. 206)",
+        "Always include positive findings (p. 206)",
+        "Focus the presentation on insights, findings and recommendations rather than raw data (p. 208)",
+        "Avoid generic recommendations such as 'make it more obvious' (p. 203)",
+        "Tailor the report to its audience (p. 204)",
+        "Do not use statistical significance to describe groups unless samples are large (p. 194)",
+        "Recommend both short-term easy fixes and long-term strategic improvements (p. 208)",
+        "Address high-priority findings first (p. 201)"
+      ],
+      "methods": [
+        {
+          "name": "Affinity analysis for prioritising",
+          "when": "When a cross-functional team must agree priorities.",
+          "steps": [
+            "Assemble opinion leaders from business, IT, UX and marketing",
+            "Agree two criteria",
+            "Give each person their own colour of sticky notes",
+            "For each finding, everyone places a note along the two axes",
+            "Take a rough average and record it on the findings spreadsheet"
+          ],
+          "pages": "199-200"
+        },
+        {
+          "name": "Developing a redesign recommendation",
+          "when": "For each high-priority finding.",
+          "steps": [
+            "State the precise problem observed",
+            "Identify the root cause",
+            "Sketch a specific solution",
+            "Check it is effective, usable and implementable with developers"
+          ],
+          "pages": "203"
+        }
+      ]
+    },
+    {
+      "title": "Section 7: Unmoderated Remote Testing",
+      "overview": "Describes tests run without a facilitator: first-impression tests, unmoderated interviews, unmoderated performance tests and reverse card sorts. Weighs the reach and economy of unmoderated work against the loss of probing.",
+      "concepts": [
+        {
+          "name": "Moderated vs unmoderated",
+          "detail": "In moderated testing a facilitator presents tasks and probes, in person or over a live link. In unmoderated testing nobody can probe; sessions are recorded or responses collected by specialised software.",
+          "pages": "229"
+        },
+        {
+          "name": "Unmoderated expectancy test",
+          "detail": "The expectancy test of initial understanding can be run as a standalone unmoderated test or ahead of a performance test.",
+          "pages": "230"
+        },
+        {
+          "name": "Five second test",
+          "detail": "A single screen image is shown for five seconds, then one question is asked about it. Automation makes large samples economical, but participants may not match the persona or may be 'professional' participants.",
+          "pages": "231"
+        },
+        {
+          "name": "Unmoderated interviews",
+          "detail": "Questions are emailed or presented one at a time by software, answered by text, audio or video. Good for a baseline, for trialling an interview script and for sensitive topics; no clarification is possible.",
+          "pages": "232"
+        },
+        {
+          "name": "Unmoderated performance testing",
+          "detail": "Follows the moderated sequence on a platform that records screen, video and audio. Works for low and high-fidelity prototypes, websites and mobile apps, and needs screening criteria or a selected participant list.",
+          "pages": "233-234"
+        },
+        {
+          "name": "Strengths of unmoderated testing",
+          "detail": "Lower cost, larger samples, any location, flexible timing, rapid responses, less moderator bias, familiar environment, ability to split research into single tasks, and suitability for validation testing.",
+          "pages": "235"
+        },
+        {
+          "name": "Limitations of unmoderated testing",
+          "detail": "No probing, possibly inadequate or repeat participant pools, professional participants, distractions, bias toward tech-savvy people, no help with technical issues and the need for special software.",
+          "pages": "236"
+        },
+        {
+          "name": "Information architecture",
+          "detail": "The combination of organisation, labelling and navigation schemes; the structural design of an information space so that tasks can be completed and content reached intuitively.",
+          "pages": "237-238"
+        },
+        {
+          "name": "Reverse (closed) card sort",
+          "detail": "Participants are shown the existing top-level categories and asked where they would go for given items. It validates the categories and exposes confusing labels; online tools tabulate results, though their analysis can confuse non-statisticians.",
+          "pages": "239-242"
+        }
+      ],
+      "principles": [
+        "Use unmoderated testing when issues are simple and need no probing (p. 236; also p. 79)",
+        "Analyse unmoderated performance data the same way as moderated data (p. 234)",
+        "Run a reverse card sort after categories are defined, to check labels and findability (p. 241)",
+        "Watch for professional participants who do not match real users (pp. 231, 236)",
+        "Unmoderated testing is appropriate for validation testing (p. 235)"
+      ],
+      "methods": [
+        {
+          "name": "Unmoderated performance test",
+          "when": "For larger samples or dispersed users on simple issues.",
+          "steps": [
+            "Prepare screening criteria, designs, tasks and questions",
+            "The platform records screen, video and audio",
+            "Recordings arrive once the chosen number complete",
+            "Analyse as for moderated tests",
+            "Build clip reels for stakeholders"
+          ],
+          "pages": "233-234"
+        },
+        {
+          "name": "Unmoderated reverse card sort",
+          "when": "To validate an existing set of IA categories.",
+          "steps": [
+            "Prepare a simple list of the categories",
+            "Load instructions and items into the tool",
+            "Email participants a link",
+            "Review which items were easy or hard to place and which categories confused"
+          ],
+          "pages": "239-240"
+        },
+        {
+          "name": "Five second test",
+          "when": "To capture first impressions at scale.",
+          "steps": [
+            "Show one screen image for five seconds",
+            "Ask a single question about what was seen",
+            "Summarise responses"
+          ],
+          "pages": "231"
+        }
+      ]
+    },
+    {
+      "title": "Section 8: Live-Site Analysis and Analytics",
+      "overview": "Covers quantitative evidence from live products: goal-linked metrics, A-B and multivariate testing, server logs, page tagging and click analytics, plus transaction data and direct feedback. Stresses that these show what happened but rarely why.",
+      "concepts": [
+        {
+          "name": "Metrics",
+          "detail": "Usually quantitative, large-sample, unmoderated data from live sites. For UX they document success or failure and whether revision is needed; for business they continuously evaluate objectives. Choose metrics that support product goals and tie them to conditions such as season or campaigns.",
+          "pages": "247-248"
+        },
+        {
+          "name": "A-B testing",
+          "detail": "Compares response rates to two or more versions; also called landing page optimisation, split site testing or bucket testing. Needs very large samples and can confirm the success of persuasion methods.",
+          "pages": "249-250"
+        },
+        {
+          "name": "Traditional A-B vs multivariate",
+          "detail": "Traditional A-B compares entirely different full-page designs. Multivariate compares variations in part of a page, such as button labels, headlines or offers.",
+          "pages": "249"
+        },
+        {
+          "name": "A-B strengths and limitations",
+          "detail": "Shows the impact of changes clearly, cheaply and frequently. Requires a fully functioning production site, is quantitative only and reveals which design wins but not why.",
+          "pages": "253"
+        },
+        {
+          "name": "Web-server log files",
+          "detail": "Records of pages requested, IP address, time and bytes. They cover all users over long periods on the real site and you own them; but they miss cached pages, count users behind a firewall as one, are large and say nothing about satisfaction.",
+          "pages": "254"
+        },
+        {
+          "name": "Page tagging",
+          "detail": "Small executables downloaded with a page that report on the page, visitor and actions, often to a third-party service. Can be more accurate than logs, detecting cached page opens, video views and partial form completion; returning visitors are recognised only if cookies remain.",
+          "pages": "256"
+        },
+        {
+          "name": "Web-traffic metrics",
+          "detail": "Entry and exit pages, bounce rate, most visited pages, time on page, navigation paths, first clicks and heat maps, device and browser data, demographics and referrers.",
+          "pages": "258"
+        },
+        {
+          "name": "Interpreting traffic data",
+          "detail": "Most-visited pages may be bottlenecks or error pages as well as popular content. A common exit page may mean lost interest, frustration or confusion, or that users found what they wanted.",
+          "pages": "259"
+        },
+        {
+          "name": "Click analytics caveats",
+          "detail": "Mouse movement says little because people scan with their eyes. First clicks show where people start, not why. A click heatmap, unlike eye tracking, cannot show what is ignored. Scroll reach is a reminder to keep essentials visible on first view.",
+          "pages": "260-264"
+        },
+        {
+          "name": "What traffic analysis cannot tell you",
+          "detail": "Whether users completed tasks efficiently, were satisfied with content, looked further down the page, or when and why individuals acted as they did.",
+          "pages": "265"
+        },
+        {
+          "name": "Direct feedback and survey dangers",
+          "detail": "Polls, questionnaires, comment fields and contact links give real-user feedback that skews negative and unrepresentative. People mispredict their own behaviour and do not know how they decide, and good surveys are hard to write without leading.",
+          "pages": "267-269"
+        },
+        {
+          "name": "Net Promoter Score",
+          "detail": "Likelihood to recommend on a 0-10 scale; NPS is percent promoters (9-10) minus percent detractors (0-6). Popular with executives and easy to manipulate, but it predicts poorly and does not explain why.",
+          "pages": "270"
+        }
+      ],
+      "principles": [
+        "Complement A-B testing with interviews and small-scale qualitative usability tests (p. 253)",
+        "Do not confuse descriptive and predictive analytics (p. 270)",
+        "When analytics show something odd, it is time for a moderated test (p. 260)",
+        "Make feedback easy: brief forms, clear questions, a comment option on every page (p. 271)",
+        "In surveys, 'I don't know' and 'I don't care' are different answers (p. 269)",
+        "Pick metrics that map to the product's goals (p. 248)"
+      ],
+      "methods": [
+        {
+          "name": "A-B test",
+          "when": "To measure the impact of a design change on a live site.",
+          "steps": [
+            "Prepare: load the versions and connect them to split-testing software",
+            "Conduct: software randomly assigns visitors to a version",
+            "Analyse: clicks, conversions, drop-outs and where they occurred",
+            "Present: which design performed better"
+          ],
+          "pages": "251-252"
+        }
+      ]
+    },
+    {
+      "title": "Section 9: Refining Your Facilitating Technique",
+      "overview": "Focuses on the facilitator's craft: understanding participants' state of mind, testing ethically, building rapport, presenting tasks, listening and probing without leading, and intervening appropriately. Also covers rating criteria and difficult participants.",
+      "concepts": [
+        {
+          "name": "Participant mindset",
+          "detail": "Participants feel tested and nervous, may want to please the facilitator (the experimenter effect), may be more patient than when alone, may dismiss or nit-pick problems, and may blame themselves. What they do matters more than what they say.",
+          "pages": "276"
+        },
+        {
+          "name": "Ethics of testing",
+          "detail": "People should feel the same or better about themselves at the end of the session.",
+          "pages": "277"
+        },
+        {
+          "name": "Establishing rapport",
+          "detail": "Welcome and introduce yourself, be friendly rather than analytical, speak slowly and calmly, thank them, and stress that the product is being tested, not them.",
+          "pages": "278"
+        },
+        {
+          "name": "Beginning the session",
+          "detail": "Explain the process and duration, breaks, the right to leave, and how recordings are used; obtain informed consent; explain observers or the one-way mirror. After asking for questions, wait at least 10 seconds or two breaths.",
+          "pages": "279-280"
+        },
+        {
+          "name": "Communication style",
+          "detail": "Maintain an 'evenly hovering awareness': safe, neutral, non-judgemental, with controlled body language and tone. Use active listening by repeating back and turning questions back to the participant.",
+          "pages": "281, 286"
+        },
+        {
+          "name": "Think aloud vs retrospective report",
+          "detail": "Both reveal comparable sets of problems, but think-aloud slows participants, so use retrospective reports when task time matters.",
+          "pages": "282"
+        },
+        {
+          "name": "Presenting tasks",
+          "detail": "Task cards let participants reread at their own pace and suit visual learners, but some struggle with reading. Reading tasks aloud builds rapport and gives time control, but intonation may bias.",
+          "pages": "283"
+        },
+        {
+          "name": "Presenting questionnaires",
+          "detail": "Self-completion is more objective but may be rushed and cannot be probed. Facilitator-read gives fuller answers and time control, but invites pleasing responses and bias.",
+          "pages": "284"
+        },
+        {
+          "name": "Rating criteria",
+          "detail": "Fail (0): would not have succeeded alone, timed out, stuck, would give up, or wrong but believes right. Difficulty (1): gets through with false starts, questions, errors or frustration. Success (2): completed with none of these and feels correct.",
+          "pages": "285"
+        },
+        {
+          "name": "Probing and leading questions",
+          "detail": "Probe gently to understand actions and goals using questions, not commands. Avoid wording that gives away the answer by naming the control or label; describe the user's goal instead.",
+          "pages": "287-288"
+        },
+        {
+          "name": "Intervening",
+          "detail": "Step in if the participant is hopelessly lost, unresponsive or yielding no data: give a hint, or complete a task that later tasks depend on. Never ask how they would redesign the screen.",
+          "pages": "289, 291"
+        },
+        {
+          "name": "Facilitator effect and difficult participants",
+          "detail": "With a facilitator present, users spend about twice as long and click three times as many links. Difficult types include the overly talkative, tight-lipped, wanna-be designer, unqualified, comedian, nay-sayer and yay-sayer.",
+          "pages": "290, 292"
+        }
+      ],
+      "principles": [
+        "It is the product being tested, not the participant (p. 278)",
+        "Usability testing is not a conversation; stay focused on listening (p. 286)",
+        "Accept any answer and show no extra approval for 'correct' ones (p. 286)",
+        "Do not keep asking 'Why?' (p. 286)",
+        "Wait at least two breaths before prompting or moving on (p. 281)",
+        "If asked whether they were right, say they did what you needed them to do (p. 291)",
+        "If stuck, ask what they would do if home alone (p. 291)",
+        "Users are usually not designers; do not ask them design questions (p. 289)"
+      ],
+      "methods": [
+        {
+          "name": "Opening a session",
+          "when": "At the start of every moderated session.",
+          "steps": [
+            "Welcome, introduce yourself and build rapport",
+            "Explain process, duration, breaks and right to leave",
+            "Explain recording and observers",
+            "Obtain informed consent",
+            "Invite questions and pause before starting"
+          ],
+          "pages": "278-280"
+        },
+        {
+          "name": "Gentle probing",
+          "when": "When behaviour suggests frustration, confusion or hesitation.",
+          "steps": [
+            "Note the behaviour",
+            "Ask an open, non-leading question about what they were thinking or expecting",
+            "Listen without judging",
+            "Avoid naming on-screen labels"
+          ],
+          "pages": "287-288"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "A-B test",
+      "definition": "Live-site comparison in which visitors are randomly shown alternative versions and response rates are compared."
+    },
+    {
+      "term": "Affinity analysis",
+      "definition": "Team technique for prioritising findings by placing sticky-note votes along two agreed criteria."
+    },
+    {
+      "term": "Affordance",
+      "definition": "Visual quality of an element that signals how it is to be used, such as looking clickable."
+    },
+    {
+      "term": "Backup participant",
+      "definition": "Extra participant booked for the last session of the day, paid even if cancelled."
+    },
+    {
+      "term": "Between-subjects design",
+      "definition": "Comparison study in which each participant tests only one design, so no counterbalancing is needed."
+    },
+    {
+      "term": "Brand definition test",
+      "definition": "Test in which participants choose words describing the impression given by a design's branding elements."
+    },
+    {
+      "term": "Concept testing",
+      "definition": "Early research, usually interviews, into whether a product is needed and understood before it is designed."
+    },
+    {
+      "term": "Confidence level",
+      "definition": "The accepted risk of error when generalising, e.g. results would fall within the margin of error 95% of the time."
+    },
+    {
+      "term": "Cookie testing",
+      "definition": "Informal testing from a table with treats in a busy area, suited to internal products or when incentives are barred."
+    },
+    {
+      "term": "Counterbalancing",
+      "definition": "Varying the order in which designs are presented so order effects cancel out in a within-subjects study."
+    },
+    {
+      "term": "Descriptive statistics",
+      "definition": "Numbers such as counts, percentages and averages that summarise only the sample tested."
+    },
+    {
+      "term": "Expectancy test",
+      "definition": "Early test of the user's initial mental model and expectations, usually run before performance tasks."
+    },
+    {
+      "term": "Experimenter effect",
+      "definition": "Tendency of participants to try to please the facilitator."
+    },
+    {
+      "term": "Eye tracking",
+      "definition": "Technique that records where and for how long participants fixate on a screen."
+    },
+    {
+      "term": "False affordance",
+      "definition": "An element that looks interactive, such as a button-like image, but is not."
+    },
+    {
+      "term": "Five second test",
+      "definition": "Unmoderated first-impression test showing one screen for five seconds followed by a single question."
+    },
+    {
+      "term": "Floater",
+      "definition": "Standby participant typically available for half a day, sometimes for a higher incentive."
+    },
+    {
+      "term": "Formative testing",
+      "definition": "Testing during development to check design decisions and find problems so the design can be changed."
+    },
+    {
+      "term": "Free exploration test",
+      "definition": "Test in which participants use the design without scenarios, to see how it is typically explored."
+    },
+    {
+      "term": "Guerrilla usability testing",
+      "definition": "Brief, low-cost testing with people approached in public places."
+    },
+    {
+      "term": "Inferential statistics",
+      "definition": "Statistics such as margin of error, t-tests and ANOVA that support claims about the whole population."
+    },
+    {
+      "term": "Information architecture",
+      "definition": "The organisation, labelling and navigation schemes that structure an information space."
+    },
+    {
+      "term": "Informed consent",
+      "definition": "Signed agreement confirming voluntary participation, the right to withdraw and how recordings will be used."
+    },
+    {
+      "term": "Margin of error",
+      "definition": "The plus-or-minus sampling error between a sample result and the true population value."
+    },
+    {
+      "term": "Multivariate testing",
+      "definition": "Live-site comparison of variations in part of a page, such as headlines or button labels."
+    },
+    {
+      "term": "Net Promoter Score",
+      "definition": "Percentage of promoters (9-10) minus percentage of detractors (0-6) on a 0-10 recommend scale."
+    },
+    {
+      "term": "Page tagging",
+      "definition": "Analytics method using small scripts downloaded with a page to report visitor actions."
+    },
+    {
+      "term": "Performance test",
+      "definition": "Scenario-based test observing users as they work, typically thinking aloud."
+    },
+    {
+      "term": "Pilot test",
+      "definition": "Dry run of the complete test to check flow, timing and materials; its data is normally discarded."
+    },
+    {
+      "term": "Reverse card sort",
+      "definition": "Test in which participants say under which existing category they would look for given items."
+    },
+    {
+      "term": "Scenario",
+      "definition": "Test question that gives a short story with motivation and context plus an action, without revealing the steps."
+    },
+    {
+      "term": "Screener",
+      "definition": "Questionnaire based on recruiting requirements used to qualify or terminate candidate participants."
+    },
+    {
+      "term": "Summative testing",
+      "definition": "Testing at the end of development to measure whether the design meets its goals, without probing."
+    },
+    {
+      "term": "Think-aloud protocol",
+      "definition": "Asking participants to voice their thoughts while performing tasks to expose their mental model."
+    },
+    {
+      "term": "Within-subjects design",
+      "definition": "Comparison study in which each participant tests all designs, requiring counterbalancing."
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "module": "AI",
+  "title": "AI for UX (AI for Human-Centered Design Primer)",
+  "summary": "A one-day primer on how artificial intelligence and human-centered design meet. It covers AI fundamentals and enterprise use, Human-Centered AI (HCAI) principles and agentic systems, the mindset and prompting skills needed to work with AI, a step-by-step AI-assisted UX workflow with named tools, and the broader Digital Experience Architecture view that ties UX to business outcomes.",
+  "sections": [
+    {
+      "title": "Module 1: Overview of Artificial Intelligence",
+      "overview": "Introduces what intelligence means, how AI began and how it is classified into narrow, general and super intelligence. It then shows where AI appears in customer journeys and enterprise functions, with case studies that pair business results with specific UX contributions.",
+      "concepts": [
+        { "name": "Judging intelligence", "detail": "Intelligence is multifaceted. An entity is judged on how informed and perceptive it seems, how clearly it communicates, whether it solves problems and reaches goals, whether it learns and adapts, and whether it creates new ideas.", "pages": "6-7" },
+        { "name": "Characteristics of intelligence", "detail": "Nine traits adapted from Nilsson: reasoning, perception, natural language communication, motion and manipulation, learning, representing knowledge, planning, social awareness and skills, and general intelligence. General intelligence means combining the others to handle new, unexpected or undefined problems.", "pages": "8-9" },
+        { "name": "Birth of AI", "detail": "John McCarthy and colleagues secured workshop funding in 1955 and coined the term 'Artificial Intelligence'. The 1956 Dartmouth Conference, which explored machine simulation of learning, language and problem solving, is treated as the official birth of the field.", "pages": "11" },
+        { "name": "Popular culture vs reality", "detail": "Real AI research moved slowly because of funding limits, while films and TV kept the idea alive. That raised awareness but created unrealistic expectations and the mistaken belief that AI is only a futuristic, robot-shaped technology.", "pages": "12" },
+        { "name": "ANI, AGI, ASI", "detail": "Artificial Narrow AI handles very specific tasks and is described as lacking the capacity to learn. Artificial General AI can learn and mimic basic human thinking. Artificial Super AI is a theoretical model that would exceed human capacity to use and synthesise knowledge.", "pages": "13, 16" },
+        { "name": "Fragmented nature of current AI", "detail": "Today's AI is narrow and distributed across devices, services and apps, so users often touch only one part of a wider ecosystem. Understanding it means breaking it into intelligent components that act as building blocks.", "pages": "14" },
+        { "name": "Building blocks of narrow AI", "detail": "Four blocks: computer vision (image, text/handwriting, video), intelligent analytics (search, forecasting, anomaly detection), intelligent automation (virtual assistance/RPA, IoT, robotics, autonomous vehicles) and natural language processing (generation, recognition, sentiment analysis).", "pages": "15" },
+        { "name": "Tests for general AI", "detail": "Turing Test: a human cannot tell the machine from a person in text-only conversation. Coffee Test: make coffee in a typical home unaided. Robot College Student Test: enrol and graduate. Employment Test: perform a range of human jobs.", "pages": "17" },
+        { "name": "Subsets of AI", "detail": "Machine Learning learns patterns from data without explicit programming. Deep Learning is ML with artificial neural networks. Generative AI creates new artifacts resembling its source data. NLP deals with human language, LLMs are probabilistic language models with billions of parameters, and Conversational AI is the NLP subset for chatbots and virtual agents.", "pages": "18-19" },
+        { "name": "AI in enterprises", "detail": "AI is applied across operations, customer service, HR, strategy and decision support, IT security, marketing and sales, and finance. Typical uses include intelligent process automation, churn prediction, candidate screening, threat detection, segmentation and forecasting.", "pages": "20-22" },
+        { "name": "Enterprise case studies", "detail": "Spotify Discover Weekly (over 2.3 billion streams a month), Starbucks predictive ordering (20% engagement boost), L'Oreal consultations (20% online sales, 25% retention), Toyota predictive maintenance (40% fewer unexpected breakdowns, 15% satisfaction rise), Delta (12% satisfaction, 10% fewer complaints), Hilton chatbots (20% more positive feedback, 10% shorter check-in), Adobe (15% engagement, 10% conversion), Amazon chatbots (over 75% of inquiries handled autonomously), Nordstrom supply chain.", "pages": "24-32" },
+        { "name": "AI application areas in the UX process", "detail": "AI supports review mining, data-driven personas, brainstorming, qualitative analysis, design idea evaluation, UI generation, design inspiration, UI optimisation, visual saliency prediction, aesthetic analysis, visual error detection and user testing.", "pages": "34-35" }
+      ],
+      "principles": [
+        "UX bridges complex AI technology and usable application by making AI intuitive and accessible to a wide range of users (p. 23)",
+        "Explain why a recommendation was made or how a decision was reached, without overwhelming the user, to build trust (p. 23)",
+        "Reduce mental effort by presenting only relevant information and guiding users through key actions (p. 23)",
+        "Provide feedback channels so the AI system keeps evolving to meet user needs (p. 23)",
+        "Consider potential bias and user feedback so outputs stay fair and ethically aligned (p. 23)",
+        "Integrate AI features seamlessly into existing flows and encourage implicit feedback such as skips or favourites (p. 24)",
+        "Make AI alerts timely, clear, non-intrusive and actionable, for example pointing to a next step (pp. 27-28)",
+        "Turn large datasets into clear dashboards and alerts so AI insights are actionable across roles (p. 32)"
+      ],
+      "methods": [
+        { "name": "Assessing a product against characteristics of intelligence", "when": "When you need to judge how 'intelligent' a product such as a smart speaker really is", "steps": ["List the characteristics: reasoning, perception, language, motion, learning, knowledge representation, planning, social awareness, general intelligence", "Rate which the product shows and which it lacks", "Conclude whether it is narrow AI working inside a designated function"], "pages": "8-10" },
+        { "name": "Spotting AI opportunities in a project", "when": "When reflecting on where AI could serve business goals and user experience", "steps": ["Pick a product or service", "Check capability types: personalisation, proactive resolution, predictive next best action, real-time response, engagement, advisory agents, behaviour insights, decision support, analysis and visualisation", "Tie each chosen capability to a business goal and an experience gain"], "pages": "33" }
+      ]
+    },
+    {
+      "title": "Module 2: Human-Centered and Agentic AI Systems",
+      "overview": "Starts from well-known AI failures and bias cases, then defines Human-Centered AI and its eight guiding principles with industry examples. It shows how HCD activities run alongside the AI development lifecycle and closes with agentic AI and what UX contributes to it.",
+      "concepts": [
+        { "name": "AI failures", "detail": "McDonald's ended an AI drive-thru trial after order misunderstandings. Grok hallucinated a vandalism accusation after misreading a basketball idiom. Air Canada's chatbot gave wrong refund information and a tribunal held the airline liable for the difference.", "pages": "41-43" },
+        { "name": "AI bias in real life", "detail": "Examples include diagnostic systems less accurate for black patients, an Amazon hiring algorithm favouring words common on men's resumes, ad systems showing high-paying jobs more to men, image generators depicting older professionals only as men, and predictive policing reinforcing profiling through historical arrest data.", "pages": "44" },
+        { "name": "New paradigms", "detail": "Three shifts: from simple interaction to human-led collaboration with autonomous agents; from isolated human intelligence to human-machine hybrid intelligence; and from UI usability to explainable AI (XAI), which tackles the 'AI black box' that undermines trust.", "pages": "45" },
+        { "name": "Human-Centered AI (HCAI)", "detail": "A design approach that puts human needs and values first in creating, implementing and using AI, maximising benefit and minimising harm. Its user-technology-ethics framework combines technology (human plus machine intelligence), user (controllable, intuitive, transparent) and ethics (fairness, privacy, human values).", "pages": "46" },
+        { "name": "Nested HCAI levels", "detail": "Individual human-AI systems (human-in/on-the-loop), intelligent ecosystems (ecosystem-in-the-loop) and sociotechnical systems (society-in-the-loop). For autonomous vehicles: driver and onboard AI; coordination among vehicles and traffic networks; and standards, public awareness, privacy, security and governance.", "pages": "47" },
+        { "name": "Eight HCAI guiding principles", "detail": "Transparency and Explainability; User Control and Empowerment; Ethical Alignment; User Experience; Human Augmentation and Collaboration with AI; Safety and Robustness; Accountability; Sustainability.", "pages": "49" },
+        { "name": "Transparency and Explainability", "detail": "Clear explanations of how the AI decides, so users can trust it and choose well. Data provenance, disclosing training data sources, is one route (IBM Watson); Google's Explainable AI tools help developers interpret model decisions.", "pages": "50-51" },
+        { "name": "User Control and Empowerment", "detail": "Users should be able to understand, shape and regulate AI behaviour. Delivered through customisation (Netflix feedback on recommendations) and feedback mechanisms (Google Maps reporting and edits).", "pages": "52-53" },
+        { "name": "Ethical Alignment", "detail": "Covers fairness (mitigating algorithmic bias, Microsoft Fairlearn), privacy (anonymisation; Google Federated Learning keeps data on the device) and data security (Apple's on-device processing for Siri).", "pages": "54-56" },
+        { "name": "Augmentation, safety, robustness, accountability", "detail": "Augmentation: the da Vinci surgical system adds precision and tremor filtering while the surgeon stays in control. Safety: ADAS in Volvo buses. Robustness comes from consistent output (Alexa) and predictability (Office 365). Accountability keeps humans answerable and uses ongoing governance (GPT-3 safeguards, Facebook moderation).", "pages": "57-63" },
+        { "name": "Integration of HCD and AI lifecycles", "detail": "The AI lifecycle runs from problems and requirements through data, design and model selection, training, integration, testing, deployment and monitoring. HCD steps (user requirements, design prototype, evaluation with users, usability testing, post-release feedback) run concurrently with it.", "pages": "65-67" },
+        { "name": "Agentic AI", "detail": "Autonomous systems that pursue complex goals with minimal human intervention, a step beyond traditional and generative AI. Core traits are autonomy, adaptability and independent decision-making using reinforcement and meta-learning. The agents market was USD 5.40 billion in 2024 with a projected 45.8% CAGR for 2025-2030.", "pages": "70-72" }
+      ],
+      "principles": [
+        "Disclose data sources and explain decisions so users can trust AI output (p. 50)",
+        "Give users customisation and feedback mechanisms so they can steer and correct the AI (pp. 52-53)",
+        "Mitigate algorithmic bias, anonymise data and minimise data sent to servers (pp. 54-56)",
+        "Design AI to amplify human capability while the human keeps critical decisions (p. 58)",
+        "Build robustness through consistent output and predictable behaviour across scenarios (pp. 60-61)",
+        "Keep humans accountable for AI actions and monitor systems continuously (pp. 62-63)",
+        "In agentic systems, balance autonomy with the user's ability to intervene or override (p. 74)",
+        "Anticipate AI mistakes and design the error handling in advance (p. 74)"
+      ],
+      "methods": [
+        { "name": "HCD additions to the LLM lifecycle", "when": "When planning human-centered activities alongside each stage of building a language model", "steps": ["Requirements: involve users and stakeholders in human-centered objectives such as ethics, safety, transparency and accessibility", "Data: use inclusive, fair, balanced multimodal data with human oversight and proactive privacy handling", "Model selection: favour explainable architectures and human-in-the-loop or human-on-the-loop oversight", "Training: add human feedback loops, ethical reviews and continuous bias audits", "Evaluation: test iteratively with real users on interpretability, relevance and ethical impact", "Deployment: provide usable interfaces, explainability, prompt customisation and feedback options", "Monitoring: gather user feedback, watch ethical and cultural issues, tell users about changes and validate updates"], "pages": "66-67" },
+        { "name": "Mapping HCAI levels for a use case", "when": "When analysing a new AI service across its human, ecosystem and societal layers", "steps": ["Identify the individual human-AI system", "Identify the intelligent ecosystem of interacting systems", "Identify the sociotechnical layer: standards, awareness, privacy, governance"], "pages": "47-48" },
+        { "name": "UX contributions to agentic AI", "when": "When designing the human side of autonomous agents", "steps": ["Balance autonomy and user control", "Build trust by making decision processes understandable", "Simplify complex and multi-agent workflows", "Design for errors", "Ensure accessibility", "Create personas for AI agents acting on behalf of people"], "pages": "74" }
+      ]
+    },
+    {
+      "title": "Module 3: Building Mindsets to Adopt AI Tools",
+      "overview": "Reviews research on how AI changes individual and team performance, functional boundaries, emotions and critical thinking. It then teaches prompt engineering practices and applies them to UX activities such as review mining, personas, research planning, qualitative analysis and ideation.",
+      "concepts": [
+        { "name": "AI and performance", "detail": "Teams without AI beat individuals without AI. Individuals with AI matched traditional teams. Teams with AI scored highest overall but not significantly above individuals with AI, yet were far more likely to produce top-10% solutions. AI should complement teamwork, not replace it.", "pages": "79" },
+        { "name": "AI diffuses functional boundaries", "detail": "Without AI, balanced solutions came from cross-functional teams. With AI, both R&D and commercial people, alone or in teams, produced integrated technical-plus-market solutions, and less experienced professionals could excel.", "pages": "80" },
+        { "name": "AI and emotional experience", "detail": "Individuals using AI reported more excitement, energy and enthusiasm and less anxiety and frustration. Their emotional experience was comparable to or better than that of people working in human teams.", "pages": "81" },
+        { "name": "AI and critical thinking", "detail": "A Microsoft study of knowledge workers found GenAI raises efficiency but can reduce critical engagement and create dependency. More confidence in GenAI goes with less critical thinking effort. Work shifts from gathering to verifying, from solving to integrating AI responses, and from executing to overseeing.", "pages": "82" },
+        { "name": "Prompt engineering", "detail": "The practice of crafting prompts to get suitable AI output. No single fixed source of best practice exists yet; guidance comes from UX firms, AI communities, HCI and NLP research, and platform documentation.", "pages": "83" },
+        { "name": "Articulation barrier", "detail": "Prompt-driven AI depends on writing detailed prompts. About 50% of people in developed countries have low literacy, and writing is harder than reading, so even more people are likely to struggle with prompting.", "pages": "84" },
+        { "name": "Prompt augmentation", "detail": "Interface features that enhance or expand prompts so the AI understands intent. Examples: a prompt builder with dropdowns (Kling), parameterised UI (ChatGPT Canvas), related prompts (Perplexity) and style galleries (Runway).", "pages": "85" },
+        { "name": "Data-driven personas", "detail": "Personas that AI derives from numerical data give structured pictures of user groups. They are a starting point to be reviewed and enriched with expectations, values, pain points and routines.", "pages": "96" },
+        { "name": "AI in research and analysis", "detail": "GenAI can draft interview guides and surveys, mine reviews, find recurring themes in qualitative data and propose user flows including edge cases. Teams should review, regenerate with their own input and ask for the sources and standards used.", "pages": "94-102" }
+      ],
+      "principles": [
+        "Be specific, clear and detailed; combine constraints with freedom to get targeted output (p. 86)",
+        "Give context about users, the product and business objectives (p. 87)",
+        "State the desired format and length of the response (p. 88)",
+        "Break complex tasks into smaller prompts (p. 89)",
+        "Set the tone and assign a persona or role (p. 90)",
+        "Treat the first answer as a foundation and iterate with follow-up prompts (p. 91)",
+        "Ask for reasoning and supply examples to steer output (p. 92)",
+        "Use open-ended prompts for creativity, but keep final refinement and validation with the human expert (p. 93)"
+      ],
+      "methods": [
+        { "name": "Review mining with AI", "when": "When large volumes of user reviews need to be turned into UX insights", "steps": ["Supply review data with product context", "Prompt for insights using good prompting practice", "Review and revise the insights", "Derive next best actions for UX work"], "pages": "94" },
+        { "name": "Data-driven persona generation", "when": "When profile data is available and a first persona draft is needed quickly", "steps": ["Give the AI the profile data and context", "Generate a persona", "Review and validate as a group", "Add expectations, values, pain points and routines"], "pages": "96" },
+        { "name": "Preparing research protocols with AI", "when": "When drafting interview guides or surveys", "steps": ["Describe target users and research goals", "Generate interview questions or a mix of open and closed survey items", "Review as a team and regenerate with your input", "Ask the AI for the sources and standards behind the protocol"], "pages": "98-99" },
+        { "name": "AI-assisted qualitative analysis", "when": "When interview responses must be organised into themes", "steps": ["Provide the response data", "Ask for recurring themes", "Turn themes into actionable insights for design decisions", "Verify against the raw data"], "pages": "100" }
+      ]
+    },
+    {
+      "title": "Module 4: AI Tools for UX",
+      "overview": "Walks through a full user-centered design process for a fictional adoption platform, 'Family Connect', using a different AI tool at each of fifteen steps. Each step pairs a prompt with an output, and the outputs feed the next step.",
+      "concepts": [
+        { "name": "Application areas of AI in UX", "detail": "Review mining, data-driven personas, brainstorming, qualitative analysis, design idea evaluation, UI generation, design inspiration, UX writing, UI optimisation, visual saliency prediction, aesthetic analysis, visual error detection and user testing.", "pages": "107" },
+        { "name": "Family Connect case", "detail": "A startup aiming to make adoption of homeless and orphan children user-friendly, transparent and compassionate. The UX team works with developers, adoption experts and legal counsel, with regular feedback sessions and design reviews.", "pages": "108" },
+        { "name": "Design strategy via LLM", "detail": "Step 1 prompts an LLM such as ChatGPT with project details and asks for business goal, target audience, common tasks, technology constraints, marketing constraints, and critical success and usability criteria. The team must refine the result through review and iteration.", "pages": "110-111" },
+        { "name": "Personas and scenarios", "detail": "Step 2 uses the free Figma plug-in AI Designer (QoQo.ai is an alternative) with the user groups from the strategy. Step 3 uses an LLM with persona attributes and context of use to write realistic, emotionally grounded scenarios.", "pages": "113-118" },
+        { "name": "Task flows and IA", "detail": "Step 4 uses the AI Generator in FigJam for task flows covering user actions, decisions and system responses. Step 5 uses the AI Assistant on Octopus.do for information architecture, site maps and high-level designs.", "pages": "119-124" },
+        { "name": "Low-fidelity mock-ups and their testing", "detail": "Step 6 uses UX Pilot or its Figma plug-in, choosing mode, application type and design system alongside a prompt. Step 7 uses an LLM to draft a usability testing protocol focused on navigation clarity, ease of use and trust signals.", "pages": "125-130" },
+        { "name": "Media and content generation", "detail": "Images with Leonardo.Ai (Imagine.art for illustration style), icons and graphics with Magicon in Creatie AI, video with Invideo AI, UX copy with AI Designer in Figma, and sound effects with Eleven Labs.", "pages": "131-145" },
+        { "name": "High-fidelity screens and design system", "detail": "Step 13 uses Readdy AI, which lists screens and elements, allows edits by chain prompting, then generates editable, exportable screens. Step 14 uses Creatie AI to produce a consistent style guide from a design file.", "pages": "146-150" },
+        { "name": "Predictive attention testing", "detail": "Step 15 uses tools such as EyeQuant to simulate eye-tracking and predict visual attention. Outputs: perception map (seen or missed in the first 3 seconds), attention heatmap, hot spots, clarity map and excitingness map.", "pages": "151-152" }
+      ],
+      "principles": [
+        "Treat AI output as a draft and refine it through team review and iteration (p. 110)",
+        "Carry outputs forward: strategy feeds personas, personas feed scenarios, and all three feed task flows and IA (pp. 113-122)",
+        "Open prompts with a role and full project context before the request (p. 111)",
+        "Tell the AI what structure the output needs so it is ready for the next step (pp. 120, 129)",
+        "Keep media prompts precise and within character limits (p. 132)",
+        "Save prompts and outputs at each step for later reference (p. 153)",
+        "Try several tools, free and paid, and choose what fits (p. 154)"
+      ],
+      "methods": [
+        { "name": "AI-assisted UX workflow (15 steps)", "when": "When running a user-centered design process with AI support from idea to tested high-fidelity design", "steps": ["Design strategy (LLM)", "Personas (AI Designer in Figma)", "Scenarios (LLM)", "Task flows (FigJam AI Generator)", "IA and high-level design (Octopus.do)", "Low-fidelity mock-ups (UX Pilot)", "Low-fidelity usability test protocol (LLM)", "Images (Leonardo.Ai)", "Icons and graphics (Creatie AI Magicon)", "Video (Invideo AI)", "Text content (AI Designer)", "Sound effects (Eleven Labs)", "High-fidelity screens (Readdy AI)", "Design system (Creatie AI)", "High-fidelity attention testing (EyeQuant)"], "pages": "110-152" },
+        { "name": "Usability test protocol via LLM", "when": "When low-fidelity wireframes need a structured test plan quickly", "steps": ["Describe the app, its goal and the target participants", "State focus areas such as navigation clarity, ease of use and trust", "Ask for a structured format usable as a test script", "Review and adapt before running sessions"], "pages": "128-129" },
+        { "name": "Predictive attention analysis", "when": "When high-fidelity layouts need a fast check on visual hierarchy", "steps": ["Upload the design to an attention-prediction tool", "Read the perception, attention, hot spot, clarity and excitingness maps", "Adjust layout, colour and hierarchy"], "pages": "151-152" }
+      ]
+    },
+    {
+      "title": "Module 5: Digital Experience Architecture",
+      "overview": "Places UX inside the wider effect of digital transformation on organisations, customers and employees. It argues that design is a business growth function measured with data and ROI, and introduces Digital Experience Architecture as a unifying framework with a pyramid of maturity levels.",
+      "concepts": [
+        { "name": "Digital transformation", "detail": "The integration of digital technologies into every area of a business, changing how it operates and delivers value. Effects include data-driven decisions over intuition, streamlined processes, a culture of experimentation, agile and collaborative work methods and the need for digital skills.", "pages": "158-159" },
+        { "name": "Demanding customers and employees", "detail": "Employees expect more independence and influence, and users expect intuitive, seamless digital experiences. Organisations therefore need cohesive experiences for employees, stakeholders, customers and users.", "pages": "160" },
+        { "name": "Organisations measure differently", "detail": "Companies such as Amazon, Netflix, Spotify and LinkedIn each run on their own growth loop, so what counts as success differs. For Spotify, improved UX sits inside the loop of more users, data and listening time.", "pages": "161" },
+        { "name": "Design as a business growth function", "detail": "Raises the question of whether design is a creative or a growth function and how design and business teams see each other. Amazon's 1-Click, launched in 1999 and licensed by Apple in 2000, shows business and experience design intersecting.", "pages": "162-163" },
+        { "name": "Checkout and abandonment data", "detail": "Baymard Institute 2024: average cart abandonment is 70.19%; 22% of US shoppers abandoned an order solely over a long or complicated checkout; 25% did not trust the site with card details.", "pages": "164" },
+        { "name": "UX and ROI", "detail": "More than 50% of users have switched companies after poor experiences, 200 of 1.6 million apps account for 70% of use, and most users want personalisation. The message is to fix what is wrong or users leave.", "pages": "165" },
+        { "name": "Soft and hard dollars", "detail": "Soft dollars: more loyalty and higher NPS, more word-of-mouth referrals, productivity and efficiency gains. Hard dollars: fewer support calls, lower development spend, fewer redo cases and increased sales.", "pages": "166" },
+        { "name": "UX metrics in the customer feedback loop", "detail": "Perceived usability value is measured by SUS on live touchpoints (SUS score). Perceived visual value is measured by A/B or preference tests (rankings). Real utility value is measured by usability testing on prototypes (friction points). Results roll into a customer satisfaction index, data triangulation and, with expert reviews, customer insights.", "pages": "167" },
+        { "name": "Digital Experience Architecture (DxA)", "detail": "A construct beyond traditional UX that integrates product development, advanced technology, design, research and marketing into one framework for business success. It helps organisations create seamless, data-driven, innovative customer journeys.", "pages": "168-169" },
+        { "name": "DxA pyramid levels", "detail": "Base to apex: Usability and UX (usable, enjoyable designs); Digital Persuasion and Digital Communication (influence and conversion); CX, Innovation and Channel Strategy (innovating across touchpoints); Digital Experience Architecture (deep nesting across organisational systems); Digital Experience Championship (spearheading and replicating in the organisation).", "pages": "170" },
+        { "name": "Skills for DxA", "detail": "Requires knowledge of usability and UX, CX, AI and data analytics, digital product and platform design, digital transformation, structured innovation, branding and digital communication, trends, customer-centric strategy, market evolution, and governance and measurement of experience practices.", "pages": "171" }
+      ],
+      "principles": [
+        "Let data-driven insights, not intuition, guide key decisions (p. 159)",
+        "Design cohesive experiences across employees, stakeholders, customers and users (pp. 160, 168)",
+        "Reduce checkout length and build trust to cut abandonment (p. 164)",
+        "Fix poor experiences quickly, since most users will switch providers (p. 165)",
+        "Express UX value in both soft-dollar and hard-dollar terms (p. 166)",
+        "Triangulate SUS, preference and usability test data before drawing customer insights (p. 167)",
+        "Position design as a business growth function rather than only a creative one (pp. 162-163)"
+      ],
+      "methods": [
+        { "name": "Customer feedback program for UX metrics", "when": "When an organisation wants an ongoing, measurable view of experience quality", "steps": ["Run SUS on live touchpoints for perceived usability", "Run A/B or preference tests for perceived visual value", "Run usability tests on prototypes for real utility and friction points", "Combine scores into a customer satisfaction index", "Triangulate the data and add expert reviews to form customer insights"], "pages": "167" },
+        { "name": "Framing UX ROI", "when": "When justifying UX investment to business stakeholders", "steps": ["List hard-dollar effects: support calls, development cost, rework, sales", "List soft-dollar effects: loyalty and NPS, referrals, productivity", "Back the case with behavioural data such as abandonment rates"], "pages": "164-166" }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Agentic AI", "definition": "Autonomous AI systems that pursue complex goals with minimal human intervention, marked by autonomy, adaptability and independent decision-making." },
+    { "term": "AI black box", "definition": "The opacity of AI decision-making that hinders trust and acceptance and that explainable AI aims to overcome." },
+    { "term": "Anonymization", "definition": "Protecting privacy by unlinking data from the details of the user it came from." },
+    { "term": "Articulation barrier", "definition": "The difficulty many people have writing the detailed prompts that AI needs, linked to low literacy and writing skill." },
+    { "term": "Artificial General Intelligence (AGI)", "definition": "AI able to learn and mimic basic human thinking and handle novel situations; still a distant goal." },
+    { "term": "Artificial Narrow Intelligence (ANI)", "definition": "AI designed for very specific tasks that performs poorly outside its designated function; the category all current systems fall into." },
+    { "term": "Artificial Super Intelligence (ASI)", "definition": "A theoretical AI that would exceed human ability to use and synthesise vast data and knowledge." },
+    { "term": "Coffee Test", "definition": "A general-AI test in which a system must enter a typical home and make a cup of coffee on its own." },
+    { "term": "Conversational AI", "definition": "The subset of NLP concerned with chatbots and virtual agents that interact with people through dialogue." },
+    { "term": "Dartmouth Conference", "definition": "The 1956 meeting regarded as the official birth of AI as a research field." },
+    { "term": "Data provenance", "definition": "Disclosure of the sources of data used to train AI models, supporting transparency." },
+    { "term": "Data-driven persona", "definition": "A persona generated by AI from numerical user data, used as a starting point for richer empathetic personas." },
+    { "term": "Deep Learning", "definition": "A subset of machine learning that uses artificial neural networks to imitate how the human brain learns." },
+    { "term": "Digital Experience Architecture (DxA)", "definition": "A framework extending beyond UX that unifies product development, technology, design, research and marketing to drive business success." },
+    { "term": "Digital Transformation", "definition": "Integration of digital technologies into all areas of a business, changing how it operates and delivers value." },
+    { "term": "Employment Test", "definition": "A general-AI test in which a system shows intelligence by successfully performing various human jobs." },
+    { "term": "Explainable AI (XAI)", "definition": "Approaches and tools that make AI outputs and decisions understandable to people." },
+    { "term": "Federated Learning", "definition": "A technique that lets models learn from user data without that data leaving the user's device." },
+    { "term": "Generative AI", "definition": "The subset of machine learning that learns from existing artifacts and produces new, original ones that resemble them." },
+    { "term": "Hallucination", "definition": "An AI output that states something false as fact, as in the Grok accusation case." },
+    { "term": "Hard dollars", "definition": "Directly countable UX returns such as fewer support calls, lower development cost, fewer redo cases and more sales." },
+    { "term": "Human-Centered AI (HCAI)", "definition": "A design approach that puts human needs and values first in creating and using AI, uniting technology, user and ethics perspectives." },
+    { "term": "Human-in-the-loop / Human-on-the-loop (HITL/HOTL)", "definition": "Oversight arrangements that keep people involved in or supervising AI operation for responsible management." },
+    { "term": "Hybrid intelligence", "definition": "The combination of human intelligence with machine cognitive skills such as learning and reasoning." },
+    { "term": "Large Language Model (LLM)", "definition": "A probabilistic model of natural language that learns billions of parameters from massive data to understand and generate language." },
+    { "term": "Machine Learning (ML)", "definition": "A subset of AI in which algorithms learn patterns and insights from data without explicit programming." },
+    { "term": "Natural Language Processing (NLP)", "definition": "The branch of AI concerned with how computers interpret and manipulate human language." },
+    { "term": "Perception map", "definition": "A predictive attention output showing what users will see or miss in the first three seconds." },
+    { "term": "Prompt augmentation", "definition": "Interface features that enhance or expand a user's prompt so the AI better understands the intent." },
+    { "term": "Prompt engineering", "definition": "The process of crafting prompts to obtain appropriate output from AI." },
+    { "term": "Review mining", "definition": "Using AI to extract design challenges, requirements and experience insights from user reviews." },
+    { "term": "Soft dollars", "definition": "Indirect UX returns such as higher loyalty and NPS, more referrals and productivity gains." },
+    { "term": "System Usability Scale (SUS)", "definition": "A survey instrument used in the customer feedback loop to score perceived usability on live touchpoints." },
+    { "term": "Turing Test", "definition": "A general-AI test passed when a human in text-only conversation cannot tell the machine from a person." },
+    { "term": "User-technology-ethics framework", "definition": "The HCAI model combining technological capability, user-focused control and transparency, and ethical safeguards." }
+  ]
+}

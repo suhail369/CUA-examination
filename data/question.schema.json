@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CUA exam simulator question bank",
+  "description": "Each file in data/questions/ is an array of these objects. Run `node build.js` after editing.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "module", "section", "type", "question", "options", "answer", "explanation", "distractorNotes", "source"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^(UXF|UCA|DES|UT|AI)-[0-9]{3}$", "description": "Unique, e.g. DES-017" },
+      "module": { "enum": ["UXF", "UCA", "DES", "UT", "AI"] },
+      "section": { "type": "string", "description": "Manual section the question comes from" },
+      "type": { "enum": ["factual", "scenario"], "description": "Target mix per module: 70% factual, 30% scenario" },
+      "question": { "type": "string" },
+      "options": {
+        "type": "array", "minItems": 4, "maxItems": 4, "uniqueItems": true,
+        "items": { "type": "string" },
+        "description": "Exactly four. Shuffled at runtime, so never write 'All of the above' or refer to position."
+      },
+      "answer": { "type": "integer", "minimum": 0, "maximum": 3, "description": "0-based index of the single correct option" },
+      "explanation": { "type": "string", "description": "Why the correct option is right, paraphrased from the course material" },
+      "distractorNotes": {
+        "type": "array", "minItems": 4, "maxItems": 4,
+        "items": { "type": "string" },
+        "description": "Per option: why it is wrong. Empty string at the correct index."
+      },
+      "source": {
+        "type": "object",
+        "required": ["doc", "pages"],
+        "properties": {
+          "doc": { "type": "string", "description": "e.g. 'UT Manual'" },
+          "pages": { "type": "string", "description": "PDF page number(s), e.g. '112-114'" }
+        }
+      }
+    }
+  }
+}

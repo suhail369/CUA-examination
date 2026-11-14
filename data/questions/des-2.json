@@ -1,0 +1,2502 @@
+[
+  {
+    "id": "DES-051",
+    "module": "DES",
+    "section": "Section 1: Design Is Science and Art",
+    "type": "factual",
+    "question": "In the VIMM model, which design tactic is aimed mainly at reducing the Memory load on users?",
+    "options": [
+      "Matching screen flow to the user's task flow",
+      "Providing previews and easy escapes",
+      "Designing for recognition rather than recall",
+      "Using short distances and large click targets"
+    ],
+    "answer": 2,
+    "explanation": "VIMM describes four kinds of user effort: Visual, Intellect, Memory and Motor. Memory load is minimized by keeping options visible, designing for recognition rather than recall, and remembering the user's frequent or recent activity (such as a \"Continue Watching\" list).",
+    "distractorNotes": [
+      "Matching screen flow to task flow is a tactic for optimizing Visual comprehension.",
+      "Previews and easy escapes simplify decision making, which falls under Intellect.",
+      "",
+      "Short distances and large targets minimize movement time, which is the Motor component."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "10-14"
+    }
+  },
+  {
+    "id": "DES-052",
+    "module": "DES",
+    "section": "Section 1: Design Is Science and Art",
+    "type": "factual",
+    "question": "In the ISO 9241-210 human-centered design process, which activity comes immediately after \"Produce design solutions\"?",
+    "options": [
+      "Specify the context of use",
+      "Plan the human-centered process",
+      "Specify user and organizational requirements",
+      "Evaluate designs against user requirements"
+    ],
+    "answer": 3,
+    "explanation": "The ISO process runs: plan the human-centered process, specify the context of use, specify user and organizational requirements, produce design solutions, then evaluate the designs against user requirements. The loop repeats until the requirements are met.",
+    "distractorNotes": [
+      "Specifying the context of use is the second step and happens before any design solutions are produced.",
+      "Planning the human-centered process is the first step of the cycle.",
+      "Specifying user and organizational requirements is the third step, which feeds the design step rather than following it.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "15"
+    }
+  },
+  {
+    "id": "DES-053",
+    "module": "DES",
+    "section": "Section 1: Design Is Science and Art",
+    "type": "factual",
+    "question": "Which technique is placed at the very beginning of the design cycle for collecting data on users' needs and expectations?",
+    "options": [
+      "Satisfaction surveys on preference",
+      "User interviews and indirect data gathering",
+      "Usability testing of an advanced prototype",
+      "Usability testing of a low-fidelity prototype"
+    ],
+    "answer": 1,
+    "explanation": "Active user involvement is matched to specific stages: interviews and indirect data gathering come first to capture needs and expectations, contextual inquiry follows early, prototype testing runs from early to final stages, and satisfaction surveys come at the mid-point and end.",
+    "distractorNotes": [
+      "Satisfaction surveys collect preference data at the mid-point and final stage, not at the start.",
+      "",
+      "Advanced-prototype testing belongs to the final stage of the cycle.",
+      "Low-fidelity prototype testing is used early to mid-point, after needs have already been gathered."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "16"
+    }
+  },
+  {
+    "id": "DES-054",
+    "module": "DES",
+    "section": "Section 1: Design Is Science and Art",
+    "type": "scenario",
+    "question": "To hit a launch date, a team spends only a few days on user and task analysis and moves straight into detailed design and coding. Based on the cost model for user-centered design, what outcome is most likely?",
+    "options": [
+      "Higher downstream costs for training, support and revisions",
+      "Lower total cost because the analysis effort was saved",
+      "Costs concentrated in the analysis and planning phases",
+      "Fewer late changes since the interface design was frozen early"
+    ],
+    "answer": 0,
+    "explanation": "Rushing through foundational research produces an inverted cost structure: training and help desk problems surface quickly and late changes require major rework. Investing in user research early front-loads cost but reduces total project cost.",
+    "distractorNotes": [
+      "",
+      "Skipping early research creates an inverted cost structure; savings up front are outweighed by later costs.",
+      "Front-loaded costs are the pattern when teams invest in research early, which this team did not do.",
+      "A weak foundation leads to late changes that can require redesigning whole systems."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "30-31"
+    }
+  },
+  {
+    "id": "DES-055",
+    "module": "DES",
+    "section": "Section 1: Design Is Science and Art",
+    "type": "factual",
+    "question": "Which is identified as a reason iterative design is difficult to put into practice?",
+    "options": [
+      "Users tend to dislike reviewing rough, unfinished design work",
+      "It requires a high-fidelity prototype for every cycle",
+      "It is hard to know how many design cycles will be needed",
+      "Standards limit the number of permitted design cycles"
+    ],
+    "answer": 2,
+    "explanation": "Iteration is easy to understand but hard to implement: it runs against the idea of getting it right the first time, the number of design cycles is hard to predict, and the design cost is hard to identify.",
+    "distractorNotes": [
+      "Unfinished work actually invites more criticism from users, which is a strength of low-fidelity work.",
+      "Iteration can use simple low-fidelity artifacts; high fidelity is not a requirement.",
+      "",
+      "No standard caps the number of cycles; ISO 9241-210 lists iteration as a core element."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "21"
+    }
+  },
+  {
+    "id": "DES-056",
+    "module": "DES",
+    "section": "Section 1: Design Is Science and Art",
+    "type": "scenario",
+    "question": "A manager gives four designers the same requirement list (two wheels, a metal frame, a handlebar with grips, one rider at a time) and receives four very different sketches, none matching what was intended. What lesson does this illustrate?",
+    "options": [
+      "The requirement list was too short and needs more features",
+      "Designers should vote as a group to select the strongest sketch",
+      "Sketching is too imprecise for early concept exploration",
+      "Requirements need context about users and tasks to guide design"
+    ],
+    "answer": 3,
+    "explanation": "The exercise shows that people imagine only what they have experienced and interpret instructions differently. Requirements need context, so designers must understand users, scenarios and tasks before deciding which design is correct.",
+    "distractorNotes": [
+      "Adding features does not solve the problem; what is missing is who the users are and what they are trying to do.",
+      "Voting among designers is still opinion-based and ignores the user and task context.",
+      "Sketching is fine; the issue is that people interpret context-free instructions differently.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "24-25"
+    }
+  },
+  {
+    "id": "DES-057",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "For applications, as opposed to information websites, what primarily drives the navigation flow?",
+    "options": [
+      "The information architecture",
+      "Marketing campaign priorities",
+      "The user's task flows",
+      "Search log frequency data"
+    ],
+    "answer": 2,
+    "explanation": "For applications, task flows drive navigation, exposing main sections and task initiation points. For websites, information architecture drives navigation. Blended domains such as e-commerce and intranets must accommodate both.",
+    "distractorNotes": [
+      "Information architecture drives navigation for websites, which expose topical areas and breadth/depth.",
+      "Marketing priorities are not named as the driver of navigation flow.",
+      "",
+      "Search logs can inform labels but are not described as the driver of application navigation."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "51"
+    }
+  },
+  {
+    "id": "DES-058",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "When are annotated link menus preferred over simple link menus?",
+    "options": [
+      "When users need direct access to separate, stand-alone sites",
+      "When the menu must fit into a narrow mobile toolbar",
+      "When users need a brief description to pick the right option",
+      "When the task must be completed in a fixed step order"
+    ],
+    "answer": 2,
+    "explanation": "Simple link menus suit users who need little context to choose, such as a landing page linking to separate applications. Annotated link menus add a short description of each option for users who need extra information to choose correctly.",
+    "distractorNotes": [
+      "Direct access to stand-alone content or sites is the use case for simple link menus.",
+      "Annotations take more space, so they suit cases where context is needed, not tight toolbars.",
+      "",
+      "A fixed step order calls for sequential navigation, not a link menu."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "59-60"
+    }
+  },
+  {
+    "id": "DES-059",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "What does research report about first-time users and text versus icon-based navigation menus?",
+    "options": [
+      "First-time users completed tasks faster with text menus",
+      "First-time users were faster with icons since images are quicker",
+      "There was no measurable difference between text and icon menus",
+      "First-time users preferred icons and also performed better with them"
+    ],
+    "answer": 0,
+    "explanation": "Some research shows first-time users completed tasks faster with text menus, which may be clearer for infrequent users who never learn the icons. Users and internal teams may prefer icons for their look, so both preference and performance should be evaluated.",
+    "distractorNotes": [
+      "",
+      "Images are perceived quickly, but the research cited found text menus faster for first-time users.",
+      "A difference was found: text menus produced faster completion for first-time users.",
+      "Preference for icons is often aesthetic; performance favored text for first-time users."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "62"
+    }
+  },
+  {
+    "id": "DES-060",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "What is the main limitation of a mega menu?",
+    "options": [
+      "When open, it can hide a large part of the page content",
+      "Many of its options end up below the fold",
+      "It permanently uses screen space beside the content",
+      "It forces users to scroll the page horizontally"
+    ],
+    "answer": 0,
+    "explanation": "Mega menus show all options above the fold and take no permanent screen space. Their limitation is that, when active, they can visually obstruct a considerable amount of page content.",
+    "distractorNotes": [
+      "",
+      "A strength of mega menus is that all options are visible above the fold.",
+      "Mega menus do not occupy permanent space, leaving more room for content.",
+      "Horizontal scrolling is a concern for top navigation bars, not a stated mega menu limitation."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "78"
+    }
+  },
+  {
+    "id": "DES-061",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "Which is a stated drawback of parallax scrolling sites?",
+    "options": [
+      "Content cannot be displayed on mobile devices",
+      "Users cannot scroll down without clicking a scroll icon",
+      "Weak SEO, because only one long page gets cached",
+      "Page sections load slower than separate pages"
+    ],
+    "answer": 2,
+    "explanation": "Parallax, borrowed from video games, moves the background slower than the foreground. Drawbacks include slow access to information, heavy scrolling (especially on mobile), difficulty bookmarking, and poor SEO because only one long page is cached.",
+    "distractorNotes": [
+      "Parallax works on mobile, though endless scrolling there is especially difficult.",
+      "Scroll icons are often added, and the course advises against them, but they are not required.",
+      "",
+      "Load speed relative to separate pages is not the drawback described."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "88"
+    }
+  },
+  {
+    "id": "DES-062",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "How wide should the text field of a simple search box be?",
+    "options": [
+      "Wide enough for a query of two or three words",
+      "Wide enough for a single keyword only",
+      "Wide enough for a full ten-word question",
+      "The same width as the main global navigation tabs"
+    ],
+    "answer": 0,
+    "explanation": "Simple search guidelines include making the entry field wide enough for strings of two to three words (which produce more relevant results), placing the action button immediately to the right, letting both the button and Enter key launch the search, and putting search in the global navigation.",
+    "distractorNotes": [
+      "",
+      "A single-word field discourages the slightly longer queries that produce relevant results.",
+      "Ten-word queries are not the target; the guideline is two to three words.",
+      "Field width is tied to query length, not to navigation tab width."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "90"
+    }
+  },
+  {
+    "id": "DES-063",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "Which practice is recommended for search engine results pages (SERPs)?",
+    "options": [
+      "Always show the original search term",
+      "Hide the number of results to reduce clutter",
+      "Rank results by popularity across all visitors",
+      "Present all results as one unbroken list"
+    ],
+    "answer": 0,
+    "explanation": "SERP guidance covers numbers (show how many results), search term (always display it), priority (show the most relevant first and state the ranking criteria) and chunking (group results into categories).",
+    "distractorNotes": [
+      "",
+      "SERPs should state the number of results returned, such as \"1-10 of 234\".",
+      "Popularity ranking must be used carefully when analytics come from audiences unlike the user.",
+      "Results should be chunked into categories where possible."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "96"
+    }
+  },
+  {
+    "id": "DES-064",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "According to the guide for selecting a navigation structure, when is a tree view the appropriate choice?",
+    "options": [
+      "When the user already knows the exact label or name being sought",
+      "When tasks are modal and must be completed one at a time",
+      "When users jump often between a manageable set of areas",
+      "With very many choices and expert users who accept inconvenience"
+    ],
+    "answer": 3,
+    "explanation": "The selection guide starts with \"no navigation is always best,\" then recommends drill-down for modal tasks, persistent navigation for non-modal tasks, search when the user knows the label, and a tree view when there are lots of choices and the expert user will accept some inconvenience.",
+    "distractorNotes": [
+      "Knowing the label, or facing a huge set of possibilities, points to search.",
+      "Modal tasks point to hierarchical drill-down menus.",
+      "Frequent jumping among a manageable set of options points to persistent navigation.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "100"
+    }
+  },
+  {
+    "id": "DES-065",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "scenario",
+    "question": "A tax agency wants visitors to reach seasonal items, such as this year's filing deadline and a new relief program, with one click. These items change through the year and should be kept apart from the main left-hand navigation. Which supplemental navigation fits best?",
+    "options": [
+      "Quick links in a clearly labeled panel",
+      "Utility links in the top-right header",
+      "Location-based breadcrumbs under the masthead",
+      "Expanded \"fat\" footer links"
+    ],
+    "answer": 0,
+    "explanation": "Quick links are shortcuts in panels or portlets to popular, important, unpredictable or seasonal content and tasks. They should be brief, kept separate from the left navigation, and grouped under a label such as \"Quick Links\".",
+    "distractorNotes": [
+      "",
+      "Utility links serve administrative items such as login, contact and account pages.",
+      "Breadcrumbs show where a page sits in the hierarchy; they do not promote seasonal content.",
+      "Footer links hold operational and policy links at the bottom, not prominent seasonal shortcuts."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "105"
+    }
+  },
+  {
+    "id": "DES-066",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "scenario",
+    "question": "Transaction managers use a foreign exchange application. On each visit they usually do one thing, such as checking a balance, making a specific transfer, or reviewing an error message, and then leave. Which primary navigation system suits this pattern best?",
+    "options": [
+      "Persistent navigation with tabs",
+      "Hierarchical drill-down navigation",
+      "Sequential wizard navigation",
+      "Search as the primary navigation system"
+    ],
+    "answer": 1,
+    "explanation": "Hierarchical drill-down gives modal down-and-back access and suits cases where one task is finished before another begins and users do not need to jump between tasks. The foreign exchange case, where users do one task per visit, fits this model.",
+    "distractorNotes": [
+      "Persistent navigation suits users who jump between related areas on each visit, which these users do not do.",
+      "",
+      "Wizards fit procedural step-by-step tasks, not a choice among independent single tasks.",
+      "Search fits known-item lookups in large collections, not choosing one of a few task areas."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "54, 115"
+    }
+  },
+  {
+    "id": "DES-067",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "scenario",
+    "question": "A stakeholder proposes replacing a university site's home page menus with a single search box, arguing that \"everyone just searches.\" Most visitors, such as prospective students, only have a vague idea of what they are looking for. What is the best response?",
+    "options": [
+      "Adopt search-only, since search is the fastest route for all user types",
+      "Adopt search-only, but add autosuggest to remove the need for browsing",
+      "Remove browsing for new visitors and keep it only for returning visitors",
+      "Keep well-labeled browse options, since recognition beats recall"
+    ],
+    "answer": 3,
+    "explanation": "Search is easy when the user has the term in mind, but humans are better at recognition than recall, and brain imaging showed added cognitive load during searching. Clear, well-labeled browsing lets users rely on recognition.",
+    "distractorNotes": [
+      "Search is most efficient for known-item lookups, not for users who cannot name what they want.",
+      "Autosuggest helps typing but still requires users to recall a term in the first place.",
+      "New visitors with vague goals are exactly the users who benefit most from browsing.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "98-99"
+    }
+  },
+  {
+    "id": "DES-068",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "About how much faster are images processed than text, according to the figure quoted?",
+    "options": [
+      "600 times faster",
+      "6,000 times faster",
+      "600,000 times faster",
+      "60,000 times faster"
+    ],
+    "answer": 3,
+    "explanation": "The presentation section opens with the claim that humans process images 60,000 times faster than text, which is why images and graphics are perceived faster and remembered easily.",
+    "distractorNotes": [
+      "600 understates the figure by a factor of one hundred.",
+      "6,000 understates the figure by a factor of ten.",
+      "600,000 overstates the figure by a factor of ten.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "121"
+    }
+  },
+  {
+    "id": "DES-069",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "scenario",
+    "question": "After a redesign, an eye-tracking heat map shows users looked directly at the new \"Apply now\" panel. The team plans to declare the redesign a success. What should they do first?",
+    "options": [
+      "Accept the result, since gaze proves the panel was understood",
+      "Rerun eye tracking with more users to confirm the hot spots",
+      "Redesign the panel because hot spots signal user confusion",
+      "Check task success, since gaze does not show understanding"
+    ],
+    "answer": 3,
+    "explanation": "Eye tracking shows where users look but not necessarily what they understand. Teams should evaluate task completion and success, not just gaze; in the example, a clearer job site redesign raised task success from 29% to 100%.",
+    "distractorNotes": [
+      "Eye tracking shows where users look, not whether they understood or succeeded.",
+      "A larger sample still measures only looking, not comprehension or completion.",
+      "A hot spot alone does not prove confusion; it must be interpreted against task outcomes.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "131"
+    }
+  },
+  {
+    "id": "DES-070",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "Which display layout fills the whole browser window as it is resized?",
+    "options": [
+      "Static centered layout",
+      "Liquid layout",
+      "Static left-justified layout",
+      "Adaptive preset layout"
+    ],
+    "answer": 1,
+    "explanation": "Three display layouts are described: liquid (fills the window as it is resized), static centered (equal outer margins at larger resolutions) and static left-justified (anchored to the upper left).",
+    "distractorNotes": [
+      "A static centered layout keeps equal outer margins on screens larger than the target.",
+      "",
+      "A static left-justified layout stays in the upper-left regardless of window size.",
+      "Adaptive design switches between pre-defined screen sizes rather than filling the window."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "151"
+    }
+  },
+  {
+    "id": "DES-071",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "Which is a strength of adaptive design compared with responsive design?",
+    "options": [
+      "One codebase that is easier to maintain",
+      "A shorter overall site development cycle",
+      "Faster load times via device-optimized content",
+      "Strong performance in Google's search result rankings"
+    ],
+    "answer": 2,
+    "explanation": "Adaptive design uses pre-defined screen sizes, giving the best experience for a context of use, a focus on the most-needed features and faster load times. Its costs are longer design and development and multiple unique experiences to create.",
+    "distractorNotes": [
+      "A single, easier-to-maintain codebase is a strength of responsive design.",
+      "A shorter development cycle is listed for responsive design; adaptive takes longer.",
+      "",
+      "Strong search performance is listed as a responsive design strength."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "155-157"
+    }
+  },
+  {
+    "id": "DES-072",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "What are triadic colors on the color wheel?",
+    "options": [
+      "Any three neighboring color segments",
+      "Colors that sit directly opposite each other",
+      "Colors spaced 120 degrees apart",
+      "Colors ranging from red-violet to yellow"
+    ],
+    "answer": 2,
+    "explanation": "Designers use the color wheel for combinations: analogous (any three consecutive segments), complementary (directly opposite), triadic (separated by 120 degrees), warm (red-violet to yellow) and cool (violet to green-yellow).",
+    "distractorNotes": [
+      "Three consecutive segments are analogous colors.",
+      "Directly opposite colors are complementary colors.",
+      "",
+      "The red-violet to yellow range defines warm colors."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "166"
+    }
+  },
+  {
+    "id": "DES-073",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "Which type of color deficiency results from missing M-cones?",
+    "options": [
+      "Protanopia, affecting red",
+      "Tritanopia, affecting blue",
+      "Deuteranopia, affecting green",
+      "Monochromacy, affecting all hues"
+    ],
+    "answer": 2,
+    "explanation": "The three cone-based deficiencies are protanopia (missing L-cones, red), deuteranopia (missing M-cones, green) and tritanopia (missing S-cones, blue). Designers should test in monochrome and add redundant cues.",
+    "distractorNotes": [
+      "Protanopia is the loss of L-cones, which affects red.",
+      "Tritanopia is the loss of S-cones, which affects blue.",
+      "",
+      "Seeing only one color is rare (about one in a million) and is not tied to the M-cone alone."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "168-170"
+    }
+  },
+  {
+    "id": "DES-074",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "What did research comparing spreadsheets, 2D charts and 3D charts find?",
+    "options": [
+      "3D charts were the easiest to interpret",
+      "Spreadsheets outperformed all of the chart types tested",
+      "Monochrome charts beat color charts",
+      "2D charts beat both 3D charts and spreadsheets"
+    ],
+    "answer": 3,
+    "explanation": "Research found that 2D charts beat both 3D charts and spreadsheets, 3D charts were hardest to interpret, and color was somewhat easier than monochrome. Designers should use 2D charts and apply color conservatively.",
+    "distractorNotes": [
+      "3D charts were the most difficult for participants to interpret.",
+      "Spreadsheets were outperformed by 2D charts.",
+      "Color charts were somewhat easier to interpret than monochrome ones.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "195"
+    }
+  },
+  {
+    "id": "DES-075",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "Why are fonts such as Verdana, Georgia and Tahoma considered more legible on screens?",
+    "options": [
+      "They have exaggerated x-heights",
+      "They are monospaced typefaces",
+      "They have larger point sizes",
+      "They use heavier, thicker stroke weights"
+    ],
+    "answer": 0,
+    "explanation": "Point size runs from the top of the ascender to the bottom of the descender, so fonts of the same point size can look different. X-height is the height of the lowercase x, and fonts like Lucida, Georgia, Verdana and Tahoma have exaggerated x-heights for legibility on displays.",
+    "distractorNotes": [
+      "",
+      "Monospaced fonts are described as the least readable; these fonts are proportional.",
+      "Point size is the same measure for any font; these fonts look bigger because of x-height.",
+      "Stroke weight is not the reason given for their screen legibility."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "201"
+    }
+  },
+  {
+    "id": "DES-076",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "What is the current guidance on choosing serif or sans-serif fonts for online reading?",
+    "options": [
+      "Either style is fine, since research favors neither",
+      "Sans-serif should be used for all body text",
+      "Serif should be used for all screen headings",
+      "Serif is only acceptable on mobile devices"
+    ],
+    "answer": 0,
+    "explanation": "The old guideline to use sans-serif online was based on low-resolution screens. Jakob Nielsen withdrew it in 2012 as high-resolution screens spread, and either style is now appropriate since no research supports one over the other.",
+    "distractorNotes": [
+      "",
+      "The sans-serif rule dates from low-resolution screens and was withdrawn in 2012.",
+      "No rule ties serif fonts to headings; either style can be used.",
+      "There is no device-based restriction on serif fonts."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "203"
+    }
+  },
+  {
+    "id": "DES-077",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "According to the newer Parallel Letter Recognition view, why is running text in ALL CAPS read more slowly?",
+    "options": [
+      "Words lose the distinctive outline shapes readers rely on",
+      "Readers are less used to all caps",
+      "Capital letters require longer saccades",
+      "Capitals reduce the number of fixations"
+    ],
+    "answer": 1,
+    "explanation": "Historical research showed a 14-20% reading performance drop with all caps, and readers perceive caps as shouting. The Word Shape Theory blamed lost word shapes; newer eye-tracking research supporting Parallel Letter Recognition attributes it to lack of practice.",
+    "distractorNotes": [
+      "Loss of word shape is the older Word Shape Theory, which newer research dismisses.",
+      "",
+      "Saccade length is not the explanation given for the slowdown.",
+      "The explanation is about familiarity, not a reduced number of fixations."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "207"
+    }
+  },
+  {
+    "id": "DES-078",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "scenario",
+    "question": "A designer wants to give a minor footnote on a settings screen slightly more prominence without distracting from the main task. Following the \"quietest method first\" guidance, which treatment should be tried first?",
+    "options": [
+      "A colored box",
+      "Italics",
+      "Blinking text",
+      "A larger font"
+    ],
+    "answer": 1,
+    "explanation": "Attention should be captured only when necessary, using the quietest methods first. The scale runs from dimmed text, italics, underlining and boldface through larger fonts, white space, boxes, color and graphics to sound, blinking, animation and video.",
+    "distractorNotes": [
+      "A box or border is a stronger treatment, further along the scale.",
+      "",
+      "Blinking is among the strongest and most distracting treatments.",
+      "A larger font is stronger than italics on the subtle-to-strong scale."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "216"
+    }
+  },
+  {
+    "id": "DES-079",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "scenario",
+    "question": "On a long registration form, each label sits exactly halfway between the field above it and the field below it. Users often type into the wrong field. Which Gestalt principle should guide the fix?",
+    "options": [
+      "Proximity",
+      "Similarity",
+      "Connectedness",
+      "Common area"
+    ],
+    "answer": 0,
+    "explanation": "Proximity means items placed closer together are seen as a group. When a label is equidistant from two fields it groups with neither, so moving each label closer to its own field fixes the ambiguity.",
+    "distractorNotes": [
+      "",
+      "Similarity groups items by shared style; the problem here is spacing, not style.",
+      "Connectedness groups items joined by a line or arrow, which is not the issue here.",
+      "Common area uses bounded regions; it could help, but the direct cause is equal spacing."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "134-135"
+    }
+  },
+  {
+    "id": "DES-080",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "What is a \"false bottom\" in web layout?",
+    "options": [
+      "Content is repeated below the fold to prompt scrolling",
+      "Navigation is placed only at the bottom of a long page",
+      "Elements line up so the page appears to end at the fold",
+      "A scroll icon is added that tells users to keep scrolling"
+    ],
+    "answer": 2,
+    "explanation": "A false bottom occurs when design elements line up so it looks like nothing is below the fold. Apple.com is the cited example; the fix is to let partial elements peek above the fold, as TheOnion.com does.",
+    "distractorNotes": [
+      "Repeating navigation on long pages is recommended and does not create a false bottom.",
+      "Bottom-only navigation is not what the term describes.",
+      "",
+      "A scroll icon is a parallax pattern, not the definition of a false bottom."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "150"
+    }
+  },
+  {
+    "id": "DES-081",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "factual",
+    "question": "What did the 2019 study comparing printed and on-screen reading find?",
+    "options": [
+      "Screen readers were twice as slow and understood less",
+      "Printed-page readers understood far more than screen readers",
+      "Preference for paper strongly improved comprehension",
+      "Comprehension was equal, though readers preferred paper"
+    ],
+    "answer": 3,
+    "explanation": "The study found no significant difference in reading speed (about 200 wpm on paper versus 180 wpm on screen), equal comprehension, a preference for paper, and no effect of preference on comprehension.",
+    "distractorNotes": [
+      "Reading speeds were close (about 200 wpm on paper vs 180 on screen) with no significant difference.",
+      "Comprehension was equal across the two media.",
+      "Personal preference had no recognizable effect on comprehension.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "222"
+    }
+  },
+  {
+    "id": "DES-082",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "factual",
+    "question": "In the example capitalization rules, which interface element uses sentence case?",
+    "options": [
+      "Button labels",
+      "Field labels",
+      "Primary navigation tabs",
+      "Group and column headers"
+    ],
+    "answer": 1,
+    "explanation": "The example rule set uses title case for navigation tabs, links in sequential steps, button labels and group/column headers, and sentence case for page titles, field labels, bullets, body content, instructions, informational messages and hypertext links. Inconsistent capitalization degrades perceived reliability.",
+    "distractorNotes": [
+      "Button labels are listed under title case.",
+      "",
+      "Primary navigation tabs are listed under title case.",
+      "Group and column headers are listed under title case."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "225-226"
+    }
+  },
+  {
+    "id": "DES-083",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "factual",
+    "question": "Research cited on scanning suggests users look at roughly how many initial characters when scanning for relevant content?",
+    "options": [
+      "3-5 characters",
+      "15-20 characters",
+      "25-30 characters",
+      "7-11 characters"
+    ],
+    "answer": 3,
+    "explanation": "Users scan the first 7-11 characters when looking for relevant content, which is why passive voice can be used to put key words first in headlines, subheadings, captions, links and bulleted lists.",
+    "distractorNotes": [
+      "3-5 characters is shorter than the range cited.",
+      "15-20 characters is longer than the range cited.",
+      "25-30 characters is far beyond the range cited.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "228"
+    }
+  },
+  {
+    "id": "DES-084",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "factual",
+    "question": "In the sentence-length study cited, what happened to comprehension when sentences reached 43 words?",
+    "options": [
+      "It stayed above 90%",
+      "It fell to about 50%",
+      "It fell below 10%",
+      "It remained at 100%"
+    ],
+    "answer": 2,
+    "explanation": "Readers understood 100% with sentences under eight words, more than 90% at 14 words, and below 10% at 43 words. This supports keeping sentences short while varying length.",
+    "distractorNotes": [
+      "Comprehension above 90% was found at 14-word sentences.",
+      "About 50% is not a figure reported in the study.",
+      "",
+      "Full comprehension was reported only for sentences under eight words."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "243"
+    }
+  },
+  {
+    "id": "DES-085",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "factual",
+    "question": "What length is recommended for online headlines and titles?",
+    "options": [
+      "2-3 words",
+      "5-8 words",
+      "10-12 words",
+      "15-20 words"
+    ],
+    "answer": 1,
+    "explanation": "Online headlines work harder than print because they often appear as links without the article. They should be brief and informative (5-8 words), summarize the article, use positive language and the user's vocabulary, and avoid puns or made-up words.",
+    "distractorNotes": [
+      "2-3 words is too short to summarize the article clearly.",
+      "",
+      "10-12 words exceeds the brief range recommended.",
+      "15-20 words is closer to a full sentence than a headline."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "248"
+    }
+  },
+  {
+    "id": "DES-086",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "factual",
+    "question": "What does George Loewenstein's \"information gap\" theory explain about attention-getting headlines?",
+    "options": [
+      "Short headlines leave room for readers' own interpretation",
+      "Readers skip headlines that reveal too little information",
+      "Curiosity hooks lower trust in the publishing brand",
+      "A perceived gap in knowledge creates an urge to close the gap"
+    ],
+    "answer": 3,
+    "explanation": "The information gap theory holds that a headline revealing a painful gap in knowledge creates an urge to fill it by clicking, and brain studies show reward circuitry fires when curiosity is relieved. Such hooks should fit the overall tone.",
+    "distractorNotes": [
+      "The theory is about the urge to fill a knowledge gap, not interpretive room.",
+      "The theory predicts clicking to fill the gap, not skipping.",
+      "Brand trust is not part of the theory; the advice is only to fit the hook to the design's tone.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "249"
+    }
+  },
+  {
+    "id": "DES-087",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "factual",
+    "question": "Complete the analogy quoted from Rachel Lovinger: content strategy is to copywriting as ___ is to design.",
+    "options": [
+      "Visual identity",
+      "Interaction design specification",
+      "Information architecture",
+      "Usability testing"
+    ],
+    "answer": 2,
+    "explanation": "Content strategy is a plan for creating, presenting and delivering information, including its governance. Lovinger likens it to information architecture: a structural plan behind the visible copy, as IA is behind the visible design.",
+    "distractorNotes": [
+      "Visual identity is not the term used in the analogy.",
+      "Interaction design is a design discipline, not the structural counterpart named.",
+      "",
+      "Usability testing evaluates designs; it is not the planning layer the analogy describes."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "255"
+    }
+  },
+  {
+    "id": "DES-088",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "scenario",
+    "question": "A writer drafts a help article, rereads it immediately, and publishes it. Users then report several obvious errors that the writer missed. What practice would most likely have caught them?",
+    "options": [
+      "Rely on the spell-checker before each publication",
+      "Set it aside, review later and get a second reviewer",
+      "Reread the article aloud immediately after finishing",
+      "Rewrite the article in a more formal writing style"
+    ],
+    "answer": 1,
+    "explanation": "\"Write it while it is hot, check it while it is not\": writers overlook errors because they know what the text should say. Content is iterative, so the draft should be set aside, reviewed later and checked by another person against a style reference.",
+    "distractorNotes": [
+      "Spell-checkers miss many errors, such as homophones and possessives.",
+      "",
+      "An immediate reread suffers the same problem: the writer sees what it is supposed to say.",
+      "Formality does not address proofreading errors."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "237-238"
+    }
+  },
+  {
+    "id": "DES-089",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "scenario",
+    "question": "A pharmacy chain's drug-interaction pages are accurate, but customers say in surveys that they are unsure whether the information is current. Which change best addresses this concern?",
+    "options": [
+      "Show a last-updated date and cite credible sources",
+      "Rewrite the pages in a warmer, informal and friendly tone",
+      "Add bulleted lists to make the pages scannable",
+      "Move the details to the bottom of each page"
+    ],
+    "answer": 0,
+    "explanation": "Annotations such as a last-updated date reassure users about currency, and citing experts, journals and research builds credibility. Errors or outdated content erode trust and can carry legal consequences if users act on them.",
+    "distractorNotes": [
+      "",
+      "Tone does not signal currency or credibility.",
+      "Bullets aid scanning but do not reassure users about currency.",
+      "Inverted pyramid ordering helps scanning, not trust in currency."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "250"
+    }
+  },
+  {
+    "id": "DES-090",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "factual",
+    "question": "How is a formal writing style characterized?",
+    "options": [
+      "Relaxed, personal, friendly and conversational",
+      "Restrained, impersonal, objective and factual",
+      "Persuasive, emotional, energetic and urgent",
+      "Technical, dense, abbreviated and precise"
+    ],
+    "answer": 1,
+    "explanation": "Writers choose an initial style: informal (relaxed, personal, friendly, conversational) or formal (restrained, impersonal, objective, factual). User and design goals such as branding, technical, educational, entertainment or e-commerce then refine it.",
+    "distractorNotes": [
+      "Relaxed, personal and conversational describes the informal style.",
+      "",
+      "Persuasive and emotional is not one of the two initial styles described.",
+      "Dense and abbreviated text conflicts with the guidance to avoid acronyms and jargon."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "224"
+    }
+  },
+  {
+    "id": "DES-091",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "scenario",
+    "question": "A checkout page offers three payment options labeled \"Pay for this order via online transaction\", \"Pay for this order via telephone\" and \"Pay for this order via mail\". Which content revision follows the word-choice guidance?",
+    "options": [
+      "Ask \"How would you like to pay?\" and label the options Online, By Telephone and By Mail",
+      "Keep the full labels so each option makes sense on its own when read alone",
+      "Shorten the options to the acronyms OT, TEL and ML to keep them compact",
+      "Write the shared phrase in all caps so it stands out from the varying words"
+    ],
+    "answer": 0,
+    "explanation": "Writers should look for words repeated across a context and factor them out to be concise. In the example, repeated phrases are moved into one heading or question so each option shows only what is distinct.",
+    "distractorNotes": [
+      "",
+      "Repetition makes users reread the same words; factoring it out is more concise.",
+      "Acronyms are cryptic; the guidance is to be brief but not cryptic.",
+      "All caps for running text slows reading and does not remove the repetition."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "233"
+    }
+  },
+  {
+    "id": "DES-092",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "On touch interfaces, where should a contextual menu appear relative to its target?",
+    "options": [
+      "Below the target, where the eye moves next",
+      "To the right of the target, next to the user's thumb",
+      "Centered over the target, hiding the target",
+      "Above the target, so the hand does not cover it"
+    ],
+    "answer": 3,
+    "explanation": "Touch target guidance says to display contextual menus above targets rather than under them, so the user's hand does not block them, and to leave generous space (at least 8-10px padding) around UI elements.",
+    "distractorNotes": [
+      "Below the target is where the user's hand is likely to block the menu.",
+      "Placing it beside the thumb is not the guidance given.",
+      "Covering the target removes the user's point of reference.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "271"
+    }
+  },
+  {
+    "id": "DES-093",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "For a formatted or masked text box, what is recommended when users are unlikely to make entry errors?",
+    "options": [
+      "Use an open text box and format the data on the back end",
+      "Keep the mask and add auto-tab between each segment",
+      "Replace the field with a drop-down list of all valid values",
+      "Split the field into more segments to show the format"
+    ],
+    "answer": 0,
+    "explanation": "Masked boxes help prevent errors for long, error-prone strings, but they slow users and prevent cutting and pasting the data as a unit. When errors are unlikely, an open text box with back-end formatting is better.",
+    "distractorNotes": [
+      "",
+      "Auto-tab is only for masked fields and does not remove the mask's slowdown.",
+      "A drop-down list is not suitable for long strings such as account numbers.",
+      "More segments would slow users further and still block pasting as one unit."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "280"
+    }
+  },
+  {
+    "id": "DES-094",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "scenario",
+    "question": "An insurance underwriting form contains many optional fields and unfamiliar data, and the business wants underwriters to slow down and think about each entry. Which label alignment fits best?",
+    "options": [
+      "Left-aligned labels",
+      "Top-aligned labels",
+      "Right-aligned labels",
+      "Labels inside the fields"
+    ],
+    "answer": 0,
+    "explanation": "Left-aligned labels are the fastest to scan for what is required but have the slowest completion time. They work well when you want users to consider input carefully, or when a form has many optional fields or unfamiliar data.",
+    "distractorNotes": [
+      "",
+      "Top-aligned labels give the fastest completion, which is not the goal here.",
+      "Right-aligned labels speed completion when vertical space is tight and labels are short.",
+      "Labels inside fields suit very short forms with familiar data, since labels vanish once filled."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "282-283"
+    }
+  },
+  {
+    "id": "DES-095",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "What is the recommended use of auto-tab in data entry?",
+    "options": [
+      "In every text field to minimize total keystrokes",
+      "In open text fields, especially for first-time and casual users",
+      "Only in formatted or masked fields, mainly for frequent users",
+      "Only in multi-line text boxes with character limits"
+    ],
+    "answer": 2,
+    "explanation": "Auto-tab moves the cursor once a field's maximum characters are entered. It suits frequent users and touch data entry, but users who habitually tab may be caught off guard, so it should be limited to formatted and masked fields and applied consistently.",
+    "distractorNotes": [
+      "Applying it everywhere surprises users who routinely tab through forms.",
+      "Auto-tab is aimed at frequent, advanced users, not novices.",
+      "",
+      "Multi-line boxes have no fixed length to trigger an automatic advance."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "286"
+    }
+  },
+  {
+    "id": "DES-096",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "When is a slider the appropriate selection control?",
+    "options": [
+      "When there are four or more values in the range",
+      "When the user must enter an exact, precise number",
+      "When only two mutually exclusive values exist",
+      "When users have limited manual dexterity"
+    ],
+    "answer": 0,
+    "explanation": "Sliders set a contiguous value or a range of discrete values. Use them when there are four or more values, the value is relative, and immediate feedback helps. They prevent invalid values but require dexterity; label the range rather than every tick.",
+    "distractorNotes": [
+      "",
+      "Sliders set relative quantities; exact small values suit a spin control.",
+      "Two exclusive values are better served by radio buttons or a check box.",
+      "Requiring user dexterity is a stated limitation of sliders."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "291"
+    }
+  },
+  {
+    "id": "DES-097",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "scenario",
+    "question": "In a CRM, users only occasionally need to select more than one tag, and the screen already looks busy. The team does not want to draw attention to multi-selection. Which control fits best?",
+    "options": [
+      "A multi-select list box",
+      "A checkbox list",
+      "A set of radio buttons",
+      "A list builder control"
+    ],
+    "answer": 0,
+    "explanation": "A multi-select list box suits cases where multiple selection is rare and not essential, checkboxes would add clutter, and attention to multi-select is unwanted. Its downsides are the need for shift/ctrl-click and no visual cue that multiple selection is possible.",
+    "distractorNotes": [
+      "",
+      "Checkbox lists are for cases where multi-selection is essential and frequent.",
+      "Radio buttons allow only a single selection.",
+      "A list builder takes considerable screen space, worsening the clutter."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "297-298"
+    }
+  },
+  {
+    "id": "DES-098",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "When is a spin control the recommended input control?",
+    "options": [
+      "For choosing a relative level such as volume or zoom",
+      "For small changes to exact values, such as numbers under 100",
+      "For entering long numbers such as account IDs",
+      "For picking one value from a long, changing list"
+    ],
+    "answer": 1,
+    "explanation": "Spin controls adjust numeric values in small steps via arrows or typing. They fit small changes to an existing exact value (for example under 100). They slow users down, and the arrows should sit inside the text box.",
+    "distractorNotes": [
+      "Relative quantities such as volume or zoom suit a slider.",
+      "",
+      "Long strings like IDs suit text boxes, possibly masked.",
+      "Long, changing lists suit a drop-down list or combo box."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "306"
+    }
+  },
+  {
+    "id": "DES-099",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "How does form-level error detection differ from field-level detection?",
+    "options": [
+      "It also runs consistency checks across all sections of the form",
+      "It validates each entry as close to the point of entry as possible",
+      "It shows warnings, such as weak-password notices, while typing",
+      "It replaces the need for any validation of individual fields"
+    ],
+    "answer": 0,
+    "explanation": "Field-level detection checks data as it is entered and can warn immediately. Form-level detection runs after submission, checking bad data, required fields and consistency across the form's sections or pages. Using both is recommended.",
+    "distractorNotes": [
+      "",
+      "Validating at the point of entry describes field-level detection.",
+      "Warnings such as a weak password are given at field level as data is entered.",
+      "Best practice is to use both levels, not to replace one with the other."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "323"
+    }
+  },
+  {
+    "id": "DES-100",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "scenario",
+    "question": "After a user transfers $5,000 between accounts, the banking app shows \"Success!\" for two seconds and then automatically returns to the home screen. What change would best follow the guidance for confirmations?",
+    "options": [
+      "Remove the message, since users already know they acted",
+      "Lengthen the message to five seconds before redirecting",
+      "Stay on a page showing the details and offering next steps",
+      "Ask the user to confirm the transfer again once it is finished"
+    ],
+    "answer": 2,
+    "explanation": "Important transactions should be confirmed: state clearly that the transaction is complete, show its details (such as the amount), offer next steps like \"Make another transfer\", and do not automatically redirect away from the confirmation page.",
+    "distractorNotes": [
+      "Important transactions should be confirmed; skipping it suits only repetitive actions such as saving.",
+      "A longer timer still auto-redirects, which the guidance advises against.",
+      "",
+      "Confirmation before the action prevents errors; afterwards the user needs completion feedback."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "330"
+    }
+  },
+  {
+    "id": "DES-101",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "scenario",
+    "question": "A data-entry form is used almost entirely from the keyboard. One field asks a yes/no question, and designers can predict the answer with more than 80% probability. According to the UI controls guide, which control should be used?",
+    "options": [
+      "A Y/N drop-down list",
+      "A check box with a default",
+      "A pair of radio buttons",
+      "A Y/N drop-down with a blank option"
+    ],
+    "answer": 0,
+    "explanation": "For a choice that reduces to yes/no: with mouse use, a check box (with a default if the answer is predictable 80% of the time); with keyboard use, a Y/N drop-down list, adding a blank option when the answer cannot be predicted.",
+    "distractorNotes": [
+      "",
+      "A check box with a default is recommended when operation is mainly by mouse.",
+      "Radio buttons are for choices that cannot be reduced to a single yes/no.",
+      "A blank option is added when the answer cannot be anticipated with 80% probability."
+    ],
+    "source": {
+      "doc": "Design - UI Controls",
+      "pages": "6"
+    }
+  },
+  {
+    "id": "DES-102",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "According to the UI controls guide, which control fits a single choice from a short list when space is adequate and the data is static?",
+    "options": [
+      "A drop-down list box",
+      "A single-select list box",
+      "A multiple selection list box",
+      "A set of radio buttons"
+    ],
+    "answer": 3,
+    "explanation": "For a single choice from a short list: adequate space with static data calls for radio buttons; adequate space with dynamic data calls for a single-select list box made as tall as possible; tight space calls for a drop-down list box.",
+    "distractorNotes": [
+      "A drop-down list box is recommended when space is tight.",
+      "A single-select list box is recommended when space is adequate but the data is dynamic.",
+      "A multiple selection list box is for multiple choices, not a single choice.",
+      ""
+    ],
+    "source": {
+      "doc": "Design - UI Controls",
+      "pages": "7"
+    }
+  },
+  {
+    "id": "DES-103",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "According to the UI controls guide, which control fits a single choice from a long, static list when space is adequate?",
+    "options": [
+      "A spin button",
+      "A link menu",
+      "Radio buttons",
+      "A tree view"
+    ],
+    "answer": 1,
+    "explanation": "For a single choice from a long list: with adequate space and static data use a link menu; with dynamic data use a single-select list box; in tight space use a drop-down single-select list box, ideally with auto-complete.",
+    "distractorNotes": [
+      "Spin buttons are for controlled input from a short list.",
+      "",
+      "Radio buttons are for short lists; a long list would need too much space.",
+      "Tree views are for selecting from hierarchical data structures."
+    ],
+    "source": {
+      "doc": "Design - UI Controls",
+      "pages": "8"
+    }
+  },
+  {
+    "id": "DES-104",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "When entering data that comes from a list too large to scroll through, which control does the UI controls guide recommend?",
+    "options": [
+      "A multi-line text edit field",
+      "A spin button",
+      "An auto-complete combo box",
+      "A standard drop-down list"
+    ],
+    "answer": 2,
+    "explanation": "The Enter Data table maps data types to widgets: text edit field for one line, combo box for a list that changes often, auto-complete combo box for a list too large to scroll, and spin button for a short list where input must be controlled.",
+    "distractorNotes": [
+      "Multi-line fields are for narrative text with an indefinite number of lines.",
+      "Spin buttons are for short lists where input must be controlled.",
+      "",
+      "A list too large to scroll is exactly what a plain drop-down handles poorly."
+    ],
+    "source": {
+      "doc": "Design - UI Controls",
+      "pages": "3"
+    }
+  },
+  {
+    "id": "DES-105",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "According to the UI controls guide, which widget suits an action that is accessed rarely and has many possible selections?",
+    "options": [
+      "A prominent default command button",
+      "Drop-down list plus command button",
+      "A set of notebook tabs",
+      "A command button or a button list"
+    ],
+    "answer": 1,
+    "explanation": "The Take an Action table uses access frequency and the number of selections: rare access with many selections calls for a drop-down list plus command button, rare access with few selections calls for a command button or button list, and frequent access calls for default buttons or notebook tabs.",
+    "distractorNotes": [
+      "A default command button is tied to frequent access.",
+      "",
+      "Notebook tabs are tied to frequent access.",
+      "A single command button or button list fits rare access with few selections."
+    ],
+    "source": {
+      "doc": "Design - UI Controls",
+      "pages": "4"
+    }
+  },
+  {
+    "id": "DES-106",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "scenario",
+    "question": "A survey asks respondents to pick their preferred contact method from Phone, Email or Post. The question is optional, there is no likely default, and respondents use a mouse. Which control does the UI controls guide recommend?",
+    "options": [
+      "Radio buttons with no \"None\" option",
+      "A single check box",
+      "Radio buttons with a \"None\" option",
+      "A Y/N drop-down list"
+    ],
+    "answer": 2,
+    "explanation": "When choices cannot be reduced to a single yes/no and the user operates mainly by mouse, use radio buttons; if the selection is optional, add a \"None\" choice so the user can decline.",
+    "distractorNotes": [
+      "Plain radio buttons are for when a selection is required; here the answer is optional.",
+      "A check box handles only one yes/no choice, not three options.",
+      "",
+      "A Y/N drop-down is for keyboard use with a yes/no choice."
+    ],
+    "source": {
+      "doc": "Design - UI Controls",
+      "pages": "6"
+    }
+  },
+  {
+    "id": "DES-107",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "What is the recommended way to handle a list of initial options in a deferred-create (progressive disclosure) design when the list is long?",
+    "options": [
+      "Always use radio buttons, whatever the number of options",
+      "Use check boxes so several branches can open together",
+      "Reveal the follow-up fields on the same page every time",
+      "Use a drop-down list when there are over 4-5 options"
+    ],
+    "answer": 3,
+    "explanation": "Deferred create reveals extra fields based on a prior choice. Use radio buttons to show mutual exclusivity, switch to a drop-down when space is tight or there are more than 4-5 initial options, and move very large follow-up sets to a separate page.",
+    "distractorNotes": [
+      "Radio buttons show mutual exclusivity but suit shorter lists.",
+      "Check boxes would allow conflicting branches; the options are mutually exclusive.",
+      "When follow-up options are very numerous, they should be revealed on a separate page.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "309-310"
+    }
+  },
+  {
+    "id": "DES-108",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "factual",
+    "question": "Which page layout pattern is typical of landing pages, with the eye moving left to right and then diagonally down?",
+    "options": [
+      "F-shape layout",
+      "Card layout",
+      "Hidden navigation layout",
+      "Z-shape layout"
+    ],
+    "answer": 3,
+    "explanation": "Common layout patterns: F-shape for news sites, Z-shape for landing pages (left to right, then diagonally down), card layouts for e-commerce, and hidden navigation for mobile apps.",
+    "distractorNotes": [
+      "The F-shape (header, left nav, main content) is typical of news sites.",
+      "Card layouts with modular blocks are typical of e-commerce.",
+      "Hidden navigation with hamburger menus is typical of mobile apps.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "343"
+    }
+  },
+  {
+    "id": "DES-109",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "scenario",
+    "question": "A user submits a login form with a mistyped password. Which system response follows the login design guidance?",
+    "options": [
+      "Keep the entries and highlight only the password field in red",
+      "Show a detailed technical message under the button",
+      "Lock the account immediately to protect security",
+      "Clear the fields and show a simple error at the top of the login fields"
+    ],
+    "answer": 3,
+    "explanation": "Login panels should have a logical tab order, offer auto-fill and \"remember me\" options, and make it easy to recover forgotten IDs and passwords. Incorrect entries should return blank with a simple error message at the top of the login fields.",
+    "distractorNotes": [
+      "The guidance is to return the fields blank with a simple message, not just highlighting.",
+      "The message should be simple and placed at the top of the login fields.",
+      "Limiting failed attempts is advised, but not locking on the first error.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "344"
+    }
+  },
+  {
+    "id": "DES-110",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "factual",
+    "question": "Which is consistent with the NIST login security guidance described?",
+    "options": [
+      "Require a password change every 90 days",
+      "Enforce rules such as an uppercase letter and a digit",
+      "Allow pasting into password fields",
+      "Cap passwords at a short maximum length"
+    ],
+    "answer": 2,
+    "explanation": "The NIST guidance says not to enforce composition rules, not to force frequent changes, to encourage long random passwords, to limit failed attempts, to let users paste, and to store secrets in a form resistant to offline attacks.",
+    "distractorNotes": [
+      "Frequent forced changes are discouraged unless there is a security issue.",
+      "Composition rules like required uppercase letters are discouraged.",
+      "",
+      "Longer passwords should be encouraged, not capped."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "345"
+    }
+  },
+  {
+    "id": "DES-111",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "scenario",
+    "question": "A permit application collects several clearly separate groups of information, and later questions depend on what applicants enter earlier. The team is choosing between one long scrolling form and a paginated form. Which choice is better supported?",
+    "options": [
+      "One long scrolling form so the whole task stays visible",
+      "A paginated form split at natural breaks in the information",
+      "One long form with every conditional field always shown",
+      "A paginated form with one field per page throughout"
+    ],
+    "answer": 1,
+    "explanation": "A long scrolling form suits one continuous flow with strong grouping cues. Pagination suits natural breaks in the information or cases where later questions depend on earlier answers, and users tolerate page loads between pages better than during scrolling.",
+    "distractorNotes": [
+      "Long scrolling fits forms filled out in one continuous flow without branching.",
+      "",
+      "Showing every conditional field adds irrelevant input; deferred create or pagination helps.",
+      "One field per page ignores the natural groupings and adds needless page loads."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "351"
+    }
+  },
+  {
+    "id": "DES-112",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "factual",
+    "question": "In the buying process sieve (purchase funnel), which stage directly follows information search?",
+    "options": [
+      "Need recognition",
+      "Purchase decision",
+      "Evaluation of alternatives",
+      "Purchase evaluation"
+    ],
+    "answer": 2,
+    "explanation": "The buying sieve runs: need recognition, information search, evaluation of alternatives, purchase decision and purchase evaluation, with customers filtered out at each stage. Designers should consider the whole process, before and after the product interaction.",
+    "distractorNotes": [
+      "Need recognition is the first stage, before information search.",
+      "The purchase decision comes after alternatives are evaluated.",
+      "",
+      "Purchase evaluation is the final stage, after buying."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "355"
+    }
+  },
+  {
+    "id": "DES-113",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "scenario",
+    "question": "A hospital operations dashboard lists dozens of metrics in alphabetical order, so the one bed-capacity alert that needs immediate action is buried halfway down. Which dashboard practice is most directly violated?",
+    "options": [
+      "Use pie charts rather than line charts for every metric",
+      "Put critical items first and flag urgent issues",
+      "Hide all detail so users cannot drill down into it",
+      "Combine data from a single source only"
+    ],
+    "answer": 1,
+    "explanation": "Dashboard best practices include providing actionable, relevant information, placing the most critical information prominently, alerting users to anything needing immediate attention, placing related data side by side, matching the visual hierarchy to the workflow and allowing drill-down.",
+    "distractorNotes": [
+      "Chart type should suit the data; no single chart type is mandated.",
+      "",
+      "Users should be able to drill down into detail.",
+      "Dashboards may draw on one or more sources."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "361"
+    }
+  },
+  {
+    "id": "DES-114",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "factual",
+    "question": "For which designs should templates be created, according to the template process guidance?",
+    "options": [
+      "Every screen, including one-off designs",
+      "Only those screens that have already passed usability testing",
+      "Designs that cover about 80% of screens or pages",
+      "Only the home page and main landing pages"
+    ],
+    "answer": 2,
+    "explanation": "Templates should be made for designs that cover 80% of screens or pages. Teams should need a good reason not to start from a template, and a cross-business standards governance committee helps keep standards current and adopted.",
+    "distractorNotes": [
+      "One-off designs do not need to be templates, just good designs.",
+      "Testing status is not the criterion for templating.",
+      "",
+      "The criterion is coverage of most screens, not specific page types."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "368"
+    }
+  },
+  {
+    "id": "DES-115",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "factual",
+    "question": "In a design system, what are design tokens?",
+    "options": [
+      "The smallest values, like spacing, colors and sizes",
+      "Reusable page layouts filled with placeholder content",
+      "The full library of shared UI components",
+      "High-level rules for brand voice and visuals"
+    ],
+    "answer": 0,
+    "explanation": "Design tokens are the smallest parts of a design system: values like spacing, colors, fonts and sizes, opacities and border radii. Their developer-side equivalents are CSS properties.",
+    "distractorNotes": [
+      "",
+      "Layouts without content correspond to the Templates level of Atomic Design.",
+      "Component libraries collect all UI elements and are a separate element.",
+      "Brand voice and visual rules are found in style guides."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "375"
+    }
+  },
+  {
+    "id": "DES-116",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "factual",
+    "question": "Which purpose is listed for high-fidelity wireframes?",
+    "options": [
+      "Evaluating UI control choice and page flow",
+      "Testing the navigation and labeling scheme first",
+      "Getting the most candid criticism from users",
+      "Allowing very quick and cheap design iteration"
+    ],
+    "answer": 0,
+    "explanation": "High-fidelity wireframes are used in later testing to evaluate detailed design issues, UI control selection and usage, interaction, page flow and graphics, and to identify consistency and technology issues.",
+    "distractorNotes": [
+      "",
+      "Navigation and labeling are the focus of low-fidelity wireframes.",
+      "Users are less willing to criticize polished work, a stated limitation of high fidelity.",
+      "Fast, cheap iteration is a strength of low-fidelity wireframes."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "386-387"
+    }
+  },
+  {
+    "id": "DES-117",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "factual",
+    "question": "What happens to resistance to change as a design moves from hand sketches toward functioning prototypes and production pages?",
+    "options": [
+      "It falls as the design becomes clearer",
+      "It stays constant across fidelity levels",
+      "It rises as effort invested increases",
+      "It peaks at the hand-sketch stage"
+    ],
+    "answer": 2,
+    "explanation": "As effort invested grows from sketches to wireframes to functioning prototypes and production pages, attachment sets in and resistance to change rises. Fidelity should match the time available, design stage, test goals and feedback needed.",
+    "distractorNotes": [
+      "Clarity does not reduce resistance; investment makes teams more attached.",
+      "Resistance changes with the amount of effort invested.",
+      "",
+      "Hand sketches involve the least effort and the least attachment."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "390"
+    }
+  },
+  {
+    "id": "DES-118",
+    "module": "DES",
+    "section": "Section 7: Digital Transformation (Voice, IoT, etc.)",
+    "type": "factual",
+    "question": "According to the Cisco (2017) figure cited, about what share of IoT projects fail?",
+    "options": [
+      "17%",
+      "30%",
+      "74%",
+      "58%"
+    ],
+    "answer": 2,
+    "explanation": "Several statistics warn against buying \"cool tools\" without user-centered design: 74% of IoT projects fail (Cisco 2017), 30% fail at proof of concept (Microsoft 2019), about 17% of companies see a big payoff (McKinsey), and 58% of adopters judged projects unsuccessful (Beecham Research).",
+    "distractorNotes": [
+      "About 17% is the share of companies seeing a big payoff from IoT (McKinsey).",
+      "30% is the share failing at the proof-of-concept stage (Microsoft 2019).",
+      "",
+      "58% is the share of surveyed adopters who found projects unsuccessful (Beecham Research)."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "400"
+    }
+  },
+  {
+    "id": "DES-119",
+    "module": "DES",
+    "section": "Section 7: Digital Transformation (Voice, IoT, etc.)",
+    "type": "scenario",
+    "question": "A water filter maker wants a smart indicator for its pitcher. Engineers propose showing live TDS readings and flow rates on a small display. What design best reflects seamless digital transformation?",
+    "options": [
+      "Show the live TDS and flow numbers with a help link",
+      "Send weekly email reports with the full sensor data",
+      "Let users set their own thresholds for each sensor",
+      "Show plain states such as \"good\", \"replace soon\" or \"change now\""
+    ],
+    "answer": 3,
+    "explanation": "Seamless transformation makes the technology disappear: the system monitors automatically and turns invisible, complex data into clear, actionable states. Seamlessness comes from reducing the load of remembering, calculating or guessing.",
+    "distractorNotes": [
+      "Raw numbers make users interpret technical data, adding cognitive load.",
+      "Detailed reports still require users to calculate and decide.",
+      "Custom thresholds shift the burden of understanding the sensor data to users.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "403"
+    }
+  },
+  {
+    "id": "DES-120",
+    "module": "DES",
+    "section": "Section 7: Digital Transformation (Voice, IoT, etc.)",
+    "type": "factual",
+    "question": "About how often do users report being satisfied with voice assistant outputs?",
+    "options": [
+      "About a quarter of the time",
+      "About half the time",
+      "About three-quarters of the time",
+      "About nine times in ten"
+    ],
+    "answer": 1,
+    "explanation": "Voice assistant systems are limited: users report satisfaction with their outputs only about half the time, which reflects challenges such as complex commands, offline limits, accents and limited customization.",
+    "distractorNotes": [
+      "A quarter understates the reported figure.",
+      "",
+      "Three-quarters overstates the reported satisfaction.",
+      "Nine in ten is far above the reported level."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "404"
+    }
+  },
+  {
+    "id": "DES-121",
+    "module": "DES",
+    "section": "Section 7: Digital Transformation (Voice, IoT, etc.)",
+    "type": "factual",
+    "question": "Which is listed as a challenge for voice assistant systems?",
+    "options": [
+      "Inability to recognize any wake words reliably, even in quiet rooms",
+      "Poor memory for follow-up questions that depend on earlier answers",
+      "Dependence on the user typing commands as a backup method",
+      "Refusal to work with any smart-home devices from other makers"
+    ],
+    "answer": 1,
+    "explanation": "Listed challenges include complex or contextual commands (multi-step requests, vague phrasing, follow-ups needing prior context), offline limitations, accents and dialects, limited customization, and privacy concerns about always listening.",
+    "distractorNotes": [
+      "Wake words are recognized; the concern is that devices are always listening.",
+      "",
+      "Typing is not a listed dependency; the issue is needing an internet connection.",
+      "Integration is described as not always smooth, not as impossible."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "405"
+    }
+  },
+  {
+    "id": "DES-122",
+    "module": "DES",
+    "section": "Section 7: Digital Transformation (Voice, IoT, etc.)",
+    "type": "scenario",
+    "question": "A bank is designing a chatbot for checking balances and reporting a lost card. The team debates letting users type everything versus offering tappable choices. Which approach is supported?",
+    "options": [
+      "Offer buttons, which need only recognition and less effort",
+      "Require typed input so the bot learns natural language faster",
+      "Offer typed input first and add buttons only after failures",
+      "Avoid buttons, because they make the bot feel less human"
+    ],
+    "answer": 0,
+    "explanation": "A cited chatbot \"trick\" is that people prefer selecting buttons over typing text, because a button needs only recognition and is physically easier.",
+    "distractorNotes": [
+      "",
+      "Training the bot is not the goal; users prefer the easier interaction.",
+      "The preference for buttons applies from the start, not only after failures.",
+      "The guidance is based on user preference and effort, not on seeming human."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "416"
+    }
+  },
+  {
+    "id": "DES-123",
+    "module": "DES",
+    "section": "Section 7: Digital Transformation (Voice, IoT, etc.)",
+    "type": "scenario",
+    "question": "A voice skill for booking appointments asks callers for their name, date of birth, preferred date and reason for visit in one long prompt. Many callers stall or give partial answers. Which voice design practice addresses this most directly?",
+    "options": [
+      "Read out every available option before each question",
+      "Confirm every answer back to the caller",
+      "Ask for one piece of information at a time",
+      "Switch to on-screen text for the questions"
+    ],
+    "answer": 2,
+    "explanation": "Voice design best practices include keeping prompts brief, presenting options clearly, asking only necessary questions, obtaining one piece of information at a time, using confirmation selectively, writing for the ear, and offering a way out.",
+    "distractorNotes": [
+      "Reading every option adds load; the guidance is to avoid too many choices and keep it brief.",
+      "Confirmation should be used selectively, not after every answer.",
+      "",
+      "The guidance is to write for the ear, not to fall back to visual text."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "413"
+    }
+  },
+  {
+    "id": "DES-124",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "scenario",
+    "question": "A child with an intellectual disability struggles at school because teachers and the school board will not adapt to different learning capacities. In the UN examples, what kind of barrier is this?",
+    "options": [
+      "An environmental barrier",
+      "A medical-model barrier",
+      "A technological barrier",
+      "An attitudinal barrier"
+    ],
+    "answer": 3,
+    "explanation": "The UN contrasts environmental barriers (a wheelchair user blocked by inaccessible buses or staircases) with attitudinal barriers (a child kept from school by the attitudes of teachers, boards or parents). Under the social model, UX designers must consider both.",
+    "distractorNotes": [
+      "Environmental barriers are physical, such as inaccessible buses or staircases.",
+      "The medical model locates disability in the person, not in others' attitudes.",
+      "Technology is not involved in this example.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "426-427"
+    }
+  },
+  {
+    "id": "DES-125",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "factual",
+    "question": "About what share of the general population has some form of disability, according to the WebAIM / UK figure cited?",
+    "options": [
+      "About 5%",
+      "About 9%",
+      "About 35%",
+      "About 20%"
+    ],
+    "answer": 3,
+    "explanation": "Barrier-free design benefits all users regardless of browser, resolution, screen size or disability, and increases potential users: an estimated 20% of the general population has some form of disability.",
+    "distractorNotes": [
+      "5% understates the estimate.",
+      "9% is the figure for men with color deficiency, not disability overall.",
+      "35% overstates the estimate.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "428"
+    }
+  },
+  {
+    "id": "DES-126",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "factual",
+    "question": "Which financial argument for accessibility is cited?",
+    "options": [
+      "About 61 million disabled people worldwide with $10 billion in buying power",
+      "About 610 million disabled people with over $1 trillion in buying power",
+      "About 6 billion people who will need assistive technology",
+      "About 1 billion disabled people with $22 billion in income"
+    ],
+    "answer": 1,
+    "explanation": "Financially, there are an estimated 610 million disabled people worldwide, with over $1 trillion in buying power and $220 billion in discretionary income. Disability affects 10-20% of each country's population and is expected to grow.",
+    "distractorNotes": [
+      "The figures are about ten times higher than this option.",
+      "",
+      "Six billion is close to the whole world population, not the disabled population.",
+      "Discretionary income is cited as $220 billion, and the population as 610 million."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "430"
+    }
+  },
+  {
+    "id": "DES-127",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "factual",
+    "question": "Which U.S. law requires accessibility of communications and video, including TV and internet content?",
+    "options": [
+      "The Communications and Video Accessibility Act",
+      "Section 508 of the U.S. Rehabilitation Act",
+      "The Americans with Disabilities Act (ADA)",
+      "The Plain Writing Act of 2010"
+    ],
+    "answer": 0,
+    "explanation": "U.S. accessibility laws include the ADA, Section 508 of the Rehabilitation Act (federal procurement of accessible IT) and the 21st Century Communications and Video Accessibility Act (CVAA), which covers communications and video.",
+    "distractorNotes": [
+      "",
+      "Section 508 requires federal agencies to buy accessible electronic and IT goods.",
+      "The ADA is a broad anti-discrimination law, not the one specific to communications and video.",
+      "The Plain Writing Act mandates simple language for government agencies."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "431"
+    }
+  },
+  {
+    "id": "DES-128",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "factual",
+    "question": "How do most assistive technologies for motor disabilities work?",
+    "options": [
+      "Through screen magnification of the active area",
+      "Through the keyboard or by emulating keyboard functions",
+      "Through captioning of audio and video content",
+      "Through synthesized speech output of the on-screen page text"
+    ],
+    "answer": 1,
+    "explanation": "Most motor assistive technologies, such as mouth sticks, head wands, single-switch access, sip-and-puff switches and adaptive keyboards, work through the keyboard or emulate it, which is why full keyboard operability matters.",
+    "distractorNotes": [
+      "Screen magnifiers are visual assistive technologies.",
+      "",
+      "Captioning is a hearing assistive technology.",
+      "Speech output (such as JAWS) is a visual assistive technology."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "437"
+    }
+  },
+  {
+    "id": "DES-129",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "scenario",
+    "question": "A benefits agency wants its online claim process to work better for people with cognitive disabilities and asks which assistive technology to support. What is the best advice?",
+    "options": [
+      "Support screen magnifiers so text is larger and easier to process",
+      "None exists; use small steps, simple phrases and clear structure",
+      "Support sip-and-puff switches so input requires less effort",
+      "Support refreshable Braille displays for structured reading"
+    ],
+    "answer": 1,
+    "explanation": "There are no explicit assistive technologies for cognitive disabilities. Content is made accessible by breaking processes into steps (wizards), adding illustrations or video, using highly structured pages and writing short, simple, unambiguous phrases.",
+    "distractorNotes": [
+      "Magnifiers address low vision, not cognitive processing.",
+      "",
+      "Sip-and-puff switches address motor disabilities.",
+      "Braille displays serve blind users, not cognitive needs."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "438"
+    }
+  },
+  {
+    "id": "DES-130",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "factual",
+    "question": "Within the W3C Web Accessibility Initiative, what does ATAG address?",
+    "options": [
+      "Software used to create websites",
+      "Web browsers and media players",
+      "Text, images, forms and sounds",
+      "Federal procurement of accessible IT goods"
+    ],
+    "answer": 0,
+    "explanation": "The WAI's three core guidelines are WCAG (web content), ATAG (authoring tools that create websites) and UAAG (user agents such as browsers and media players, related to assistive technologies).",
+    "distractorNotes": [
+      "",
+      "Browsers and media players are covered by UAAG.",
+      "Content such as text, images and forms is covered by WCAG.",
+      "Federal procurement is the scope of Section 508, not a WAI guideline."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "441"
+    }
+  },
+  {
+    "id": "DES-131",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "factual",
+    "question": "Which layer of WCAG guidance is described as not testable?",
+    "options": [
+      "The 12 guidelines under the principles",
+      "The success criteria at levels A, AA and AAA",
+      "The sufficient techniques for each criterion",
+      "The advisory techniques for each criterion"
+    ],
+    "answer": 0,
+    "explanation": "WCAG has four layers: principles (POUR), 12 guidelines that are not testable but provide a framework, success criteria at three levels (A, AA, AAA), and sufficient and advisory techniques.",
+    "distractorNotes": [
+      "",
+      "Success criteria are the testable layer, graded A, AA and AAA.",
+      "Sufficient techniques are ways of meeting the testable criteria.",
+      "Advisory techniques are optional suggestions attached to the criteria."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "442"
+    }
+  },
+  {
+    "id": "DES-132",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "factual",
+    "question": "Under which WCAG principle does the guideline \"help users avoid and correct mistakes\" fall?",
+    "options": [
+      "Perceivable",
+      "Operable",
+      "Robust",
+      "Understandable"
+    ],
+    "answer": 3,
+    "explanation": "The Understandable principle includes guidelines to make text readable, make pages appear and operate predictably, and help users avoid and correct mistakes.",
+    "distractorNotes": [
+      "Perceivable covers text alternatives, time-based media, adaptable and distinguishable content.",
+      "Operable covers keyboard access, enough time, seizures and navigation.",
+      "Robust covers compatibility with current and future user agents.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "448"
+    }
+  },
+  {
+    "id": "DES-133",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "factual",
+    "question": "Which contrast ratio is given for visual accessibility across all breakpoints in responsive web design?",
+    "options": [
+      "2:1",
+      "3.5:1",
+      "7.5:1",
+      "4.5:1"
+    ],
+    "answer": 3,
+    "explanation": "The responsive design example lists visual accessibility targets: scalable text with a 16px minimum and zoom to 200% without horizontal scrolling, a 4.5:1 contrast ratio at all breakpoints, and visible focus indicators.",
+    "distractorNotes": [
+      "2:1 is well below the ratio given.",
+      "3.5:1 is below the ratio given.",
+      "7.5:1 is above the ratio given in this example.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "451"
+    }
+  },
+  {
+    "id": "DES-134",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "scenario",
+    "question": "During an expert accessibility review, a tester finds that the product categories under the main navigation appear only when the mouse hovers over a menu. Which keyboard test does this site fail?",
+    "options": [
+      "Text resize: content must scale when the user zooms",
+      "Rollovers: hover content must work by keyboard",
+      "Form fields: every field must be completable",
+      "Tab order: links must follow a logical order"
+    ],
+    "answer": 1,
+    "explanation": "Keyboard tests check tab order, links, form fields, text resize, keyboard navigation in dialogs, rollovers (is mouse-over content available by keyboard?) and cascading menus (are their links available by clicking the main link?).",
+    "distractorNotes": [
+      "Text resize checks zooming, not access to hover content.",
+      "",
+      "The issue involves menu content, not form completion.",
+      "Tab order concerns sequence; here the content cannot be reached at all."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "464"
+    }
+  },
+  {
+    "id": "DES-135",
+    "module": "DES",
+    "section": "Section 9: Internationalization",
+    "type": "factual",
+    "question": "Which three aspects of localization are identified?",
+    "options": [
+      "Linguistic, visual and legal",
+      "Technical, political and economic",
+      "Regional, linguistic and ethnic",
+      "Technical, national and cultural"
+    ],
+    "answer": 3,
+    "explanation": "Localization adapts an internationalized product to a market. Its aspects are technical (adapting the product technically), national (behaviors and designs suited to a national setting) and cultural (local values, tastes and conventions).",
+    "distractorNotes": [
+      "Linguistic, visual and legal are not the three named aspects.",
+      "Legal and economic are not among the named aspects.",
+      "Regional and ethnic are not the categories named.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "474"
+    }
+  },
+  {
+    "id": "DES-136",
+    "module": "DES",
+    "section": "Section 9: Internationalization",
+    "type": "scenario",
+    "question": "In a usability test of diabetes software translated into German, participants kept searching for the German term for \"bread units\" instead of the translated word for \"carbohydrates\". What does this show?",
+    "options": [
+      "German users needed more training on the software's terminology",
+      "Direct translation can miss the domain terms local users actually use",
+      "The source text used jargon that should be removed in every language",
+      "Text expansion pushed the correct label out of the visible screen area"
+    ],
+    "answer": 1,
+    "explanation": "Translation can be tricky: a literally correct term may not match local usage. Choosing translators who know the subject and are native speakers, and testing with local users, helps catch such mismatches.",
+    "distractorNotes": [
+      "The problem lay in the vocabulary choice, not the users' knowledge.",
+      "",
+      "\"Carbohydrates\" is not jargon in English; the issue is local usage.",
+      "Layout overflow is not what the participants' behavior points to."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "475, 486"
+    }
+  },
+  {
+    "id": "DES-137",
+    "module": "DES",
+    "section": "Section 9: Internationalization",
+    "type": "scenario",
+    "question": "A charity is localizing its donor site for a country that scores high on collectivism. Which content emphasis is most likely to resonate?",
+    "options": [
+      "Profiles of individual donors and their many personal achievements",
+      "Community programs, loyalty clubs and products shown with groups",
+      "Bold, provocative claims that set the charity apart",
+      "Images of a single person enjoying the product alone"
+    ],
+    "answer": 1,
+    "explanation": "Collectivist cultures respond to community relations and policy, subscriptions and loyalty programs, clubs and message boards, links to local partners, subdued hyperbole, and products shown with groups (contrasted with Indonesia vs Australia).",
+    "distractorNotes": [
+      "Individual achievement appeals to individualist cultures.",
+      "",
+      "Collectivist cultures respond to subdued hyperbole and controversy.",
+      "Collectivist cultures give importance to products shown with groups."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "483"
+    }
+  },
+  {
+    "id": "DES-138",
+    "module": "DES",
+    "section": "Section 9: Internationalization",
+    "type": "factual",
+    "question": "Which layout decision is recommended to give translated labels room to expand?",
+    "options": [
+      "Fix label width to the English length",
+      "Place input fields below their labels",
+      "Place labels to the left of the fields",
+      "Abbreviate labels in all languages"
+    ],
+    "answer": 1,
+    "explanation": "Layout flexibility matters because text expands in translation (up to 200-300% for short strings). Placing input fields below labels gives longer translations room, consistent with top-aligned labels suiting internationalization.",
+    "distractorNotes": [
+      "Fixed English widths leave no room for expansion.",
+      "",
+      "Side labels limit the horizontal space available for longer text.",
+      "Abbreviations hurt clarity and do not address layout flexibility."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "489, 282"
+    }
+  },
+  {
+    "id": "DES-139",
+    "module": "DES",
+    "section": "Section 9: Internationalization",
+    "type": "factual",
+    "question": "In which pair of countries is the number one thousand two hundred thirty-four and fifty-six hundredths written as 1 234,56?",
+    "options": [
+      "United Kingdom and Canada",
+      "German-speaking Switzerland",
+      "France and Sweden",
+      "United States and China"
+    ],
+    "answer": 2,
+    "explanation": "Separators vary: 1,234.56 in the US, Canada, China and UK; 1 234,56 in Finland, France, Luxembourg, Portugal and Sweden; 1'234.56 in German/Italian Switzerland; 1'234,56 in French Switzerland.",
+    "distractorNotes": [
+      "The UK and Canada both use 1,234.56.",
+      "German-speaking Switzerland uses 1'234.56.",
+      "",
+      "The US and China both use 1,234.56."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "491"
+    }
+  },
+  {
+    "id": "DES-140",
+    "module": "DES",
+    "section": "Section 9: Internationalization",
+    "type": "factual",
+    "question": "Why should alphabetic phone numbers such as 1-800-BUY-PEPSI be avoided in international designs?",
+    "options": [
+      "Letters cannot be dialed from international phone lines",
+      "They exceed the length allowed in phone fields",
+      "Phone keypads in some places may not have letters",
+      "Screen readers cannot pronounce mixed formats"
+    ],
+    "answer": 2,
+    "explanation": "Contact information guidance includes allowing extra address fields, country and city codes, and multiple surnames; avoiding alpha phone numbers because keypads may lack letters; and not splitting name, address or phone fields unless necessary.",
+    "distractorNotes": [
+      "The problem is the keypad, not the line type.",
+      "Field length is not the reason given.",
+      "",
+      "Screen reader pronunciation is not the reason given."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "492"
+    }
+  },
+  {
+    "id": "DES-141",
+    "module": "DES",
+    "section": "Section 9: Internationalization",
+    "type": "scenario",
+    "question": "A task app plans to launch in China using a green check mark to show that an item is approved. What is the main concern?",
+    "options": [
+      "Red signals good fortune there, so the mark should be red",
+      "Check marks are universal, so no change is needed",
+      "The check mark must be mirrored for reading direction",
+      "The check mark means nothing there; \"O\" signals approval"
+    ],
+    "answer": 3,
+    "explanation": "Symbols do not have consistent meanings across cultures: in China the check mark means nothing, while \"O\" means right or approved. Hand gestures differ widely, so they should never be used as icons.",
+    "distractorNotes": [
+      "Red does connote good fortune in China, but recoloring does not fix a symbol that carries no meaning.",
+      "Symbols do not have consistent meanings across cultures.",
+      "Chinese is not the right-to-left case; mirroring is not the issue.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "493"
+    }
+  },
+  {
+    "id": "DES-142",
+    "module": "DES",
+    "section": "Section 9: Internationalization",
+    "type": "factual",
+    "question": "Which date format is recommended to accommodate most of the world?",
+    "options": [
+      "MM/DD/YYYY, such as 08/20/2013",
+      "YYYY-MM-DD, such as 2013-08-20",
+      "DD/MM/YY, such as 20/08/13",
+      "DD Month YYYY, such as 20 August 2013"
+    ],
+    "answer": 3,
+    "explanation": "Date formats vary (US month-first, most of Europe day-first, parts of Asia year-first). Writing the month as a word in DD Month YYYY accommodates most of the world; for time, use UTC as a reference.",
+    "distractorNotes": [
+      "MM DD YYYY is the US format and is misread elsewhere.",
+      "YYYY MM DD is used in places like Japan and Korea, but is not the recommended universal form.",
+      "A two-digit year with numeric month is ambiguous.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "496"
+    }
+  },
+  {
+    "id": "DES-143",
+    "module": "DES",
+    "section": "Section 9: Internationalization",
+    "type": "factual",
+    "question": "What does HFI's hybrid approach to localization combine?",
+    "options": [
+      "Fully centralized delivery staff with crowd-sourced social media feedback",
+      "Independent local teams with a shared set of common tools",
+      "Core home-office delivery staff with local cultural factors professionals",
+      "Outsourced translators with automated cultural review tools"
+    ],
+    "answer": 2,
+    "explanation": "HFI advocates combining core home-office product staff with local cultural factors professionals as needed. This needs an ecosystem model of the target population and cultural factors training blending human factors, cultural anthropology and social psychology.",
+    "distractorNotes": [
+      "Centralized staff and crowd-sourcing are approaches organizations try, not the hybrid model.",
+      "Distributed teams with common tools is another approach some organizations try.",
+      "",
+      "Outsourced translation and automated review are not part of the model."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "498-499"
+    }
+  },
+  {
+    "id": "DES-144",
+    "module": "DES",
+    "section": "Section 10: Beyond Design Knowledge",
+    "type": "factual",
+    "question": "Which type of barrier is described as the most common set of barriers to UCD practitioners?",
+    "options": [
+      "Technology barriers",
+      "Legal barriers",
+      "Marketing barriers",
+      "Organizational barriers"
+    ],
+    "answer": 0,
+    "explanation": "Technology issues are the most common barriers. Designers lose credibility when they do not research technology standards, do not understand the technology stack, ignore developer processes, accept \"it cannot be done\" without checking, or fail to lead creative workarounds.",
+    "distractorNotes": [
+      "",
+      "Legal barriers impose constraints such as auditing, but are not called the most common.",
+      "Marketing barriers arise when business needs oppose user needs, but are not the most common.",
+      "Organizational barriers such as no executive champion are serious, but not called the most common."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "510"
+    }
+  },
+  {
+    "id": "DES-145",
+    "module": "DES",
+    "section": "Section 10: Beyond Design Knowledge",
+    "type": "factual",
+    "question": "Which U.S. laws are cited as requiring financial software to integrate auditing and monitoring processes?",
+    "options": [
+      "The ADA and Section 508 of the Rehabilitation Act",
+      "The CVAA and the UK Equality Act 2010",
+      "The Plain Writing Act and the ADA",
+      "The Patriot Act and the Sarbanes-Oxley Act"
+    ],
+    "answer": 3,
+    "explanation": "Legal barriers include the US Patriot Act and Sarbanes-Oxley Act (auditing and monitoring in financial software), EU requirements, licensing agreements that add steps, and medical device regulations. These can lead to convoluted task flows mapped by regulators.",
+    "distractorNotes": [
+      "These are accessibility laws, not auditing requirements.",
+      "These are accessibility and equality laws.",
+      "These cover plain language and disability rights.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "511"
+    }
+  },
+  {
+    "id": "DES-146",
+    "module": "DES",
+    "section": "Section 10: Beyond Design Knowledge",
+    "type": "factual",
+    "question": "A marketing team insists on keeping the legacy label \"Purchase Requisition\" even though users call it a \"Shopping Cart\". What kind of barrier to UCD is this?",
+    "options": [
+      "A technology barrier",
+      "A legal barrier",
+      "An organizational barrier",
+      "A marketing barrier"
+    ],
+    "answer": 3,
+    "explanation": "Business and marketing barriers arise when business requirements oppose user needs, including reluctance to drop legacy product or marketing nomenclature, slow recovery from a bad reputation, and role overlap in gathering requirements.",
+    "distractorNotes": [
+      "Technology barriers concern standards, architecture and feasibility claims.",
+      "Legal barriers come from regulations and licensing.",
+      "Organizational barriers include missing champions, owners or measurements.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "512"
+    }
+  },
+  {
+    "id": "DES-147",
+    "module": "DES",
+    "section": "Section 10: Beyond Design Knowledge",
+    "type": "factual",
+    "question": "Which is listed as an organizational barrier to effective UCD?",
+    "options": [
+      "No clear owner accountable for the user experience",
+      "Licensing agreements that force extra steps",
+      "Lack of awareness of how the technology stack interacts",
+      "Reluctance to discard legacy terminology"
+    ],
+    "answer": 0,
+    "explanation": "Organizational barriers include lacking an executive champion, having no clear owner for the user experience, lacking usability measures, distributed teams, lack of knowledge, failure to share data and role conflicts.",
+    "distractorNotes": [
+      "",
+      "Licensing agreements are a legal barrier.",
+      "Unfamiliarity with the technology stack is a technology barrier.",
+      "Holding on to legacy terms is a marketing barrier."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "513"
+    }
+  },
+  {
+    "id": "DES-148",
+    "module": "DES",
+    "section": "Section 10: Beyond Design Knowledge",
+    "type": "scenario",
+    "question": "A UX lead wants funding to simplify an internal claims tool and plans to tell executives it will make the system \"easier to learn\". How could the pitch be framed more effectively?",
+    "options": [
+      "Show heuristic ratings proving the tool is hard to learn",
+      "Express it as reduced learning time and the money it saves",
+      "Quote users who say the tool frustrates them every day",
+      "Describe the UCD steps the team will follow in detail"
+    ],
+    "answer": 1,
+    "explanation": "To socialize UX, speak the language of business (ROI): instead of saying a change makes a system easier to learn, explain how it reduces learning time and saves money. Start small, educate, and measure with metrics that resonate.",
+    "distractorNotes": [
+      "Heuristic scores are UX language that may not resonate as business value.",
+      "",
+      "Anecdotes do not translate the benefit into business terms.",
+      "Process detail does not speak the business language of ROI."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "524"
+    }
+  },
+  {
+    "id": "DES-149",
+    "module": "DES",
+    "section": "Section 10: Beyond Design Knowledge",
+    "type": "scenario",
+    "question": "A company moving to Agile wants UX work to keep up with two-week sprints. Teams are already designing screens story by story, and the product feels inconsistent. What is the recommended remedy?",
+    "options": [
+      "Assign one designer to each user story, working alone on it",
+      "Postpone all UX work until after the final sprint",
+      "Use Iteration 0 for research and the overall structure",
+      "Have developers design screens as each story starts"
+    ],
+    "answer": 2,
+    "explanation": "In Agile, use Iteration 0 for foundational UCD work such as user research and structural design so there is an overall direction before work is split into stories. Later iterations include just-in-time page design, research for upcoming iterations and evaluation of earlier ones.",
+    "distractorNotes": [
+      "Isolated per-story design deepens the focus on details and loses the big picture.",
+      "UX belongs throughout, including research for future iterations.",
+      "",
+      "Without an overall structure, per-story design still drifts."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "529"
+    }
+  },
+  {
+    "id": "DES-150",
+    "module": "DES",
+    "section": "Section 10: Beyond Design Knowledge",
+    "type": "factual",
+    "question": "Which statement describes the executive champion needed for a mature UX practice?",
+    "options": [
+      "A steering committee that votes on all design priorities",
+      "An individual with the will and budget to shape design",
+      "A senior designer who owns all UX deliverables",
+      "An outside consultant who audits UX maturity"
+    ],
+    "answer": 1,
+    "explanation": "The executive champion must be an individual (not a committee) with the will and budget to influence how design happens. They are informed, persuasive and visionary, repeat the value of UX to peers, and address the politics that create logjams.",
+    "distractorNotes": [
+      "The champion must be an individual, not a committee; a steering committee is a governance tool.",
+      "",
+      "The champion is an executive with budget, not a designer owning deliverables.",
+      "An external auditor lacks the budget and internal influence described."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "532"
+    }
+  }
+]

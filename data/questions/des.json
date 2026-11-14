@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "DES-001",
+    "module": "DES",
+    "section": "Section 1: Design Is Science and Art",
+    "type": "factual",
+    "question": "Which of the following is one of the elements of user-centered design identified in ISO 9241-210?",
+    "options": [
+      "Democratic design with users voting on solutions",
+      "Getting the design right in the first design cycle",
+      "Allocation of function between users and technology",
+      "Ownership of design by a single specialist discipline"
+    ],
+    "answer": 2,
+    "explanation": "ISO 9241-210 (formerly 13407) lists active user involvement, clear understanding of user requirements, allocation of function between users and technology, iteration, multi-disciplinary design and addressing the whole user experience. Function allocation means letting technology do what it does more easily than people, such as remembering and displaying details.",
+    "distractorNotes": [
+      "The material warns against \"democratic design\"; involving users means learning from them, not letting them decide the design.",
+      "The standard calls for iteration of design solutions, which runs counter to the idea of getting it right the first time.",
+      "",
+      "The standard calls for multi-disciplinary design involving many roles, not one discipline."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "15-23"
+    }
+  },
+  {
+    "id": "DES-002",
+    "module": "DES",
+    "section": "Section 1: Design Is Science and Art",
+    "type": "factual",
+    "question": "What best characterizes a heuristic evaluation?",
+    "options": [
+      "An inspection of the interface against established rules of thumb, without user testing",
+      "A moderated session where users attempt tasks on a low-fidelity prototype",
+      "A survey collecting user preference and satisfaction ratings at the final stage of design",
+      "An observation of users in their own environment to learn typical behavior"
+    ],
+    "answer": 0,
+    "explanation": "A heuristic evaluation is a systematic inspection of a user interface against usability principles in order to find and prioritize problems. It does not include user feedback or testing; one of its values is clearing known problems so later usability testing can focus on deeper issues.",
+    "distractorNotes": [
+      "",
+      "That describes usability testing; a heuristic evaluation involves no user feedback or testing.",
+      "That describes satisfaction surveys, which gather qualitative preference data from users.",
+      "That describes contextual inquiry, an early data-gathering technique rather than an inspection method."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "34"
+    }
+  },
+  {
+    "id": "DES-003",
+    "module": "DES",
+    "section": "Section 1: Design Is Science and Art",
+    "type": "factual",
+    "question": "Within the four focal points of design, which question does Presentation answer?",
+    "options": [
+      "Can users find it?",
+      "Is it the material users want?",
+      "Can users act on it?",
+      "Is it easy to comprehend?"
+    ],
+    "answer": 3,
+    "explanation": "The four focal points pair each area with a question: Navigation (can users find it), Presentation (is it easy to comprehend), Content (is it what users want) and Interaction (can users act on it). Users experience all four together, but the scheme makes assessment and discussion easier.",
+    "distractorNotes": [
+      "Findability is the question attached to Navigation.",
+      "Whether the material is what users want is the question attached to Content.",
+      "Whether users can act on it is the question attached to Interaction.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "32-33"
+    }
+  },
+  {
+    "id": "DES-004",
+    "module": "DES",
+    "section": "Section 1: Design Is Science and Art",
+    "type": "scenario",
+    "question": "A product manager adds three long-time customers to the design team and lets them vote on competing screen layouts. She argues that this makes the project user-centered. What is the most appropriate response?",
+    "options": [
+      "Increase the panel to a statistically reliable number of voting customers",
+      "Use the customers as sources of data and task testers, not as designers",
+      "Ask the customers to describe their mental models so the team can copy them",
+      "Replace the vote with a survey of which layout customers say they prefer"
+    ],
+    "answer": 1,
+    "explanation": "Involving users means learning who they are, what they do and what hurts, and having them attempt tasks. Expert users can serve as subject matter experts for functional questions, but users are not designers, and \"democratic design\" is identified as a trap. The emphasis is on what users do rather than what they say.",
+    "distractorNotes": [
+      "A larger vote is still democratic design; adding users to the team does not create user-centered design at any panel size.",
+      "",
+      "People cannot describe their own mental models, and self-reports are unreliable; behavior must be observed.",
+      "Stated preference is unreliable because people say what seems acceptable; the guidance is to watch what users do."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "16-18"
+    }
+  },
+  {
+    "id": "DES-005",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "According to HFI's collective design and testing experience, roughly what share of observed usability problems is attributed to poorly designed navigation?",
+    "options": [
+      "50%",
+      "80%",
+      "65%",
+      "95%"
+    ],
+    "answer": 1,
+    "explanation": "Navigation is called the key to usability because the most common usability problem is users being unable to find content or features. Poorly designed navigation systems are said to account for 80% of observed usability problems.",
+    "distractorNotes": [
+      "This understates the figure given; navigation is described as the source of the large majority of observed problems.",
+      "",
+      "This is a near-miss; the figure cited for navigation-related problems is higher.",
+      "This overstates the figure; navigation is the dominant cause but is not credited with nearly all problems."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "40"
+    }
+  },
+  {
+    "id": "DES-006",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "Which statement describes hierarchical drill-down navigation?",
+    "options": [
+      "An always-visible menu giving random, non-modal access to tasks",
+      "An explicit step-by-step path that structures a procedural task",
+      "A direct route to results based on criteria the user has entered",
+      "A transient menu giving modal, down-and-back access to tasks"
+    ],
+    "answer": 3,
+    "explanation": "Hierarchical drill-down suits situations where one task must be completed or ended before another begins. The menu is transient (it disappears after selection), access is \"down and back\", and it reduces the number of high-level choices shown at once.",
+    "distractorNotes": [
+      "That describes persistent navigation, which supports jumping between related tasks or content.",
+      "That describes sequential navigation, used for well-defined, predictable procedures.",
+      "That describes search, which is most efficient for known-item scenarios.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "54-58"
+    }
+  },
+  {
+    "id": "DES-007",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "Hamburger menus suffer from low discoverability. Which practice is recommended to offset this?",
+    "options": [
+      "Label the icon with the word MENU",
+      "Make it the only navigation on the page",
+      "Open it automatically on every page load",
+      "Move the utility links out of the menu"
+    ],
+    "answer": 0,
+    "explanation": "Hiding main navigation is reported to cut discoverability almost in half and offers no information scent. The guidance is to use the word MENU (or place it under the icon) and to combine the hamburger with other visible navigation where possible.",
+    "distractorNotes": [
+      "",
+      "The recommendation is the opposite: combine it with other options such as tabs or use it for secondary navigation.",
+      "This is not among the recommendations and would cover the underlying content, a stated drawback of the pattern.",
+      "On responsive sites utility links are commonly placed under the hamburger menu; this does not address discoverability."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "71-72, 108"
+    }
+  },
+  {
+    "id": "DES-008",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "How do accordion menus typically differ from tree menus?",
+    "options": [
+      "Accordions allow several open sections; trees allow only one",
+      "Accordions show all options at once; trees hide the sub-options",
+      "Accordions expand one section at a time; trees allow several",
+      "Accordions support nesting to many levels; trees are single-level"
+    ],
+    "answer": 2,
+    "explanation": "Both tree and accordion menus spare users from facing every navigation option at once, at the cost of a click to reach sub-options. Typically trees let users expand and collapse multiple sections, while accordions open one section at a time.",
+    "distractorNotes": [
+      "This reverses the distinction: it is the tree that lets users expand multiple sections at once.",
+      "Both patterns hide sub-options until the user clicks to expand a section.",
+      "",
+      "Nesting accordions inside one another is discouraged, and tree menus are advised to stay within two levels."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "74-76"
+    }
+  },
+  {
+    "id": "DES-009",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "Which type of breadcrumb is generated dynamically to show the route a user took to reach the current page?",
+    "options": [
+      "Path-based breadcrumbs",
+      "Location-based breadcrumbs",
+      "Attribute breadcrumbs",
+      "Quick-link breadcrumbs"
+    ],
+    "answer": 0,
+    "explanation": "Three breadcrumb types are described: location-based (static position in the hierarchy), path-based (dynamic trail of the user's route) and attribute (dynamic, based on product attributes). Whatever the type, breadcrumbs belong under the masthead, and every link except the current page should be clickable.",
+    "distractorNotes": [
+      "",
+      "These are static links showing where the page sits in the hierarchy, regardless of how the user arrived.",
+      "These are generated from search attributes such as price or brand and effectively act as filters.",
+      "Quick links are a separate supplemental navigation system offering shortcuts to popular tasks, not a breadcrumb type."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "103-104"
+    }
+  },
+  {
+    "id": "DES-010",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "factual",
+    "question": "When a left-hand list menu or mega menu contains many links, how should the links be organized?",
+    "options": [
+      "In related groups of 3-5 items",
+      "In one alphabetical list of all items",
+      "In related groups of 8-10 items",
+      "In related groups of 12-15 items"
+    ],
+    "answer": 2,
+    "explanation": "Best practice for left-hand list menus, tree menus and mega menus is to arrange long sets of links in groups of 8-10. The same guidance limits hierarchical display to two levels (category and subcategory) and keeps critical links above the fold.",
+    "distractorNotes": [
+      "The 3-5 figure relates to shading table rows in groups, not to grouping navigation links.",
+      "Alphabetical ordering is advised for long text lists in list-box controls (12 or more items), not for navigation menus.",
+      "",
+      "This exceeds the group size recommended for list, tree and mega menus."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "69, 76, 78"
+    }
+  },
+  {
+    "id": "DES-011",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "scenario",
+    "question": "Employees of a large corporation use the intranet to reach benefits, retirement accounts, expense reports, the staff directory and company forms. A typical visit involves three or four of these areas, in no fixed order. Which primary navigation system fits best?",
+    "options": [
+      "Hierarchical drill-down navigation",
+      "Persistent navigation",
+      "Sequential navigation",
+      "Parallax scrolling navigation"
+    ],
+    "answer": 1,
+    "explanation": "Persistent navigation is always available and gives random, non-modal access. It is appropriate when users tend to jump between related tasks or content and the number of choices is manageable, which matches employees visiting several areas per session.",
+    "distractorNotes": [
+      "Drill-down is modal \"down and back\" access, suited to users who complete one task per visit rather than jumping among several.",
+      "",
+      "Sequential navigation structures a single step-by-step procedure; these users are moving among unrelated areas.",
+      "Parallax is a scrolling presentation trend with noted usability drawbacks, not a way to move among distinct sections."
+    ],
+    "source": {
+      "doc": "Design Student Workbook",
+      "pages": "10"
+    }
+  },
+  {
+    "id": "DES-012",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "scenario",
+    "question": "Auto repair technicians must find a factory part number by specifying the make, then the model, then the year of the car, then the repair needed. Every step must be completed and accuracy is critical. Which primary navigation system is most appropriate?",
+    "options": [
+      "Persistent navigation",
+      "Hierarchical drill-down navigation",
+      "Index page navigation",
+      "Sequential navigation"
+    ],
+    "answer": 3,
+    "explanation": "Sequential navigation gives structure to procedural tasks, makes the path explicit and reduces entry errors. It is recommended when the flow is well defined and predictable, accuracy matters and all steps must be addressed.",
+    "distractorNotes": [
+      "Persistent navigation supports jumping freely between areas; here the task is a fixed procedure where every step must be completed.",
+      "Drill-down reduces menu choices for separate tasks; it does not make an ordered, all-steps-required path explicit.",
+      "An index page is a supplemental aid for locating one item in a large body of information, not a primary structure for a procedure.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Student Workbook",
+      "pages": "11"
+    }
+  },
+  {
+    "id": "DES-013",
+    "module": "DES",
+    "section": "Section 2: Navigation",
+    "type": "scenario",
+    "question": "An online furniture store finds that shoppers start with a broad keyword, then want to narrow by price, material and brand, adding and removing these criteria in no particular order while watching the results change. Which search design supports this?",
+    "options": [
+      "Advanced search",
+      "Simple search",
+      "Expandable input field",
+      "Faceted search"
+    ],
+    "answer": 3,
+    "explanation": "Faceted (parametric) search provides filters based on metadata so users can add and remove them in any order while results update. It supports an iterative search, refine and assess workflow.",
+    "distractorNotes": [
+      "Advanced search exposes a wide range of infrequently needed criteria up front rather than supporting iterative refinement of results.",
+      "Simple search takes a term in one text box and returns a list; it offers no filters for refining.",
+      "This is a space-saving way of presenting the search box, not a method for narrowing results.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "91-95"
+    }
+  },
+  {
+    "id": "DES-014",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "A toolbar uses vertical rules to enclose sets of tools in bounded regions so users see which tools belong together. Which Gestalt principle is being applied?",
+    "options": [
+      "Proximity",
+      "Common area",
+      "Similarity",
+      "Connectedness"
+    ],
+    "answer": 1,
+    "explanation": "Common area means items inside a shared bounded region are perceived as related. Lines that form bounding boxes around sets of tools are an application of it, distinct from grouping by nearness, likeness or a connecting element.",
+    "distractorNotes": [
+      "Proximity groups items by placing them closer together, not by enclosing them within a boundary.",
+      "",
+      "Similarity groups items that share a visual style such as shape, color, size or shade.",
+      "Connectedness links items with a joining element, such as an arrow from secondary navigation to the selected primary item."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "134-136"
+    }
+  },
+  {
+    "id": "DES-015",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "Approximately what proportion of men and women are color deficient?",
+    "options": [
+      "About 5% of men and 5% of women",
+      "About 0.5% of men and 9% of women",
+      "About 9% of men and 0.5% of women",
+      "About 20% of men and 2% of women"
+    ],
+    "answer": 2,
+    "explanation": "Roughly 9% of men and 0.5% of women have a color deficiency, while true color blindness (no cones) is rare. The design implication is to use color for emphasis, provide redundant cues such as text labels or textures, and test in monochrome.",
+    "distractorNotes": [
+      "Color deficiency is far more common in men than in women, so equal rates are incorrect.",
+      "This reverses the figures; men are the group with the much higher rate.",
+      "",
+      "These figures are too high; 20% is the estimate given for people with any form of disability."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "168-170"
+    }
+  },
+  {
+    "id": "DES-016",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "What is the recommended upper limit on the number of colors in a color-coding scheme?",
+    "options": [
+      "Five to six",
+      "Two to three",
+      "Eight to ten",
+      "Eleven to twelve"
+    ],
+    "answer": 0,
+    "explanation": "A single color speeds visual search through the \"pop-out\" effect, but when more than five or six colors are used performance is often slower than with no color, because too many objects pop out. Color-coding schemes should therefore be limited to five to six colors.",
+    "distractorNotes": [
+      "",
+      "This is more restrictive than the guidance; performance suffers only once the scheme goes beyond five or six.",
+      "Eight to ten is the group size advised for navigation links, not a color limit.",
+      "Well beyond the limit; with this many colors search is often slower than on a display without color."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "178"
+    }
+  },
+  {
+    "id": "DES-017",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "What is chromostereopsis?",
+    "options": [
+      "A color deficiency caused by a missing long-wavelength (red) cone",
+      "A tendency for one colored object to stand out at once, without serial search",
+      "A vibrating or floating effect when saturated reds and blues appear together",
+      "A shift in how one color appears when its background color changes"
+    ],
+    "answer": 2,
+    "explanation": "Chromatic aberration means different wavelengths focus differently in the eye. When highly saturated reds and blues sit close together the eye struggles to focus, producing the visual vibration or floating known as chromostereopsis, which is why saturated red-blue text combinations are a hazard.",
+    "distractorNotes": [
+      "That describes protanopia, one of the types of color deficiency.",
+      "That describes the pop-out effect, which is why a single color speeds search.",
+      "",
+      "That is the background-context effect behind the rule to keep backgrounds consistent for same-colored objects."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "180-181"
+    }
+  },
+  {
+    "id": "DES-018",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "What does research indicate about line length for adults reading on screen?",
+    "options": [
+      "Reading is fastest near 100 cpl, but 65-75 cpl is preferred",
+      "Reading is fastest near 45 cpl, and 45 cpl is also preferred",
+      "Reading is fastest near 65 cpl, but 100 cpl is preferred",
+      "Reading is fastest near 75 cpl, and line length has no effect on preference"
+    ],
+    "answer": 0,
+    "explanation": "Line length is measured in characters per line. Adults may read fastest at about 100 cpl yet prefer 65-75 cpl, while children and low-literacy users prefer and perform better with 45 cpl. Lines that are too long or too short both slow reading.",
+    "distractorNotes": [
+      "",
+      "The 45 cpl figure applies to children and low-literacy users, and to multi-page articles.",
+      "This reverses the finding: speed is best at the longer length while preference is for the mid length.",
+      "Preference does vary with length, and the fastest reported adult speed is at 100 cpl."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "212-213"
+    }
+  },
+  {
+    "id": "DES-019",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "factual",
+    "question": "Which is a stated limitation of responsive design when compared with adaptive design?",
+    "options": [
+      "It requires several unique experiences to be designed",
+      "It needs separate layouts maintained per device class",
+      "It tends to perform poorly in search engine results",
+      "It is not designed for a specific context of use"
+    ],
+    "answer": 3,
+    "explanation": "Responsive design uses fluid layouts so one site serves all devices, giving one version to maintain and a shorter development cycle. Its limitations are that it is not tailored to context of use and has higher load times, whereas adaptive design optimizes per device at the cost of more design and development effort.",
+    "distractorNotes": [
+      "Designing multiple unique experiences is the limitation given for adaptive design.",
+      "Responsive design has one version to maintain; multiple layouts are a feature of adaptive design.",
+      "Responsive design is described as performing well in search results.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "153-157"
+    }
+  },
+  {
+    "id": "DES-020",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "scenario",
+    "question": "Agents in an insurance call center use the same claims screen hundreds of times a day while customers wait on the line. A stakeholder wants to spread the information over several sparse screens so that it \"looks cleaner\". What is the best design direction?",
+    "options": [
+      "Split the data across sparse screens to maximize white space",
+      "Keep a data-dense screen, organized with few alignment points",
+      "Use a long scrolling page with the key data below the fold",
+      "Add saturated colors so that each data group stands out"
+    ],
+    "answer": 1,
+    "explanation": "Data-dense designs can be more efficient when time is critical and users are frequent experts, with a call center given as the example. The distinction to hold is density versus clutter: clutter comes from poor organization such as too many alignment points, so the screen should be dense but well aligned and grouped.",
+    "distractorNotes": [
+      "For time-critical expert use this adds navigation steps; white space is needed for legibility, but density is not the problem.",
+      "",
+      "Critical information belongs above the fold; burying it adds scrolling effort for time-pressed users.",
+      "Heavy saturation is visually fatiguing on frequently used screens and makes data harder to scan."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "159-163"
+    }
+  },
+  {
+    "id": "DES-021",
+    "module": "DES",
+    "section": "Section 3: Presentation",
+    "type": "scenario",
+    "question": "A monitoring dashboard marks healthy servers with a green dot and failing servers with a red dot of the same shape and size. Some operators report that they cannot tell the states apart. Which change best addresses this?",
+    "options": [
+      "Increase the saturation of the red and green dots",
+      "Add a redundant cue such as a text label or texture",
+      "Switch the color pair to saturated red and blue",
+      "Add more colors to represent intermediate states"
+    ],
+    "answer": 1,
+    "explanation": "Because a notable share of users are color deficient, color should be used for emphasis rather than as the only cue. The guidance is to provide redundant cues such as textures or text labels and to test the design in monochrome to confirm the information survives.",
+    "distractorNotes": [
+      "Stronger saturation does not help someone whose red or green perception is shifted or missing.",
+      "",
+      "Color would still be the only cue, and saturated red with blue introduces focusing problems.",
+      "More colors keep color as the sole cue and move toward the five-to-six limit without solving the problem."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "168-172"
+    }
+  },
+  {
+    "id": "DES-022",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "factual",
+    "question": "Active voice is generally preferred in digital content. When is passive voice recommended instead?",
+    "options": [
+      "In instructions, to sound less demanding",
+      "In error messages, to avoid blaming users for mistakes",
+      "In body paragraphs, to seem more formal",
+      "In headlines and links, to put key words first"
+    ],
+    "answer": 3,
+    "explanation": "Users are reported to scan only the first 7-11 characters when hunting for relevant content. Passive constructions are therefore acceptable in headlines, subheadings, captions, links, bulleted lists and lead sentences when they bring the important words to the front.",
+    "distractorNotes": [
+      "Instructions and labels supporting user actions are exactly where active voice is most strongly advised.",
+      "Error messages should be non-accusatory, but passive voice is not the technique recommended for this.",
+      "Formality is a style choice; passive voice is not recommended for running body content.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "227-228, 248"
+    }
+  },
+  {
+    "id": "DES-023",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "factual",
+    "question": "What guideline is given for sentence length in digital content?",
+    "options": [
+      "Vary sentences between 8 and 20 words",
+      "Keep every sentence under 8 words",
+      "Vary sentences between 20 and 43 words",
+      "Hold all sentences at exactly 14 words"
+    ],
+    "answer": 0,
+    "explanation": "Sentences should be short and carry one thought, but an unbroken run of very short sentences reads as choppy. The guideline is to vary length between 8 and 20 words; the cited data show comprehension above 90% at 14 words and below 10% at 43 words.",
+    "distractorNotes": [
+      "",
+      "Very short sentences are well understood, but too many of them make reading choppy, so variety is advised.",
+      "Comprehension was reported to fall below 10% for 43-word sentences.",
+      "Fourteen words is a data point (over 90% comprehension), not a fixed length to apply uniformly."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "242-243"
+    }
+  },
+  {
+    "id": "DES-024",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "factual",
+    "question": "In word choice, what is meant by the connotation of a word?",
+    "options": [
+      "Its literal dictionary meaning",
+      "Its lack of one specific meaning",
+      "Its emotional or suggested meaning",
+      "Its specialist technical meaning"
+    ],
+    "answer": 2,
+    "explanation": "Denotation is the literal dictionary meaning; connotation is the emotional or implied meaning, which is why \"slim\", \"scrawny\" and \"svelte\" land differently despite a shared denotation. Writers should also avoid vague words with unspecific or multiple definitions.",
+    "distractorNotes": [
+      "That is denotation, the meaning of a word without emotion attached.",
+      "That is vagueness, seen in words such as \"soon\", \"some\" or \"good\".",
+      "",
+      "That relates to jargon, which should be avoided unless target users understand it unaided."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "231"
+    }
+  },
+  {
+    "id": "DES-025",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "factual",
+    "question": "How is content organized in the inverted pyramid writing style?",
+    "options": [
+      "Conclusions come first, with details at the end",
+      "Background comes first, building to a conclusion",
+      "Steps are numbered in the order they are performed",
+      "Each paragraph opens with a curiosity-raising hook"
+    ],
+    "answer": 0,
+    "explanation": "The inverted pyramid is a journalistic style that presents the main point at the top and puts fine points at the end or on a separate page. It matches users' tendency to scan rather than savor digital content and saves them wading through detail.",
+    "distractorNotes": [
+      "",
+      "This is the traditional narrative order that the inverted pyramid deliberately reverses.",
+      "That describes a numbered list, used for sequences and procedures.",
+      "Hooks based on the information-gap idea aim to pique curiosity rather than convey the main point first."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "245"
+    }
+  },
+  {
+    "id": "DES-026",
+    "module": "DES",
+    "section": "Section 4: Content",
+    "type": "scenario",
+    "question": "A software company's trial sign-up page ends with a small text link reading \"Submit\". Conversion is poor. Based on call-to-action guidance, which replacement is best?",
+    "options": [
+      "A button reading \"Submit registration\"",
+      "A text link reading \"Click here to begin\"",
+      "A button reading \"Start your free trial\"",
+      "A button reading \"Buy the product today\""
+    ],
+    "answer": 2,
+    "explanation": "Buttons make effective calls to action because of their size, color and surrounding white space. A CTA should stay under four or five words, convey value and relevance, and avoid friction words such as Submit, Order and Buy.",
+    "distractorNotes": [
+      "It keeps \"Submit\", which is listed as a friction word, and conveys no value to the user.",
+      "\"Here\"-style labels are not recommended for links, and a link lacks the visual weight of a button.",
+      "",
+      "\"Buy\" is listed as a friction word and misstates what a free trial sign-up does."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "235-236"
+    }
+  },
+  {
+    "id": "DES-027",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "Which form label alignment gives the fastest completion times?",
+    "options": [
+      "Left-aligned labels",
+      "Top-aligned labels",
+      "Right-aligned labels",
+      "Labels inside the fields"
+    ],
+    "answer": 1,
+    "explanation": "Top-aligned labels sit closest to their inputs and need only downward eye movement, giving the fastest completion and room for long or translated labels at the cost of vertical space. Left-aligned labels are slowest to complete, and right-aligned labels fall in between.",
+    "distractorNotes": [
+      "Left-aligned labels are fastest to scan but give the slowest completion, useful when users should slow down.",
+      "",
+      "Right-aligned labels are fast when vertical space is limited, but they are not the fastest option overall.",
+      "In-field labels save space but disappear once data is entered; they suit very short, familiar forms."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "282-285"
+    }
+  },
+  {
+    "id": "DES-028",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "Switching from the keyboard to the mouse during data entry slows a user by the equivalent of how many keystrokes?",
+    "options": [
+      "1-2 keystrokes",
+      "7-11 keystrokes",
+      "12-15 keystrokes",
+      "3-8 keystrokes"
+    ],
+    "answer": 3,
+    "explanation": "Moving between keyboard and mouse is device switching, and each switch costs roughly 3-8 keystrokes of time. Designs should be oriented to one device where possible and offer keyboard shortcuts for expert users.",
+    "distractorNotes": [
+      "This understates the cost given for moving between devices.",
+      "The 7-11 range belongs to other guidance: characters scanned at the start of a line and words in a useful link.",
+      "This overstates the cost given for device switching.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "268"
+    }
+  },
+  {
+    "id": "DES-029",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "For which system response time is an activity indicator, rather than a progress bar, recommended?",
+    "options": [
+      "Under half a second",
+      "10 to 30 seconds",
+      "More than a minute",
+      "2 to 5 seconds"
+    ],
+    "answer": 3,
+    "explanation": "An activity indicator is advised when responses take 2-5 seconds; longer waits should show a progress bar. Actual progress should be shown when completion time can be predicted, and an indeterminate animated bar used when it cannot.",
+    "distractorNotes": [
+      "Half a second is the delay before a tooltip appears on a stationary pointer, not a wait-indicator threshold.",
+      "Waits longer than a few seconds call for a progress bar rather than a simple activity indicator.",
+      "Long tasks should show a progress bar with a processing message and, if possible, a cancel button.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "328-329"
+    }
+  },
+  {
+    "id": "DES-030",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "What distinguishes a combo box from a standard drop-down list?",
+    "options": [
+      "Users can select more than one item at a time",
+      "Users can enter a value that is not in the list",
+      "Several options remain visible without a click",
+      "Values change in small steps via arrow buttons"
+    ],
+    "answer": 1,
+    "explanation": "A combo box joins an editable text box to a drop-down list or list box. It is used when likely choices can be anticipated but users may also need to type their own value, which is the difference from a plain drop-down or list box.",
+    "distractorNotes": [
+      "Multiple selection is offered by checkbox lists and multi-select list boxes, not by a combo box.",
+      "",
+      "Keeping multiple options visible is the defining trait of a list box.",
+      "That describes a spin control, used for small adjustments to exact numeric values."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "295-296, 306, 308"
+    }
+  },
+  {
+    "id": "DES-031",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "factual",
+    "question": "Under what condition is setting a default value for a selection control advised?",
+    "options": [
+      "One option is chosen at least 50% of the time",
+      "The option is a marketing opt-in",
+      "One option is chosen at least 80% of the time",
+      "The control has four or more options"
+    ],
+    "answer": 2,
+    "explanation": "Across radio buttons, check boxes, drop-down lists and latching buttons, the guidance is to consider a default for the option users select 80% or more of the time, provided it is not potentially dangerous. Defaults are also listed as an error-prevention technique.",
+    "distractorNotes": [
+      "A simple majority is below the threshold given for presetting a choice.",
+      "Default opt-ins such as email marketing sign-ups are explicitly to be avoided.",
+      "",
+      "Four or more values is a condition for using a slider, not for setting a default."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "289-295, 321"
+    }
+  },
+  {
+    "id": "DES-032",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "scenario",
+    "question": "A font installer must let users pick any number of fonts from a list of more than 100 and review the set they have chosen before installing. Which control is most appropriate?",
+    "options": [
+      "An accumulator (list builder)",
+      "A set of check boxes laid out as a menu",
+      "A drop-down single-select list box",
+      "A group of radio buttons"
+    ],
+    "answer": 0,
+    "explanation": "For multiple selection from a long list the UI controls reference prescribes an accumulator, also called a list builder or add-remove control. It lets users select and de-select many items, see the chosen set clearly, and can be combined with search or filtering.",
+    "distractorNotes": [
+      "",
+      "Check boxes as a menu suit multiple choice from a short, static list, not one with over 100 entries.",
+      "This supports only one choice and hides the options, so it cannot build a reviewable set.",
+      "Radio buttons allow exactly one selection among mutually exclusive options."
+    ],
+    "source": {
+      "doc": "Design - UI Controls",
+      "pages": "9-10"
+    }
+  },
+  {
+    "id": "DES-033",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "scenario",
+    "question": "A loan application asks whether there is a co-applicant. Only applicants who answer \"Yes\" need to complete eight further fields. The team wants to keep the form from overwhelming everyone else. Which technique applies?",
+    "options": [
+      "Auto-tab, advancing the cursor past the co-applicant fields",
+      "Masked text boxes, constraining what each field accepts",
+      "Deferred create, revealing the fields after \"Yes\" is chosen",
+      "Infotips, explaining on hover that the extra fields are optional"
+    ],
+    "answer": 2,
+    "explanation": "Deferred create (progressive disclosure, or selection-dependent input) displays additional fields based on a previous selection. It simplifies a complex interface by hiding inputs until they are needed, and radio buttons are advised for showing the mutually exclusive trigger options.",
+    "distractorNotes": [
+      "Auto-tab moves the cursor when a formatted field is full; it does not hide irrelevant fields.",
+      "Input masks prevent format errors in long strings but leave all eight fields on show.",
+      "",
+      "Infotips describe elements on hover; the irrelevant fields would still clutter the form."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "309-310"
+    }
+  },
+  {
+    "id": "DES-034",
+    "module": "DES",
+    "section": "Section 5: Interaction",
+    "type": "scenario",
+    "question": "A mobile shopping app places its main \"Add to cart\" control in the top corner of the screen. Analytics show most customers hold the phone in one hand and use the thumb. What should the designer do?",
+    "options": [
+      "Move the control into the natural thumb zone",
+      "Keep it in place but add a tooltip on hover",
+      "Shrink it so that it fits the stretch zone",
+      "Replace it with a swipe gesture from the edge"
+    ],
+    "answer": 0,
+    "explanation": "Mobile interfaces should be comfortable within the thumb's natural sweeping arc. Core functionality should not sit in the \"stretch\" or \"ow\" zones; the cited usage data show one-handed use is the most common grip and the bottom of the screen is easier to reach.",
+    "distractorNotes": [
+      "",
+      "Touch interfaces have no cursor hover, and a tooltip would not make the control easier to reach.",
+      "A smaller target is harder to tap, and the stretch zone is the less preferable area for core functions.",
+      "Gestures lack visible affordance and may need visual support; this hides the core function."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "269-274"
+    }
+  },
+  {
+    "id": "DES-035",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "factual",
+    "question": "How do UI standards differ from specifications?",
+    "options": [
+      "Standards are pixel-perfect and project-specific; specifications are generic guidance",
+      "Standards cover visual styling only; specifications cover interaction and screen behavior only",
+      "Standards are written for developers; specifications are written for executives",
+      "Standards are generic and cross-program; specifications are project-specific and detailed"
+    ],
+    "answer": 3,
+    "explanation": "Standards are high-level and generic, defining design elements, interactions and general placement across design programs. Specifications apply to one project or program and give developers detailed, pixel-perfect instructions for implementation and look and feel.",
+    "distractorNotes": [
+      "This reverses the two: pixel-level detail belongs to specifications.",
+      "Standards define elements, interactions and general placement together, not styling alone.",
+      "Specifications are the documents that give developers detailed implementation instructions.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "370"
+    }
+  },
+  {
+    "id": "DES-036",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "factual",
+    "question": "In Atomic Design, navigation bars, sidebars and forms are examples of which level?",
+    "options": [
+      "Atoms",
+      "Organisms",
+      "Molecules",
+      "Templates"
+    ],
+    "answer": 1,
+    "explanation": "Atomic Design has five levels: atoms, molecules, organisms, templates and pages. Organisms are relatively complex components built from molecules and atoms, such as navigation, sidebars, forms and popups; pages are templates filled with real representative content.",
+    "distractorNotes": [
+      "Atoms are the smallest entities, such as colors, fonts, animations and single images.",
+      "",
+      "Molecules are small groups of atoms such as a form label, a search input or a button.",
+      "Templates are pages without content that express the underlying content structure."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "378"
+    }
+  },
+  {
+    "id": "DES-037",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "factual",
+    "question": "In a data table, which column content should be right-aligned?",
+    "options": [
+      "Text labels of varying length",
+      "Numeric values that users compare",
+      "Fixed-length data with long headers",
+      "Dates and transaction references"
+    ],
+    "answer": 1,
+    "explanation": "Table standards call for left alignment in most cases, headers aligned to match their data, and right alignment for numeric fields whose values users compare. Alternating row shading, in groups of 3-5 lines for large lists, aids scanning.",
+    "distractorNotes": [
+      "Left alignment is the default for most columns, including text.",
+      "",
+      "For fixed-length data under a long header, the advice is to center the column header.",
+      "These follow the general left-alignment rule; right alignment is reserved for numbers being compared."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "347"
+    }
+  },
+  {
+    "id": "DES-038",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "factual",
+    "question": "What are low-fidelity wireframes best suited to evaluating?",
+    "options": [
+      "Graphic treatments and visual polish",
+      "System response time problems",
+      "UI control selection and page flow",
+      "Navigation structure and labeling"
+    ],
+    "answer": 3,
+    "explanation": "Low-fidelity wireframes focus on navigation structure and content organization across a few key screens, using simple tools that allow quick iteration. They are evaluated in early rounds of usability testing, with detailed design issues left to high-fidelity wireframes later.",
+    "distractorNotes": [
+      "Low-fidelity wireframes are explicitly not a test of graphic treatments.",
+      "Response time issues are not addressed by low-fidelity wireframes.",
+      "Detailed control usage and page flow are evaluated with high-fidelity wireframes in later rounds.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "382-386"
+    }
+  },
+  {
+    "id": "DES-039",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "scenario",
+    "question": "A news app team wants to keep its infinite-scroll feed but is concerned about encouraging compulsive use. Which measure is consistent with ethical implementation of the pattern?",
+    "options": [
+      "Insert natural stopping cues every 7-8 items",
+      "Remove indicators of how much content remains",
+      "Auto-play the next video when the feed ends",
+      "Hide other navigation while the feed is open"
+    ],
+    "answer": 0,
+    "explanation": "Infinite scroll is recognized as an attention-capture pattern that can promote addictive behavior, though it suits discovery feeds and continuous browsing. Ethical implementation includes break points every 7-8 items, progress indicators, exit ramps and usage-awareness tools.",
+    "distractorNotes": [
+      "",
+      "Showing how much content remains is one of the recommended measures, so removing it works against the goal.",
+      "This intensifies attention capture and ignores user control; auto-play should respect user preferences.",
+      "Clear exit ramps to other sections are recommended, so hiding navigation is the opposite of the guidance."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "353"
+    }
+  },
+  {
+    "id": "DES-040",
+    "module": "DES",
+    "section": "Section 6: Screen Elements and Wireframes",
+    "type": "scenario",
+    "question": "For the first round of usability testing, a team spends five weeks building a polished, partially coded prototype. Participants offer little criticism, and the team resists the few changes suggested. Which lesson applies?",
+    "options": [
+      "Early rounds should use production-ready pages",
+      "Participants should be shown more visual polish",
+      "Early rounds should use low-fidelity wireframes",
+      "Testing should wait until development is complete"
+    ],
+    "answer": 2,
+    "explanation": "Users are more willing to critique something that looks in progress, and teams accept criticism more readily when little has been invested. Resistance to change rises with effort as work moves from sketches to prototypes, so fidelity should match the design stage, with high fidelity reserved for later rounds.",
+    "distractorNotes": [
+      "Production pages carry the most invested effort and the greatest resistance to change.",
+      "More polish makes users less open to being critical, worsening the problem described.",
+      "",
+      "Wireframes exist to gain feedback before full-scale development, when change is still cheap."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "384-390"
+    }
+  },
+  {
+    "id": "DES-041",
+    "module": "DES",
+    "section": "Section 7: Digital Transformation (Voice, IoT, etc.)",
+    "type": "factual",
+    "question": "Users generally hold one of three mental models of a voice assistant. Which set lists them?",
+    "options": [
+      "An interface, a personal assistant, or a brain",
+      "A search engine, a companion, or a remote control",
+      "A tool, a toy, or a teacher",
+      "A wake word, a skill, or a device"
+    ],
+    "answer": 0,
+    "explanation": "Users of voice speakers tend to think of them as an interface to something else, as a handy helper, or as a huge repository of knowledge. Designers of a voice skill should expect it to be conceptualized as an interface, a personal assistant or a brain.",
+    "distractorNotes": [
+      "",
+      "These are plausible labels but not the three models given, which include the \"brain\" or knowledge-repository view.",
+      "This grouping does not appear in the material on voice mental models.",
+      "These are components of a voice system rather than ways users conceptualize it."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "417"
+    }
+  },
+  {
+    "id": "DES-042",
+    "module": "DES",
+    "section": "Section 7: Digital Transformation (Voice, IoT, etc.)",
+    "type": "scenario",
+    "question": "A bank is building a virtual-reality branch. In early trials, customers who glide through the lobby to reach the loans desk report nausea. Which design change is recommended?",
+    "options": [
+      "Let users fly rather than walk there",
+      "Slow the gliding speed by one half",
+      "Let users teleport to the new location",
+      "Add a voice assistant to give directions"
+    ],
+    "answer": 2,
+    "explanation": "VR sickness is essentially motion sickness and is a major concern in VR design. The recommended trick is to teleport the user to a new location instead of having them walk or fly there.",
+    "distractorNotes": [
+      "Flying is still continuous simulated motion, which is the cause of VR sickness.",
+      "Slower motion is still motion; the guidance is to avoid making the user travel at all.",
+      "",
+      "Spoken guidance does not remove the simulated movement that produces the nausea."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "418"
+    }
+  },
+  {
+    "id": "DES-043",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "factual",
+    "question": "Under which WCAG principle does the guideline to make all functionality available from a keyboard fall?",
+    "options": [
+      "Perceivable",
+      "Operable",
+      "Understandable",
+      "Robust"
+    ],
+    "answer": 1,
+    "explanation": "WCAG is organized under four principles: Perceivable, Operable, Understandable and Robust. Operable requires that interface components and navigation can be operated, and its guidelines include keyboard access, enough time, avoiding seizure-inducing content and navigational help.",
+    "distractorNotes": [
+      "Perceivable covers text alternatives, alternatives for time-based media, adaptable presentation and distinguishable content.",
+      "",
+      "Understandable covers readable text, predictable operation and help with avoiding and correcting mistakes.",
+      "Robust covers compatibility with current and future user agents, including assistive technologies."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "442-450"
+    }
+  },
+  {
+    "id": "DES-044",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "factual",
+    "question": "How does the social model of disability differ from the medical model?",
+    "options": [
+      "It locates the cause of disability in the individual's condition",
+      "It defines disability by the assistive technology a person uses",
+      "It limits disability to long-term sensory impairments such as blindness",
+      "It locates the cause of disability in barriers created by society"
+    ],
+    "answer": 3,
+    "explanation": "The medical model treats the person as the cause of disability. The social model describes disability as a consequence of environmental, social and attitudinal barriers, placing the onus on society, which is why UX designers are asked to consider those barriers.",
+    "distractorNotes": [
+      "That is the medical model, which places the burden on the person and implies a need for cures.",
+      "Neither model defines disability by assistive technology.",
+      "The UN definition spans physical, mental, intellectual and sensory impairments interacting with barriers.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "424-427"
+    }
+  },
+  {
+    "id": "DES-045",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "factual",
+    "question": "Which WCAG conformance level is described as covering most legal regulations?",
+    "options": [
+      "Level A",
+      "Level AAA",
+      "Level POUR",
+      "Level AA"
+    ],
+    "answer": 3,
+    "explanation": "WCAG offers four layers of guidance: principles, guidelines, success criteria and techniques. Success criteria come at three levels, A, AA and AAA, where A is minimal and AA covers most legal regulations.",
+    "distractorNotes": [
+      "Level A is described as the minimal level of compliance.",
+      "AAA is the highest of the three levels, but it is not the one tied to most legal regulations.",
+      "POUR is the acronym for the four WCAG principles, not a conformance level.",
+      ""
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "442"
+    }
+  },
+  {
+    "id": "DES-046",
+    "module": "DES",
+    "section": "Section 8: Accessibility",
+    "type": "scenario",
+    "question": "A team runs an automated checker on its new site, gets a clean report, and announces that the site is accessible. What is the most appropriate next step?",
+    "options": [
+      "Publish the automated report as proof of compliance",
+      "Add expert manual checks and tests with disabled users",
+      "Run a second automated checker to confirm the result",
+      "Check the site with a screen reader and stop there"
+    ],
+    "answer": 1,
+    "explanation": "Automated tools are a good first pass that flags potential problems, but pages must also be checked manually. Experts can test with the keyboard only, with screen reader software and against the guidelines, and usability testing with people who have a variety of disabilities gives the best insight.",
+    "distractorNotes": [
+      "Automated tools are only a first pass, and meeting a standard does not make a site accessible or usable.",
+      "",
+      "Another tool shares the same blind spots; experts find critical issues that checkers cannot.",
+      "Working with a screen reader does not prove accessibility; its users are only one group of people with disabilities."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "458-468"
+    }
+  },
+  {
+    "id": "DES-047",
+    "module": "DES",
+    "section": "Section 9: Internationalization",
+    "type": "factual",
+    "question": "What is the relationship between internationalization and localization?",
+    "options": [
+      "Internationalization translates the text; localization adjusts the layout and graphics",
+      "Internationalization fits one market; localization makes a generic core",
+      "Internationalization makes a generic core; localization fits it to one market",
+      "Internationalization serves Western markets; localization serves the rest"
+    ],
+    "answer": 2,
+    "explanation": "Internationalization adapts the interface for potential use anywhere, removing cultural content to leave a generic core with locale-specific material in separate modules. Localization then adapts that product to be usable and viable in a particular market, with technical, national and cultural aspects.",
+    "distractorNotes": [
+      "Translation and layout are both detailed concerns; the distinction is generic core versus market-specific adaptation.",
+      "This reverses the two terms.",
+      "",
+      "One's own country is to be treated as just another market, not as the default."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "474, 503"
+    }
+  },
+  {
+    "id": "DES-048",
+    "module": "DES",
+    "section": "Section 9: Internationalization",
+    "type": "factual",
+    "question": "How much space for text expansion should be allowed for an English string of fewer than 20 characters?",
+    "options": [
+      "200-300%",
+      "130%",
+      "150%",
+      "400-500%"
+    ],
+    "answer": 0,
+    "explanation": "Short strings expand proportionally the most in translation. The guidance is to allow 200-300% for strings under 20 English characters, 150% for 21-50 characters and 130% for over 50, and to place input fields below their labels for layout flexibility.",
+    "distractorNotes": [
+      "",
+      "This allowance applies to English strings of more than 50 characters.",
+      "This allowance applies to English strings of 21 to 50 characters.",
+      "This exceeds the largest allowance given."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "489"
+    }
+  },
+  {
+    "id": "DES-049",
+    "module": "DES",
+    "section": "Section 9: Internationalization",
+    "type": "scenario",
+    "question": "A firm is localizing its corporate site for a market that scores high on Hofstede's power distance dimension. Which content emphasis is most likely to resonate there?",
+    "options": [
+      "Message boards, loyalty clubs and links to local partners",
+      "Flat, open access to all information with few restrictions or gatekeepers",
+      "Leadership profiles, awards and statements from top management",
+      "Images of single individuals enjoying personal achievement"
+    ],
+    "answer": 2,
+    "explanation": "Power distance is the acceptance of power and hierarchy. High power distance cultures respond to information about company hierarchy and important people, awards and certifications, vision statements from top management, and highly structured access to information.",
+    "distractorNotes": [
+      "These are examples given for collectivist cultures under the individualism-collectivism dimension.",
+      "High power distance cultures respond to highly structured access with tall hierarchies and restrictions.",
+      "",
+      "This relates to individualism rather than to the acceptance of power and hierarchy."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "481-483"
+    }
+  },
+  {
+    "id": "DES-050",
+    "module": "DES",
+    "section": "Section 10: Beyond Design Knowledge",
+    "type": "factual",
+    "question": "Approximately what proportion of the staff working on delivering products should be UX staff?",
+    "options": [
+      "10%",
+      "2%",
+      "20%",
+      "30%"
+    ],
+    "answer": 0,
+    "explanation": "With a good methodology, training and governance, UX team members need not do all the work, but enough core UX staff is still required. The guideline is that approximately 10% of the staff working on delivering products should be UX.",
+    "distractorNotes": [
+      "",
+      "This is well below the proportion given for core UX staffing.",
+      "This is the share of CUA exam questions devoted to UX foundations and to usability testing, not a staffing ratio.",
+      "This is the share of CUA exam questions devoted to analysis and to design, not a staffing ratio."
+    ],
+    "source": {
+      "doc": "Design Participant Manual",
+      "pages": "533"
+    }
+  }
+]

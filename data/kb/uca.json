@@ -1,0 +1,1022 @@
+{
+  "module": "UCA",
+  "title": "User-Centered Analysis & Conceptual Design",
+  "summary": "UCA covers the up-front research and structural design that precede detailed design: setting a design strategy, profiling users, gathering data through field studies and complementary methods, and turning findings into scenarios, task flows, a primary noun architecture and an information architecture. It closes by setting measurable usability criteria and fitting the work into Agile delivery.",
+  "sections": [
+    {
+      "title": "Section 1: Introduction to UCA",
+      "overview": "Defines user-centered design and user-centered analysis, explains why the user's mental model is the starting point, and contrasts UCA with usability testing. A large part of the section is the business case: ROI measures, worked ROI examples and the cost of skipping early research.",
+      "concepts": [
+        {
+          "name": "User-centered design (UCD)",
+          "detail": "Systematic involvement of users through the whole design process, with clear understanding of context, tasks and accessibility needs, sensible allocation of work between people and technology/AI, and continuous iteration and validation. It covers the end-to-end, omnichannel journey and relies on cross-disciplinary collaboration.",
+          "pages": "8-10"
+        },
+        {
+          "name": "Usability criteria families",
+          "detail": "UX improvement is framed as measuring and improving effectiveness, ease of learning, efficiency, memorability, error prevention, satisfaction, accessibility and inclusive design.",
+          "pages": "11"
+        },
+        {
+          "name": "User-centered analysis (UCA)",
+          "detail": "The process of discovering who the users are, how they think and work, and what stakeholders want. Data is collected on user profiles, work environment, scenarios of use and task analysis so that interface decisions are informed.",
+          "pages": "12, 378"
+        },
+        {
+          "name": "Mental model",
+          "detail": "A person's internal representation of how something works. People arrive with mental models that may not match reality; the models set expectations, which drive behavior. Uncovering it is the first goal of UCA.",
+          "pages": "13-17"
+        },
+        {
+          "name": "Conceptual model",
+          "detail": "In the manual, the interface the user actually interacts with. An intuitive experience results when it matches the mental model; most usability problems come from misalignment, and designs that mirror technical architecture rarely fit how users think. (The glossary defines the term more loosely as a model in the user's mind.)",
+          "pages": "18-21"
+        },
+        {
+          "name": "UCA versus usability testing",
+          "detail": "UCA is proactive data gathering and analysis to inform design (interviews, contextual inquiry, diary studies, journey mapping). UT is reactive evaluation of an existing design against success criteria (moderated/unmoderated tests, A/B tests, eye tracking, heat maps).",
+          "pages": "33-36"
+        },
+        {
+          "name": "Shortcomings of UT as analysis",
+          "detail": "Testing flags that problems exist but not necessarily what they are or how to fix them, shows reactions without the reasons, and its results apply only to the tasks performed, not the whole site.",
+          "pages": "37"
+        },
+        {
+          "name": "The research challenge and reward",
+          "detail": "About half of users struggle to articulate needs and only 10-20% can express them clearly; stated needs differ from behavior; only 10-13% of product budgets go to quality UX research. User-centered design is linked to a 33% rise in customer satisfaction.",
+          "pages": "24"
+        },
+        {
+          "name": "Business-value statistics",
+          "detail": "$1 invested in UX returns $100 (Forrester); top design companies show 32% higher revenue growth and 56% higher shareholder returns (McKinsey); conversion can rise up to 400%; projects with frequent user contact succeed 67% of the time versus 23% with limited contact. Design-led firms beat the S&P 500 by 228% (DMI, 16 companies over 10 years).",
+          "pages": "25-29"
+        },
+        {
+          "name": "Usability ROI measures",
+          "detail": "Typical measures: conversion rate, average order value, pages viewed, drop-off, help-desk calls, training time, usage, user time saved and programmer time saved (both multiplied by labor rate), and error reduction. ROI is savings or added revenue less the cost of the fix.",
+          "pages": "38, 48"
+        },
+        {
+          "name": "Worked ROI examples",
+          "detail": "Enterprise training: 8 hours cut to 2, so 6 hours x 10,000 users x $50 = $3M avoided. Intranet tasks cut from 15-20 to 3-5 minutes for 5,000 employees saved $625,000 a year. Support portal calls cut from 500 to 200 a day saved $1.125M a year.",
+          "pages": "39-45"
+        },
+        {
+          "name": "Hidden downstream costs",
+          "detail": "Rushing user/task analysis and UI structure inverts the cost pyramid: training, help desk and product revision costs balloon later. IEEE data cited: fixing an error after development costs 100 times more, 50% of programmer time is avoidable rework, up to 15% of projects are abandoned, and 3 of the top 12 failure causes relate to UX.",
+          "pages": "51-53"
+        }
+      ],
+      "principles": [
+        "Start by uncovering the mental model; design the interface to match it (p. 13, 18).",
+        "Do not mirror technical architecture in the interface; system-driven design fails users (p. 19).",
+        "Use UCA to inform design and UT to evaluate it; UT alone is reactive (p. 33, 37).",
+        "Express goals as usability outcomes (reduce task time, raise satisfaction), not feature lists (p. 32).",
+        "Justify usability goals by tying them to executive intent and critical success factors (p. 49-50).",
+        "Invest early: proactive analysis front-loads cost and shrinks training, support and rework later (p. 51-52).",
+        "Design freedom is greatest early, so user insight is needed from the start and continuously (p. 31)."
+      ],
+      "methods": [
+        {
+          "name": "Calculating usability ROI",
+          "when": "When building a business case for UX work or showing its payoff afterward.",
+          "steps": [
+            "State the problem and its consequence",
+            "Estimate the cost of not fixing it or the opportunity lost",
+            "Define the usability fix and its cost",
+            "Estimate the share of loss recovered",
+            "ROI = money saved or added minus cost of the fix"
+          ],
+          "pages": "38, 48, 50"
+        }
+      ]
+    },
+    {
+      "title": "Section 2: Creating a Design Strategy",
+      "overview": "A design strategy aligns UX decisions with business objectives and market realities and is the first step toward interface requirements. The section lists its six components, where to find the information for each, and how to share it with stakeholders.",
+      "concepts": [
+        {
+          "name": "Design strategy",
+          "detail": "A framework that aligns experience decisions with business goals and market conditions. It fosters cross-department communication, describes the problem and what a good solution looks like, and signals respect for existing work.",
+          "pages": "59-60"
+        },
+        {
+          "name": "Six components",
+          "detail": "Executive intent and business alignment; market segments (target users); general tasks; technology and compliance (or other) constraints; marketing/branding goals or brand values; critical success factors (with usability criteria added later).",
+          "pages": "61, 84"
+        },
+        {
+          "name": "Timekeeping example",
+          "detail": "Executive intent: accurate time entry to gain and keep customers, up-sell. Segments: professionals tracking time, administrators running reports. Constraint: desktop and mobile. Brand: reliable, service oriented. CSF: time entered daily; usability criterion: entered daily within 5 minutes.",
+          "pages": "62"
+        },
+        {
+          "name": "Sources of existing data",
+          "detail": "Business documents (requirements, marketing documents, org charts, process diagrams, regulations), software documents (specs, site maps, style guides) and user feedback (incident reports, help-desk requests, surveys, usability test results, web metrics).",
+          "pages": "65-67"
+        },
+        {
+          "name": "Organization charts and job descriptions",
+          "detail": "Org charts show how many users there are, role relationships, decision hierarchies and geographic spread. Job descriptions show what users try to accomplish, skills, pressures and success metrics. A label like 'accountants' is too broad; split it by role.",
+          "pages": "69-70"
+        },
+        {
+          "name": "Sources of general tasks",
+          "detail": "Project requirements, business process or task-flow diagrams, training materials, job aids (even sticky notes at a desk), screenshots of existing systems, and incident or error reports.",
+          "pages": "71-74"
+        },
+        {
+          "name": "Signs of UX issues in support material",
+          "detail": "Workaround browser extensions, users recording tutorials for each other, repeated forum questions about the same flow, and power users writing scripts to automate manual steps.",
+          "pages": "73"
+        },
+        {
+          "name": "Constraints",
+          "detail": "Come from legal regulations, accessibility requirements and software requirements such as minimum platforms. Obtain them from Operations, Regulatory/Safety, Legal, Development or IT.",
+          "pages": "75"
+        },
+        {
+          "name": "Marketing and branding goals",
+          "detail": "Marketing supplies target demographics and brand guidelines and has views on what the design should do, but UX determines how the interface works. Brand values can shape navigation; brand standards shape detailed design. Brand matters for internal applications too.",
+          "pages": "76-78"
+        },
+        {
+          "name": "Brand value gap analysis",
+          "detail": "Compares how important an attribute is to stakeholders with how end users perceive it. Stakeholders tend to rate usefulness and benefits higher; users worry about practical use, complexity and security.",
+          "pages": "79-80"
+        },
+        {
+          "name": "Critical success factors (CSFs)",
+          "detail": "Draw on all strategy components but must be tied to and support executive intent, suit the target users and reflect the general tasks. They are project-specific, include management input, are communicated to the whole team and become usability testing objectives.",
+          "pages": "81"
+        }
+      ],
+      "principles": [
+        "Start with existing documentation to work efficiently and avoid reinventing the wheel (p. 60, 65).",
+        "Beware process diagrams that are functionally oriented instead of user-task oriented (p. 71).",
+        "Tie every CSF back to executive intent (p. 81).",
+        "Marketing says what the design should do; UX decides how it works (p. 76).",
+        "Ground the strategy in who will really use the product and how they work (p. 69).",
+        "Share the strategy at a design kickoff with rationale, documentation and next steps (p. 82)."
+      ],
+      "methods": [
+        {
+          "name": "Design kickoff presentation",
+          "when": "To share the design strategy with stakeholders and gain buy-in.",
+          "steps": [
+            "State purpose and make introductions",
+            "Explain how UCA fits the development life cycle",
+            "Outline planned activities, timeline and deliverables",
+            "Summarize the strategy, highlighting items needing attention",
+            "Give rationale and documentation, then the next step"
+          ],
+          "pages": "82-83"
+        }
+      ]
+    },
+    {
+      "title": "Section 3: Profiles and Personas",
+      "overview": "Shows how to prioritize market segments, describe each with user, task and environmental profiles, and synthesize those into personas. It also covers criticism of personas and the obstacles to using them well.",
+      "concepts": [
+        {
+          "name": "Terminology chain",
+          "detail": "A market is divided into market segments; each chosen segment gets three profiles (user, task, environmental); a persona is a concrete characterization of one segment with a name, goals and story.",
+          "pages": "90"
+        },
+        {
+          "name": "Prioritizing segments",
+          "detail": "Begin with one primary user group, because each extra segment adds design complexity. Candidates include current users, high-value users, underserved or missing users, and frequent users.",
+          "pages": "91"
+        },
+        {
+          "name": "User profile",
+          "detail": "Characteristics of the people: language, digital literacy, domain expertise, accessibility needs and emotional context, each with design implications such as writing style, onboarding depth, terminology, information density and error-handling tone.",
+          "pages": "92-94"
+        },
+        {
+          "name": "Task profile",
+          "detail": "A matrix of tasks against user types showing who does what, used to choose which tasks to analyze, redesign or write scenarios for.",
+          "pages": "95"
+        },
+        {
+          "name": "Task prioritization matrix",
+          "detail": "Tasks are plotted by importance and frequency. One stated implication: low-importance, high-frequency tasks are candidates for automation.",
+          "pages": "96"
+        },
+        {
+          "name": "Environmental profile",
+          "detail": "Context of use: work context, device ecosystem, network connectivity, geographic location, physical environment, lighting, accessibility tools and security context (plus primary browser). Different environments call for different designs.",
+          "pages": "99-104"
+        },
+        {
+          "name": "Persona",
+          "detail": "A fictitious person synthesized from the three profiles of a single segment. It is not an actual person, and personas are not made for less important segments.",
+          "pages": "105"
+        },
+        {
+          "name": "Automated personas",
+          "detail": "When profiles are derived from data, the persona is simply the set of modal (most common) characteristics; for example, if most users are men the persona is male.",
+          "pages": "106"
+        },
+        {
+          "name": "Criticism of personas",
+          "detail": "The 'personas are for amateurs' critique: fictional, static, biased toward existing beliefs, and low ROI. Data-driven alternatives are jobs-to-be-done, behavioral segmentation, journey analytics and dynamic cohorts.",
+          "pages": "107-108"
+        },
+        {
+          "name": "Value of personas",
+          "detail": "Psychologically more real and concrete, integrate three profiles, separate developer desires from user needs, focus the team on users, ease communication, and let a small set stand in for a long requirements list. They act as a boundary object.",
+          "pages": "109, 114"
+        },
+        {
+          "name": "Obstacles",
+          "detail": "Greatest: doing the research that makes people believe in the personas. Others: deciding how many (usually about three), the many assumptions they contain, and the need to revise them after research.",
+          "pages": "115"
+        },
+        {
+          "name": "Advanced personas",
+          "detail": "Empathy maps describe what is going on for a persona; PET analysis captures drives, blocks, beliefs and feelings.",
+          "pages": "117-118"
+        }
+      ],
+      "principles": [
+        "Focus on probabilities, not possibilities: the most important users on their most important tasks (p. 105, 115).",
+        "One interface for too many personas is usually poor for all (p. 115).",
+        "Create three profiles per chosen segment before writing the persona (p. 91).",
+        "Present early assumption-based personas as a step forward, with the data-gathering plan (p. 115).",
+        "Revise profiles and personas after research; it is quick and valuable (p. 115).",
+        "Use about three personas (p. 115)."
+      ],
+      "methods": [
+        {
+          "name": "Profiles to personas",
+          "when": "Early, to make assumptions about users explicit and align stakeholders.",
+          "steps": [
+            "Prioritize market segments",
+            "Fill in user, task and environmental profiles per segment",
+            "Synthesize each key segment into one named persona",
+            "Validate and revise after data gathering"
+          ],
+          "pages": "91-105, 115"
+        }
+      ]
+    },
+    {
+      "title": "Section 4: Field Studies",
+      "overview": "Classifies data-gathering methods and then goes deep on the two classic field methods: one-on-one interviews and user observation (contextual inquiry). It covers question design, reliability and validity, interview conduct, pitfalls, and how to combine interviewing with observation.",
+      "concepts": [
+        {
+          "name": "Four dimensions of methods",
+          "detail": "Contact method (direct or indirect), participants (individual or group), task approach (performance or discussion) and environment (physical, digital or hybrid).",
+          "pages": "123"
+        },
+        {
+          "name": "Richest data",
+          "detail": "Comes from methods that are direct (from users themselves, unfiltered) and individual (specific users, not an average). No method is perfect; choose by goals, timing and resources.",
+          "pages": "124"
+        },
+        {
+          "name": "Remote versus in-person",
+          "detail": "Remote gives wider reach, lower cost and faster setup but a limited view of context and easier drop-off. In-person gives rich context and stronger rapport at higher cost and slower pace.",
+          "pages": "124"
+        },
+        {
+          "name": "Interview advantages",
+          "detail": "Flexible follow-up, exploration of complex issues, real-time clarification of terminology, and rich data on motivations, constraints and workarounds that feed personas.",
+          "pages": "127"
+        },
+        {
+          "name": "Question types",
+          "detail": "Diagnostic questions uncover assumptions; performance questions ask for specific accounts of actual events. Avoid generalizations and opinions except as openers. Aim for insight, not statistical significance.",
+          "pages": "128"
+        },
+        {
+          "name": "Open-ended questions",
+          "detail": "Capture the participant's own language and surface the unexpected, useful when the answer set is unknown. They are demanding, long, varied and harder to analyze.",
+          "pages": "131"
+        },
+        {
+          "name": "Close-ended questions",
+          "detail": "Limit the response range, quantify and clarify, are more reliable and efficient at scale. Options may not reflect reality, categories are hard to make unambiguous, and order can influence choice.",
+          "pages": "132-133"
+        },
+        {
+          "name": "Reliability and validity",
+          "detail": "Reliable: the same users give the same response whenever asked. Valid: the answer tells you what you really need to know. Favorite color to predict design preference is reliable but not valid; satisfaction scores are valid but unreliable.",
+          "pages": "134"
+        },
+        {
+          "name": "Active listening",
+          "detail": "Neutral and non-judgmental; restates and clarifies early and often; uses directive questions only to confirm understanding or change topic. It feels slow and repetitive to the interviewer but makes the interviewee feel heard.",
+          "pages": "144-145"
+        },
+        {
+          "name": "Interview pitfalls",
+          "detail": "Interviewer: intimidating or losing control, deep-diving on some topics and missing others, leading, not listening, solving problems on the spot. Interviewee: wanting to impress, incomplete memory, generalizing. Interviews cost more time and money per participant.",
+          "pages": "149-150"
+        },
+        {
+          "name": "User observation / contextual inquiry",
+          "detail": "Watching users do real work in their own environment, relying on actual behavior instead of memory or description. It reveals unconscious habits and workarounds and is the method of choice when self-reports do not match behavioral data.",
+          "pages": "152-156"
+        },
+        {
+          "name": "Observation limits",
+          "detail": "Data volume is hard to capture, wrong inferences arise without interruption, follow-up interview or an insider to interpret, and important tasks may not occur while you watch.",
+          "pages": "159"
+        }
+      ],
+      "principles": [
+        "Ask users to show or walk through the last real instance instead of asking what they like (p. 128).",
+        "Avoid leading, loaded, double-negative and combined questions; use inclusive, familiar wording (p. 129-130).",
+        "Start with easy questions and finish the most important topics in the first half (p. 141).",
+        "Do not blame anyone, solve problems or lead with solutions during an interview (p. 147).",
+        "Write up each session immediately using direct quotes, not interpretations (p. 147).",
+        "If asked when changes will ship, say honestly that you do not know (p. 146).",
+        "When observing, record behavior and interpret later (p. 158).",
+        "Observation works best after learning the job and interviewing, with someone who can explain what you see (p. 152)."
+      ],
+      "methods": [
+        {
+          "name": "One-on-one interview",
+          "when": "To understand mental models, motivations, tasks and terminology in depth.",
+          "steps": [
+            "Introduce yourself, the project, format, length, confidentiality and recording",
+            "Warm up with easy questions and demographics",
+            "Cover core topics with open, performance-based questions and active listening",
+            "Signal completion, invite questions, restate confidentiality",
+            "Thank the participant and write up at once"
+          ],
+          "pages": "139-147"
+        },
+        {
+          "name": "User observation",
+          "when": "When realistic behavior is needed or self-reports conflict with metrics.",
+          "steps": [
+            "Pick times when key tasks occur and sample across periods",
+            "Recruit target users of varied experience, avoiding only experts or complainers",
+            "Obtain explicit consent",
+            "Record context, workflow, terminology, workarounds and job aids",
+            "Take breaks to consolidate and interpret afterward"
+          ],
+          "pages": "157-159"
+        },
+        {
+          "name": "Combined interview and observation",
+          "when": "To get the strengths of both in one activity.",
+          "steps": [
+            "Have the interviewee perform or walk through real examples while talking",
+            "Or observe first and interview afterward",
+            "Or replay a session recording and have the participant comment"
+          ],
+          "pages": "160-161"
+        }
+      ]
+    },
+    {
+      "title": "Section 5: Complementary Data-Gathering Methods",
+      "overview": "Covers methods that supplement field studies when time, cost or logistics are tight: direct methods with groups and indirect methods such as surveys, support logs, social listening, web analytics and user representatives. It stresses the limits of each and how to choose a combination.",
+      "concepts": [
+        {
+          "name": "Why complementary methods",
+          "detail": "Field studies are rich but constrained by time, cost and logistics. Complementary methods scale to more users, are faster and cheaper, and give continuous feedback.",
+          "pages": "168-169"
+        },
+        {
+          "name": "Focus groups",
+          "detail": "Moderated discussion best used very early, with 8-10 participants, an informed but not ego-invested facilitator and a constrained agenda. They are for brainstorming and generating ideas, not for data-gathering research, evaluation or decisions; reported behavior does not match behavior seen in usability tests.",
+          "pages": "171-174"
+        },
+        {
+          "name": "Focus group limits",
+          "detail": "Participants influence each other, some dominate, talking differs from doing, and they yield many ideas, most of them wrong. Virtual sessions should be shorter (45-60 minutes versus 90+ in person).",
+          "pages": "172-173"
+        },
+        {
+          "name": "Facilitated workshops",
+          "detail": "Structured sessions in which a facilitator guides stakeholders, engineers and users to solve a problem or create deliverables; good for cross-functional alignment and rapid ideation.",
+          "pages": "175-176"
+        },
+        {
+          "name": "User group meetings",
+          "detail": "Like an interview but with a group, usually of sophisticated or longtime users, held away from their environment, with participants bringing work samples to present and discuss.",
+          "pages": "177-179"
+        },
+        {
+          "name": "Surveys",
+          "detail": "Indirect data gathering by questionnaire. Common types: marketing, needs assessment, evaluation and demographic. The unusual type is the diagnostic survey, which asks about performance (sequence, causes, terms used).",
+          "pages": "181"
+        },
+        {
+          "name": "Digital survey forms",
+          "detail": "In-app micro-surveys of 1-2 questions get 15-25% response versus 2-5% for email; progressive profiling collects data gradually; voice-of-customer programs track NPS, CSAT and CES continuously.",
+          "pages": "182"
+        },
+        {
+          "name": "Order biases and satisficing",
+          "detail": "Paper and internet surveys show primacy bias; phone surveys show recency bias. Respondents satisfice by picking the first good-enough option. Response quality drops after 5-7 minutes; randomize option order and avoid dropdowns for comparisons.",
+          "pages": "183, 192"
+        },
+        {
+          "name": "System Usability Scale (SUS)",
+          "detail": "Ten items mixing affirmative and negative statements on a 5-point Likert scale, giving a benchmark for comparing current and proposed designs. Rating scales in general should use 5-7 points with clear, balanced anchors.",
+          "pages": "187-188"
+        },
+        {
+          "name": "Survey errors and sampling",
+          "detail": "Sampling error (small samples), coverage error (frame excludes part of the population), non-response error (too few responses skew results) and measurement error (questions miss the intended variable). At 95% confidence and +/-5% error with a 50/50 split, a population of 1,000 needs 278 responses and very large populations about 384.",
+          "pages": "189-190"
+        },
+        {
+          "name": "Other indirect sources",
+          "detail": "Help-desk logs highlight difficult functions, problem frequency and user vocabulary but are unsystematic. Social listening is real-time and unfiltered but skewed and negative. Web analytics gives paths, exits, time on task and searches but is hard to interpret. User representatives are not actual users and may have their own agenda.",
+          "pages": "199-204"
+        },
+        {
+          "name": "Indirect methods overall",
+          "detail": "Quicker, cheaper and wider-reaching for the same number of participants, and they draw stakeholders in. They lean toward preference over performance data, use static instruments, give almost no chance to clarify, and may not come from representative users.",
+          "pages": "198, 205"
+        }
+      ],
+      "principles": [
+        "Focus groups are for brainstorming, not for research data or evaluation (p. 174).",
+        "Surveys tend to capture preferences and rely on memory; they are weak on performance (p. 198).",
+        "Choose the method by the kind of information needed, then by practicality (p. 206-207).",
+        "A focus group will not give a final feature selection and a survey will not give task-flow detail (p. 206).",
+        "Consult a survey and statistics specialist on sampling (p. 190).",
+        "Be accurate about the time a survey takes and make it mobile-responsive (p. 191).",
+        "Use more than one method; each has blind spots (p. 208).",
+        "Let analytics show what users do, as in the city site cut from 65 homepage links to the top 10 services plus search (p. 194-197)."
+      ],
+      "methods": [
+        {
+          "name": "Developing a survey",
+          "when": "To reach many users quickly for preferences, demographics or diagnostic detail.",
+          "steps": [
+            "Define what you need to learn that other methods have not covered",
+            "Obtain a sampling frame and set sample size by tolerated error, population size and variability",
+            "Write clear, unbiased questions and randomize option order",
+            "Keep it short, relevant and mobile-friendly with a progress indicator",
+            "Send personalized invitations and follow-up reminders"
+          ],
+          "pages": "183, 190-192"
+        },
+        {
+          "name": "Selecting data-gathering methods",
+          "when": "When planning research under time and budget limits.",
+          "steps": [
+            "List what you are confident of, what needs verifying and open questions",
+            "Match each need to the method that yields that kind of data",
+            "Check practicality: accepted methods, access to users, team skills, time, budget",
+            "Combine at least two methods"
+          ],
+          "pages": "206-208"
+        }
+      ]
+    },
+    {
+      "title": "Section 6: Task Analysis to Journey Maps",
+      "overview": "Turns research stories into design inputs: scenarios, use cases and user stories, then task analysis and task flows documented as diagrams or outlines, and finally customer journey maps. It stresses getting the level of detail right.",
+      "concepts": [
+        {
+          "name": "Vocabulary for users' work",
+          "detail": "Task analysis (all detailed steps, the foundation), scenarios (contextual narratives), user stories (Agile 'As a..., I want..., so that...'), use cases (structured user-system interactions), jobs-to-be-done, customer journey maps (end-to-end with emotions and pain points) and service blueprints (behind-the-scenes processes).",
+          "pages": "213"
+        },
+        {
+          "name": "User story caution",
+          "detail": "User stories are often just system functions (view, add, change, delete) worded as user activities and so are not designed from the user's viewpoint. Real stories name the user, the goal and the benefit.",
+          "pages": "214"
+        },
+        {
+          "name": "Scenario",
+          "detail": "A short story about a specific user with a specific goal, detailed enough that design implications can be inferred. It covers what users want to do, why, and what they expect, and is based on stories heard in data gathering.",
+          "pages": "215-216"
+        },
+        {
+          "name": "Scenario detail levels",
+          "detail": "Goal or task-based scenarios state only what the user wants, with nothing on how. Elaborate scenarios add story detail for deeper understanding. High-level scenarios are used early, detailed ones during development, task-based ones in usability tests.",
+          "pages": "217, 221"
+        },
+        {
+          "name": "Scenarios versus use cases",
+          "detail": "Scenarios are technology-agnostic and focus on goals and context. Use cases describe system interactions with technical detail and focus on functionality. User stories link user needs to development priorities.",
+          "pages": "222-223"
+        },
+        {
+          "name": "Scenarios to tasks",
+          "detail": "A scenario is a contextual slice showing a particular combination of tasks; tasks are the full range of functionality. Task flows come from scenarios, which come from data gathering.",
+          "pages": "225, 228"
+        },
+        {
+          "name": "Task parameters",
+          "detail": "How many, dependencies, importance, frequency, flow and criticality, each with design implications (shortcuts, confirmation steps, guidance). Infrequent users need more guidance than power users.",
+          "pages": "227-228"
+        },
+        {
+          "name": "Task and mental model",
+          "detail": "The mental model of a task covers its nature (what, triggers, importance), expected flow and problem areas. Working memory limits (7 plus or minus 2) are a cognitive-load consideration.",
+          "pages": "226"
+        },
+        {
+          "name": "Task flow levels",
+          "detail": "Iterative: how tasks fit together, then steps within each task, then page or screen flow. A screen may cover one or several steps and a step may need several screens.",
+          "pages": "229"
+        },
+        {
+          "name": "Diagram versus outline",
+          "detail": "Diagram: shows branching, decision points, loops and depth, but not detail or emotion. Outline: linear, easy to read and update, holds step detail, but hides decisions, parallel tasks and relationships.",
+          "pages": "231-232"
+        },
+        {
+          "name": "Task analysis",
+          "detail": "Decomposing tasks to understand procedures and support them better. Its goal is to identify individual steps, work out process flow (current tasks, then redesign, then navigation design) and detect problems such as unnecessary steps and overload.",
+          "pages": "235-236"
+        },
+        {
+          "name": "Customer journey map",
+          "detail": "Lays out stages with needs, pain points and opportunities across touchpoints. Used mostly to identify specific tactical improvements.",
+          "pages": "250-257"
+        }
+      ],
+      "principles": [
+        "Write user stories from the user's viewpoint, not as renamed system functions (p. 214).",
+        "Level of detail depends on intended use: too high misses improvements, too much loses key tasks (p. 235, 246, 248).",
+        "For existing interfaces, map expectations, document the current flow, then analyze the gap (p. 228).",
+        "Use diagrams when decisions and branches matter, outlines for linear step detail (p. 231-232).",
+        "Treat stakeholder disagreement over a task as a discovery worth exploring (p. 246).",
+        "Design for the task flow, not the system flow (p. 235).",
+        "Promote what is used most: two of 60 reports covered 80% of use, so they became defaults (p. 228)."
+      ],
+      "methods": [
+        {
+          "name": "Writing scenarios",
+          "when": "To make research findings concrete for design and later for test tasks.",
+          "steps": [
+            "Pick a persona and a goal from the task list",
+            "Describe context, triggers, constraints and interruptions",
+            "Keep it technology-agnostic",
+            "Derive design questions from it"
+          ],
+          "pages": "215-221"
+        },
+        {
+          "name": "Task analysis and task flow",
+          "when": "To understand and redesign how work gets done.",
+          "steps": [
+            "Define the task and its goal",
+            "Map steps, sequence, dependencies and decision points",
+            "Identify unnecessary steps, overload and poor recovery paths",
+            "Redesign the flow from the user's perspective",
+            "Carry the flow down to pages or screens"
+          ],
+          "pages": "229, 235-238"
+        }
+      ]
+    },
+    {
+      "title": "Section 7: Primary Noun Architecture",
+      "overview": "Introduces primary nouns as the core entities users act on, with their views, actions and attributes. It walks through building a primary noun table from a task flow and using it to draw a navigation diagram.",
+      "concepts": [
+        {
+          "name": "Primary noun",
+          "detail": "A core entity or resource in an application that users can act upon or manipulate. Primary nouns convey the application's purpose and scope, orient the user and communicate what can be done; they may appear as navigation options.",
+          "pages": "262-266, 277"
+        },
+        {
+          "name": "Actions",
+          "detail": "To be a primary noun, users must be able to take meaningful actions on it. Patterns include create/read/update/delete, state changes, collaboration and workflow actions. Actions are the verbs in the task flow.",
+          "pages": "267, 280"
+        },
+        {
+          "name": "Views",
+          "detail": "Different ways of presenting the same data, such as list, card, table, kanban, calendar and gallery. One primary noun can have many views, each suited to a different goal.",
+          "pages": "268-271"
+        },
+        {
+          "name": "Attributes",
+          "detail": "Form-level details that appear inside a view, for example sender name, subject line and date in a message list.",
+          "pages": "272"
+        },
+        {
+          "name": "Primary noun table",
+          "detail": "A table with columns for primary noun, count, views, actions and attributes. Example: Messages, hundreds, list and detail, new/open/delete, from/to/date/time/content.",
+          "pages": "274-275"
+        },
+        {
+          "name": "Count rule",
+          "detail": "Count is judged from the user's perspective, not the system's. A count of one needs a detail view; a count of many needs list and detail views.",
+          "pages": "279"
+        },
+        {
+          "name": "Office-supply example",
+          "detail": "From twelve task steps the nouns reduce to three primary nouns: Account, Products and Shopping Cart. Search results, product list, product details and previous orders are views of Products; contents, item quantities and payment information are Shopping Cart attributes.",
+          "pages": "276-281"
+        },
+        {
+          "name": "Navigation diagram",
+          "detail": "Built from the table: a view of a primary noun usually equals a screen or page, and an action takes the user to a new screen or changes the view.",
+          "pages": "282-283"
+        },
+        {
+          "name": "Accessibility mapping",
+          "detail": "The architecture should support screen-reader-compatible structure, keyboard navigation, clear focus indicators, descriptive labels and contrast compliance (WCAG 2.1 AA).",
+          "pages": "285"
+        },
+        {
+          "name": "Design-system mapping",
+          "detail": "Primary nouns map to core components, views to layout templates, actions to interactive components and attributes to form components.",
+          "pages": "286"
+        }
+      ],
+      "principles": [
+        "If users cannot act on it, it is not a primary noun (p. 267).",
+        "One instance needs a detail view; many need list plus detail (p. 279).",
+        "Judge count from the user's perspective (p. 279).",
+        "A view usually equals a screen; an action moves to a screen or changes the view (p. 282).",
+        "Repeat the noun-identification process for each important task flow (p. 276).",
+        "Make it obvious which things can be acted on so the application's purpose is clear (p. 264)."
+      ],
+      "methods": [
+        {
+          "name": "Creating a primary noun table",
+          "when": "After task flows exist, to derive the high-level structure of an application.",
+          "steps": [
+            "Circle all nouns in the task flow",
+            "List the nouns",
+            "Classify each as primary noun, view or attribute",
+            "Build the table",
+            "Fill in count and add needed views",
+            "Find the verbs in the task flow",
+            "Enter the actions for each primary noun"
+          ],
+          "pages": "276-281"
+        },
+        {
+          "name": "Creating a navigation diagram",
+          "when": "Once the primary noun table is complete.",
+          "steps": [
+            "Draw each view as a screen or page",
+            "Connect screens with the actions that lead between them",
+            "Check the diagram against the task flow"
+          ],
+          "pages": "282-284"
+        }
+      ]
+    },
+    {
+      "title": "Section 8: Information Architecture",
+      "overview": "Defines information architecture and its value, surveys organization schemes and hierarchy shape, and explains labeling and card sorting. It ends with pervasive (cross-channel), AI-powered, voice-first and accessibility-first IA.",
+      "concepts": [
+        {
+          "name": "Information architecture",
+          "detail": "The structural design of an information space to support task completion and intuitive access to content (Rosenfeld and Morville). Components: organization, labeling, navigation and search systems.",
+          "pages": "291"
+        },
+        {
+          "name": "Value and cost",
+          "detail": "Good IA is credited with raising task-completion efficiency by 40-60% and lowering cognitive load and support costs. Poor IA is linked to 60% of users abandoning tasks.",
+          "pages": "292-293"
+        },
+        {
+          "name": "Broken IA patterns",
+          "detail": "Too much content crowded together, multiple independent navigations, categories mixing user types with actions and lists, redundant items in different sections, and alphabetical sequencing that does not aid findability.",
+          "pages": "294-299"
+        },
+        {
+          "name": "Exact schemes",
+          "detail": "Alphabetical, chronological and geographical. They work best when users know exactly what they are looking for.",
+          "pages": "301"
+        },
+        {
+          "name": "Categorical schemes",
+          "detail": "By topic, task or user. They encourage exploration and browsing but categories may be ambiguous and not mutually exclusive.",
+          "pages": "302"
+        },
+        {
+          "name": "Topic, user and task",
+          "detail": "By topic is typical and good for content sites but hardest to design, because of ambiguous labels, diverse mental models and overlapping content. By user can restrict access (members/non-members). By task is mainly for applications and transaction sites.",
+          "pages": "303-305"
+        },
+        {
+          "name": "Hybrid schemes",
+          "detail": "Most large sites are hybrids. Intermixing schemes makes a consistent mental model hard and adds memory load; they work when schemes are visually separated, each zone follows one logic, and the result is tested with users.",
+          "pages": "306-308"
+        },
+        {
+          "name": "Breadth versus depth",
+          "detail": "Shallow hierarchies (2-3 levels) suit mobile, voice and frequent-use applications. Deeper ones (4-6 levels) suit complex enterprise software and large content sites. Limiting top-level choices produces overly general labels that hide content.",
+          "pages": "310-315"
+        },
+        {
+          "name": "Promoting content",
+          "detail": "Bring frequently used, critical content up; analytics showing content used by 70%+ of users justifies primary navigation. Apply progressive disclosure, and keep infrequent features out of primary navigation even if business-critical.",
+          "pages": "316"
+        },
+        {
+          "name": "Labeling systems",
+          "detail": "Users must be able to discriminate among choices. Labels set tone, become part of the index and should mimic user vocabulary. Getting labels right gets you most of the way, and users will use an obvious link instead of searching.",
+          "pages": "317-321"
+        },
+        {
+          "name": "Card sorting",
+          "detail": "Open: participants group cards and create labels (good for new IAs). Closed: participants sort cards under existing labels (checks whether categories are understood). Hybrid: some categories given, more can be added. Results are shown as a dendrogram, where closer items are more related.",
+          "pages": "324-329"
+        },
+        {
+          "name": "Card sort participants and limits",
+          "detail": "Nielsen: 15 participants give a 0.90 correlation with final results; an intranet study saw diminishing returns after 20-30. Card sorting shows logical groupings and terminology, but not task-time groupings, frequency or sequence.",
+          "pages": "330-331"
+        }
+      ],
+      "principles": [
+        "Choose the scheme that best fits the user's mental model (p. 309).",
+        "Place common information under a single navigation item; avoid redundant entries (p. 297).",
+        "Do not force a tiny top-level menu; vague labels hide content (p. 315).",
+        "Use the user's words for labels and keep them plain (p. 318-320).",
+        "User data is best: use team affinity diagramming to start and user card sorts for critical parts (p. 324).",
+        "Keep voice hierarchies to 2-3 levels with natural-language commands (p. 342).",
+        "Touch targets should be at least 44px (p. 313, 345).",
+        "Pervasive IA follows place-making, consistency, resilience, reduction and correlation (p. 334-335)."
+      ],
+      "methods": [
+        {
+          "name": "Open card sort",
+          "when": "Creating a new IA or learning users' groupings and terminology.",
+          "steps": [
+            "Give every participant the same set of content cards",
+            "Participants group related cards",
+            "Participants name each group",
+            "Analyze with a dendrogram and decide where to draw group boundaries"
+          ],
+          "pages": "325, 329"
+        },
+        {
+          "name": "Closed card sort",
+          "when": "Checking whether existing categories make sense to users.",
+          "steps": [
+            "Give every participant the same cards and the existing category labels",
+            "Participants place cards under the labels",
+            "Identify misleading categories and misplaced items"
+          ],
+          "pages": "326-327"
+        },
+        {
+          "name": "Affinity diagramming by the team",
+          "when": "Content volume is too large to start with users.",
+          "steps": [
+            "Generate cards for functions or information",
+            "Move related items together",
+            "Move related groups together to form hierarchy",
+            "Create meaningful group labels"
+          ],
+          "pages": "324"
+        }
+      ]
+    },
+    {
+      "title": "Section 9: Getting Ready for Design",
+      "overview": "Reviews the UCA-to-conceptual-design sequence, discusses when to show concept sketches in research, and explains how to fit UCA into Agile. It closes with setting measurable usability criteria derived from executive intent and critical success factors.",
+      "concepts": [
+        {
+          "name": "Process review",
+          "detail": "Define goals (design strategy); identify users (profiles and personas); gather data; document findings (personas and scenarios); create task flows at increasing detail; apply primary noun labels to form the IA; use the IA to create a concept sketch.",
+          "pages": "350"
+        },
+        {
+          "name": "Concept sketches in research",
+          "detail": "Appropriate when there is no existing system and initial feedback is wanted, or when there is a good reason such as repeated experience with similar problems or limited time with users. Having ideas does not oblige you to show them early.",
+          "pages": "351-352"
+        },
+        {
+          "name": "Timing of the sketch",
+          "detail": "Show it at the end of the session after learning about the tasks, so discussion is about how it matches what the user already said. A safe approach is to leave it on the table and see whether the user picks it up.",
+          "pages": "353"
+        },
+        {
+          "name": "Sketch strengths and limits",
+          "detail": "Can stimulate discussion that reveals more about tasks and the user's computing savvy. It may limit the designer's thinking, take time from learning about users, and lead management to believe the design problem is solved.",
+          "pages": "354"
+        },
+        {
+          "name": "Storyboard",
+          "detail": "A sequence of illustrated frames that plays out a persona's scenario with a product, as in the healthcare-app example.",
+          "pages": "355-361"
+        },
+        {
+          "name": "Agile context",
+          "detail": "Sprints are typically 1-2 weeks. Without a design strategy, iterations lack direction and collaboration meetings lack a common understanding of goals, segments, tasks, constraints and success factors.",
+          "pages": "362-364"
+        },
+        {
+          "name": "UX in sprints",
+          "detail": "Get early buy-in, use sprint 0 for user research, have at least one UX person and one front-end UI developer on the Scrum team, and actively manage a backlog of usability defects. Plan research, analysis, design, iteration, formative and summative testing and an accessibility audit.",
+          "pages": "365"
+        },
+        {
+          "name": "Personas, scenarios and task analysis in Agile",
+          "detail": "Personas give a common language and a reference for just-in-time decisions. Scenarios give shared context for detail design. Task analysis designs out unnecessary work and redundancy before it is coded.",
+          "pages": "366-368"
+        },
+        {
+          "name": "High-level design in Agile",
+          "detail": "Create the primary noun architecture and IA as a high-level guide and leave detail to development iterations. This prevents designing features that never ship and accepts that designs will change.",
+          "pages": "369"
+        },
+        {
+          "name": "Executive intent to usability criteria",
+          "detail": "Executive intent leads to critical success factors, which are supported by usability criteria. Criteria are pass/fail measures stated as specific, measurable user performance.",
+          "pages": "371-373"
+        },
+        {
+          "name": "Criteria categories",
+          "detail": "Learning/training (time to learn), efficiency (time, accuracy, success ratio), memorability (getting back up to speed after time away), error reduction (especially critical errors) and satisfaction.",
+          "pages": "374-376"
+        },
+        {
+          "name": "Use of criteria over the project",
+          "detail": "During the project they focus design direction and trade-offs; at the end of design they are benchmarks for usability testing; at project end they measure whether performance targets were met.",
+          "pages": "372"
+        }
+      ],
+      "principles": [
+        "Show a concept sketch at the end of a research session, not the start (p. 353).",
+        "To show a stakeholder the consequences of a request, share the sketch with the stakeholder, not users (p. 352).",
+        "Do data gathering in sprint 0 or before; later involvement means less influence (p. 367).",
+        "Keep design high-level before development iterations (p. 369).",
+        "If usability is not measured it is not taken seriously (p. 372).",
+        "Avoid the moving-target syndrome; changing requirements cause failure (p. 372).",
+        "Requirements should capture the target system, not the old one (p. 370).",
+        "Design freedom decreases as design proceeds, so revisit the strategy and agree criteria first (p. 370)."
+      ],
+      "methods": [
+        {
+          "name": "Setting usability criteria",
+          "when": "After UCA research, before detailed design and testing.",
+          "steps": [
+            "Start from executive intent and CSFs",
+            "For each category choose a measurable indicator",
+            "State a specific pass/fail target",
+            "Assign the market segment it applies to",
+            "Attach a concrete scenario for testing"
+          ],
+          "pages": "373-377"
+        },
+        {
+          "name": "Using a concept sketch in research",
+          "when": "No existing system, or limited access to users.",
+          "steps": [
+            "Complete the task discussion first",
+            "Introduce the sketch at the end",
+            "Discuss how it matches what the user described",
+            "Note reactions without defending the design"
+          ],
+          "pages": "352-354"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Active listening",
+      "definition": "A neutral interviewing style that restates and clarifies what the participant says to understand rather than persuade."
+    },
+    {
+      "term": "Affinity diagram",
+      "definition": "A group technique for sorting many ideas or content items into naturally related clusters, often used to draft an IA."
+    },
+    {
+      "term": "Card sorting",
+      "definition": "A technique in which users sort labeled cards into related groups, revealing their groupings and terminology."
+    },
+    {
+      "term": "Closed card sort",
+      "definition": "A card sort where participants place cards under category labels that already exist."
+    },
+    {
+      "term": "Concept sketch",
+      "definition": "A rough outline drawing of a possible design solution, without final detail, used to explore ideas early."
+    },
+    {
+      "term": "Conceptual model",
+      "definition": "In this course, the model presented by the actual interface, which should match the user's mental model."
+    },
+    {
+      "term": "Contextual inquiry",
+      "definition": "A direct method in which the analyst observes users doing real tasks in their own environment."
+    },
+    {
+      "term": "Coverage error",
+      "definition": "A survey error that arises when the sampling frame excludes part of the target population."
+    },
+    {
+      "term": "Critical success factor (CSF)",
+      "definition": "A project-specific condition that must be met for success, tied to executive intent and later made measurable as usability criteria."
+    },
+    {
+      "term": "Customer journey map",
+      "definition": "An end-to-end visualization of a user's experience across touchpoints, including needs, pain points and opportunities."
+    },
+    {
+      "term": "Dendrogram",
+      "definition": "A tree diagram of card-sort results in which items shown closer together are more strongly related."
+    },
+    {
+      "term": "Design strategy",
+      "definition": "A framework aligning UX decisions with business goals, comprising executive intent, segments, tasks, constraints, brand goals and CSFs."
+    },
+    {
+      "term": "Direct method",
+      "definition": "Data gathering that involves contact with users themselves, such as interviews, observation and focus groups."
+    },
+    {
+      "term": "Environmental profile",
+      "definition": "A description of the setting, devices, connectivity and other external circumstances that affect how a segment uses the system."
+    },
+    {
+      "term": "Executive intent",
+      "definition": "The business outcome leadership expects from the project, the anchor for CSFs and usability goals."
+    },
+    {
+      "term": "Focus group",
+      "definition": "A moderated session with 8-10 participants used for brainstorming ideas, not for research data or evaluation."
+    },
+    {
+      "term": "Indirect method",
+      "definition": "Data gathering without direct interaction with users, such as surveys, support logs, analytics and user representatives."
+    },
+    {
+      "term": "Information architecture",
+      "definition": "The structural design of an information space, covering organization, labeling, navigation and search."
+    },
+    {
+      "term": "Mental model",
+      "definition": "A person's internal representation of how something works, built from experience, that shapes expectations and behavior."
+    },
+    {
+      "term": "Navigation diagram",
+      "definition": "A diagram of screens (views of primary nouns) connected by the actions that move users between them."
+    },
+    {
+      "term": "Open card sort",
+      "definition": "A card sort where participants create their own groups and write their own category labels."
+    },
+    {
+      "term": "Persona",
+      "definition": "A fictitious, concrete character representing one market segment, synthesized from its user, task and environmental profiles."
+    },
+    {
+      "term": "Pervasive information architecture",
+      "definition": "IA designed for multi- and cross-channel experiences, guided by place-making, consistency, resilience, reduction and correlation."
+    },
+    {
+      "term": "Primacy bias",
+      "definition": "The tendency, seen in paper and internet surveys, to choose options presented first."
+    },
+    {
+      "term": "Primary noun",
+      "definition": "A core entity in an application that users can take meaningful actions on."
+    },
+    {
+      "term": "Recency bias",
+      "definition": "The tendency, seen in phone surveys, to choose the last option heard."
+    },
+    {
+      "term": "Reliability",
+      "definition": "The consistency of a measure: the same users give the same response whenever asked."
+    },
+    {
+      "term": "Satisficing",
+      "definition": "Choosing the first good-enough option instead of evaluating all the choices."
+    },
+    {
+      "term": "Scenario",
+      "definition": "A short narrative of a specific user pursuing a specific goal in context, detailed enough to infer design implications."
+    },
+    {
+      "term": "System Usability Scale (SUS)",
+      "definition": "A ten-item, 5-point rating questionnaire that yields a benchmark usability score."
+    },
+    {
+      "term": "Task analysis",
+      "definition": "Decomposing a user's task into steps, decisions and dependencies to understand and improve it."
+    },
+    {
+      "term": "Task profile",
+      "definition": "An overview of tasks and their characteristics, such as importance and frequency, mapped to the segments that perform them."
+    },
+    {
+      "term": "Usability criteria",
+      "definition": "Specific, measurable pass/fail targets for user performance, such as learning time, task time, errors and satisfaction."
+    },
+    {
+      "term": "Use case",
+      "definition": "A structured list of steps describing the interaction between a user and a system, focused on functionality."
+    },
+    {
+      "term": "Validity",
+      "definition": "The extent to which a question or measure tells you what you actually want to know."
+    }
+  ]
+}

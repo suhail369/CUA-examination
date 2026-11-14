@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "UCA-001",
+    "module": "UCA",
+    "section": "Section 1: Introduction to UCA",
+    "type": "factual",
+    "question": "What is identified as the first goal of user-centered analysis?",
+    "options": [
+      "Calculating the return on investment",
+      "Uncovering the user's underlying mental model",
+      "Defining pass/fail usability criteria",
+      "Drafting the information architecture for the site"
+    ],
+    "answer": 1,
+    "explanation": "UCA starts by finding out how users picture the way something works, because that picture sets their expectations and drives their behavior. Most usability gains come from making the interface's conceptual model fit that mental model, so it has to be discovered first.",
+    "distractorNotes": [
+      "ROI is how the value of usability work is measured and justified; it is not what the analysis sets out to discover about users.",
+      "",
+      "Usability criteria are set once the research is done, as targets for design and testing, not as the opening goal of analysis.",
+      "IA is a conceptual-design output built later from task flows and primary nouns, after the mental model is understood."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "13"
+    }
+  },
+  {
+    "id": "UCA-002",
+    "module": "UCA",
+    "section": "Section 1: Introduction to UCA",
+    "type": "factual",
+    "question": "An intuitive experience is said to result when the conceptual model matches the user's mental model. In this pairing, what is the conceptual model?",
+    "options": [
+      "The user's internal picture of how it works",
+      "The system's underlying technical architecture",
+      "A narrative of a user pursuing a specific goal",
+      "The actual interface the user interacts with"
+    ],
+    "answer": 3,
+    "explanation": "The mental model lives in the user's head; the conceptual model is what the design presents, i.e. the interface itself. When the two line up the product feels intuitive, and most usability problems trace back to a mismatch between them.",
+    "distractorNotes": [
+      "That is the mental model, the other half of the pairing.",
+      "Interfaces that mirror technical architecture are described as system-driven design, which rarely fits how users think about their tasks.",
+      "That describes a scenario, a documentation tool used later in task analysis.",
+      ""
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "13, 18-19"
+    }
+  },
+  {
+    "id": "UCA-003",
+    "module": "UCA",
+    "section": "Section 1: Introduction to UCA",
+    "type": "factual",
+    "question": "Which of the following is a shortcoming of relying on usability testing as an analysis method?",
+    "options": [
+      "Results cover only the tasks tested and cannot be generalized",
+      "Results capture stated preference rather than observed behavior",
+      "It can only be carried out once the product has launched",
+      "It depends on memory because users describe past work"
+    ],
+    "answer": 0,
+    "explanation": "Usability testing is called reactive analysis: it shows reactions on the specific tasks performed, without necessarily revealing the reasons behind them, and its findings cannot be extended to the whole site. UCA is the proactive counterpart that gathers data to inform design before it exists.",
+    "distractorNotes": [
+      "",
+      "That is the typical weakness of indirect methods such as surveys; usability testing observes users performing tasks.",
+      "Testing evaluates an existing design against criteria, but that design can be a prototype; a post-launch restriction is not the stated shortcoming.",
+      "Reliance on recall is a limitation of interviews and surveys, not of watching users perform tasks."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "33, 37"
+    }
+  },
+  {
+    "id": "UCA-004",
+    "module": "UCA",
+    "section": "Section 1: Introduction to UCA",
+    "type": "factual",
+    "question": "In the user-contact data cited for UX business value, what success rate is reported for projects with frequent user contact?",
+    "options": [
+      "23%",
+      "56%",
+      "67%",
+      "32%"
+    ],
+    "answer": 2,
+    "explanation": "The cited study contrasts a 67% success rate for projects with frequent user contact with 23% for projects where contact is limited. It is used to argue that regular engagement with users pays off.",
+    "distractorNotes": [
+      "This is the success rate reported for projects with limited user contact.",
+      "This figure is the higher shareholder return attributed to top design companies versus peers.",
+      "",
+      "This figure is the higher revenue growth attributed to top design companies."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "25"
+    }
+  },
+  {
+    "id": "UCA-005",
+    "module": "UCA",
+    "section": "Section 1: Introduction to UCA",
+    "type": "factual",
+    "question": "According to the IEEE 'Why Software Fails' data used to argue for UX work, how much more does it cost to fix an error after development than before development is completed?",
+    "options": [
+      "10 times",
+      "15 times",
+      "50 times",
+      "100 times"
+    ],
+    "answer": 3,
+    "explanation": "The ROI discussion cites that an error fixed after development costs about 100 times what it would have cost to fix earlier. This underpins the argument for investing in analysis up front rather than paying downstream.",
+    "distractorNotes": [
+      "A near-miss; 10 percent is the share of revenue going to IT in financial or telecom firms in the same source.",
+      "Fifteen appears in the same data as the percentage of projects abandoned as hopelessly inadequate.",
+      "Fifty appears as the percentage of programmer time spent on avoidable rework.",
+      ""
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "53"
+    }
+  },
+  {
+    "id": "UCA-006",
+    "module": "UCA",
+    "section": "Section 1: Introduction to UCA",
+    "type": "scenario",
+    "question": "A company is redesigning an internal tool used by 4,000 employees. Initial training currently takes 5 hours per person and the redesign is expected to cut it to 2 hours. The loaded labor rate is $40 per hour. Using the training-reduction ROI measure, what training cost is avoided?",
+    "options": [
+      "$800,000",
+      "$480,000",
+      "$320,000",
+      "$160,000"
+    ],
+    "answer": 1,
+    "explanation": "Training ROI is calculated as hours saved multiplied by the number of users and the labor rate: 3 hours x 4,000 users x $40 = $480,000. This mirrors the worked enterprise example, where 6 hours saved across 10,000 users at $50 per hour gave $3M.",
+    "distractorNotes": [
+      "This multiplies the full original 5 hours rather than the 3 hours actually saved.",
+      "",
+      "This uses the remaining 2 hours of training instead of the hours saved.",
+      "This multiplies users by the labor rate but leaves out the number of hours saved."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "38, 43"
+    }
+  },
+  {
+    "id": "UCA-007",
+    "module": "UCA",
+    "section": "Section 1: Introduction to UCA",
+    "type": "scenario",
+    "question": "A team is about to build a new claims-handling product. Nothing has been designed yet, and the team wants to learn how adjusters think and work, what their pain points are, and what they need to reach their goals. Which activity fits this purpose?",
+    "options": [
+      "User-centered analysis with interviews and contextual inquiry",
+      "Moderated usability testing against defined success criteria",
+      "A/B testing of two alternative page layouts with live users",
+      "Eye tracking and heat map analysis of the adjusters' current screens"
+    ],
+    "answer": 0,
+    "explanation": "The team's questions are the key questions of UCA: data gathering and analysis to inform design decisions. Interviews and contextual inquiry are UCA techniques, whereas testing techniques evaluate a design that already exists.",
+    "distractorNotes": [
+      "",
+      "Usability testing evaluates an existing design; there is nothing to evaluate yet and it would not explain how users think and work.",
+      "A/B testing is listed as a UT technique for comparing existing designs, not for discovering needs.",
+      "These are evaluation techniques that show where attention goes on a given design, not users' needs and mental models."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "33-34"
+    }
+  },
+  {
+    "id": "UCA-008",
+    "module": "UCA",
+    "section": "Section 2: Creating a Design Strategy",
+    "type": "factual",
+    "question": "In a design strategy for a timekeeping app, the critical success factor is 'time entered daily'. Which statement is the matching usability criterion?",
+    "options": [
+      "Users have confidence in the data they enter",
+      "Current customers are up-sold",
+      "Time is entered daily within 5 minutes",
+      "Time is recorded by client"
+    ],
+    "answer": 2,
+    "explanation": "A usability criterion makes the critical success factor specific and measurable in terms of user performance. Adding the 5-minute threshold turns the CSF into something that can be tested as pass or fail.",
+    "distractorNotes": [
+      "In the example this is a marketing/branding goal, describing how the product should be perceived.",
+      "This is part of the executive intent, the business outcome the product is meant to deliver.",
+      "",
+      "This is one of the general tasks users perform, not a measurable performance target."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "62"
+    }
+  },
+  {
+    "id": "UCA-009",
+    "module": "UCA",
+    "section": "Section 2: Creating a Design Strategy",
+    "type": "factual",
+    "question": "Critical success factors can draw on every component of the design strategy, but which component should they be tied to and support?",
+    "options": [
+      "Executive intent",
+      "Marketing and branding goals",
+      "Technology constraints",
+      "General tasks"
+    ],
+    "answer": 0,
+    "explanation": "CSFs must support the executive intent, while also being appropriate for the target users and reflecting the general tasks. They should be highly specific to the project, include management's input and later serve as usability testing objectives.",
+    "distractorNotes": [
+      "",
+      "Brand goals are one input, but CSFs are anchored to what executives want the project to achieve.",
+      "Constraints limit the solution; they are not what success is measured against.",
+      "CSFs should reflect the general tasks, but the component they are tied to and must support is executive intent."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "81"
+    }
+  },
+  {
+    "id": "UCA-010",
+    "module": "UCA",
+    "section": "Section 2: Creating a Design Strategy",
+    "type": "factual",
+    "question": "What does a brand value gap analysis compare?",
+    "options": [
+      "The task flow users expect versus the flow the current system provides",
+      "The company's brand adjectives versus those of its main competitors",
+      "The usability criteria set at the start versus the results measured at the end",
+      "An attribute's importance to stakeholders versus its perception by end users"
+    ],
+    "answer": 3,
+    "explanation": "The gap analysis looks at the difference between how much stakeholders care about a brand attribute and how users actually perceive it. In the ride-hailing example, leadership prioritized market penetration while users in emerging markets prioritized cash payment, which led to a strategic shift.",
+    "distractorNotes": [
+      "That is the gap analysis done on task flows for existing interfaces during task analysis.",
+      "Competitive analysis is a market-intelligence source, not the definition of the brand value gap.",
+      "That comparison is how usability criteria are used to measure achievement at project end.",
+      ""
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "79-80"
+    }
+  },
+  {
+    "id": "UCA-011",
+    "module": "UCA",
+    "section": "Section 2: Creating a Design Strategy",
+    "type": "scenario",
+    "question": "A draft design strategy for an enterprise finance tool lists its target users simply as 'accountants'. The team has two weeks before kickoff and access to HR and team leads. What is the most appropriate next step?",
+    "options": [
+      "Write one persona that represents the average accountant across the firm",
+      "Use organization charts and job descriptions to separate distinct accountant roles",
+      "Hold a focus group with accountants to choose the features to be built",
+      "Keep the broad label for now and let later usability testing reveal the role differences"
+    ],
+    "answer": 1,
+    "explanation": "'Accountants' is too broad: staff accountants, senior accountants and controllers have different focuses, constraints and success criteria. Organization charts show how many users there are and how roles relate, and job descriptions reveal goals, skills and pressures, so the strategy is grounded in who will really use the product.",
+    "distractorNotes": [
+      "Averaging hides the role differences the strategy needs; a persona should characterize a single segment.",
+      "",
+      "Focus groups are for brainstorming ideas, not for defining user groups or making decisions.",
+      "Deferring this means the strategy is not grounded in reality, and late discoveries are costly to act on."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "69-70"
+    }
+  },
+  {
+    "id": "UCA-012",
+    "module": "UCA",
+    "section": "Section 3: Profiles and Personas",
+    "type": "factual",
+    "question": "Which statement about personas is accurate?",
+    "options": [
+      "A persona is a real research participant chosen as the most typical",
+      "A persona is a composite that averages all of the market segments",
+      "A persona is a fictitious character that stands for one market segment",
+      "A persona is required for each market segment, however minor that segment is"
+    ],
+    "answer": 2,
+    "explanation": "A persona is a concrete characterization of a single market segment, synthesized from that segment's user, task and environmental profiles. It does not describe an actual person; it is an invented individual who represents the profile information.",
+    "distractorNotes": [
+      "Personas explicitly do not describe an actual person.",
+      "Each persona characterizes one segment; blending segments defeats the purpose.",
+      "",
+      "The guidance is not to develop personas for less important segments."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "105"
+    }
+  },
+  {
+    "id": "UCA-013",
+    "module": "UCA",
+    "section": "Section 3: Profiles and Personas",
+    "type": "factual",
+    "question": "When deciding how many personas to use for a design, what number is given as usual?",
+    "options": [
+      "Exactly one",
+      "About three",
+      "About seven",
+      "Eight to ten"
+    ],
+    "answer": 1,
+    "explanation": "The guidance is that a team usually works with about three personas. A small set helps the team manage a large list of requirements, while designing one interface for too many personas tends to make it poor for all of them.",
+    "distractorNotes": [
+      "Starting with one primary user group is advised when prioritizing segments, but the usual persona count is about three.",
+      "",
+      "Seven echoes the 7 plus or minus 2 working-memory rule, which is unrelated to persona counts.",
+      "This is the recommended size of a focus group, not a persona set."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "115"
+    }
+  },
+  {
+    "id": "UCA-014",
+    "module": "UCA",
+    "section": "Section 3: Profiles and Personas",
+    "type": "factual",
+    "question": "What is described as the greatest obstacle to using personas?",
+    "options": [
+      "Doing the research needed to make people believe in them",
+      "Deciding how many personas the team should work with",
+      "Revising the profiles and personas once the research data is in",
+      "Explaining to stakeholders that they contain assumptions"
+    ],
+    "answer": 0,
+    "explanation": "The biggest hurdle is credibility: personas need research behind them before the team will trust them. Deciding the number, handling assumptions and revising after research are listed only as lesser obstacles.",
+    "distractorNotes": [
+      "",
+      "This is listed as one of the other obstacles, with about three as the usual answer.",
+      "Revision is described as quick and valuable, not as the greatest obstacle.",
+      "Assumptions are expected early; they are presented as a step forward together with the data-gathering plan."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "115"
+    }
+  },
+  {
+    "id": "UCA-015",
+    "module": "UCA",
+    "section": "Section 3: Profiles and Personas",
+    "type": "scenario",
+    "question": "During planning, a lead developer argues that the interface must handle every conceivable type of user and every edge case equally well, and proposes adding ten more personas to cover them. How should the UX designer respond?",
+    "options": [
+      "Agree, since wider persona coverage makes the design more inclusive",
+      "Replace the personas with one persona built from average traits",
+      "Postpone all persona decisions until data from the first round of usability testing is available",
+      "Design for probabilities: the most important users doing their most important tasks"
+    ],
+    "answer": 3,
+    "explanation": "Developers are trained to prepare for all possibilities, but the designer's job is to consider probabilities. Trying to serve too many personas with one interface usually makes it poor for everyone, so effort goes to the key segments and tasks.",
+    "distractorNotes": [
+      "Covering everything is the 'possibilities' mindset the guidance warns against; it dilutes the design.",
+      "Averaging does not solve the problem; personas represent specific prioritized segments.",
+      "Personas are created early, with assumptions, and then revised after research rather than deferred.",
+      ""
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "105, 115"
+    }
+  },
+  {
+    "id": "UCA-016",
+    "module": "UCA",
+    "section": "Section 3: Profiles and Personas",
+    "type": "scenario",
+    "question": "Researchers learn that field inspectors will use a new app outdoors in bright light, on personal phones, with patchy cellular coverage and often no connection at all. In which deliverable should these facts be captured so that their design implications are considered?",
+    "options": [
+      "The user profile",
+      "The task profile",
+      "The environmental profile",
+      "The design strategy"
+    ],
+    "answer": 2,
+    "explanation": "Lighting conditions, device ecosystem, network connectivity and security context are parameters of the environmental profile. Each maps to design implications such as contrast and light/dark modes, offline functionality and authentication methods.",
+    "distractorNotes": [
+      "User profiles cover characteristics of the people, such as language, digital literacy, domain expertise and accessibility needs.",
+      "Task profiles cover what users do, how often and how important or complex the tasks are.",
+      "",
+      "The strategy records high-level constraints and goals; the detailed context of use per segment belongs in the environmental profile."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "99, 103"
+    }
+  },
+  {
+    "id": "UCA-017",
+    "module": "UCA",
+    "section": "Section 4: Field Studies",
+    "type": "factual",
+    "question": "Among the dimensions used to classify data-gathering methods, which combination is said to yield the richest data?",
+    "options": [
+      "Direct and individual",
+      "Indirect and individual",
+      "Direct and group",
+      "Indirect and group"
+    ],
+    "answer": 0,
+    "explanation": "The richest data comes directly from users themselves, not filtered through others, and from specific individuals instead of an 'average user'. No method is perfect, so the choice still depends on goals, timing and resources.",
+    "distractorNotes": [
+      "",
+      "Indirect sources such as analytics or representatives are filtered or lack the chance to probe.",
+      "Group settings let participants influence one another and blur individual behavior.",
+      "This combination is furthest from the user, giving neither first-hand nor individual-level data."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "123-124"
+    }
+  },
+  {
+    "id": "UCA-018",
+    "module": "UCA",
+    "section": "Section 4: Field Studies",
+    "type": "factual",
+    "question": "User satisfaction scores that shift with a respondent's mood and most recent experience are given as an example of a measure that is:",
+    "options": [
+      "Reliable but not valid",
+      "Valid but unreliable",
+      "Both valid and reliable",
+      "Neither valid nor reliable"
+    ],
+    "answer": 1,
+    "explanation": "A valid question tells you what you really want to know; a reliable one draws the same response from the same users whenever it is asked. Satisfaction scores do address the thing of interest but vary from day to day, so they are valid without being reliable.",
+    "distractorNotes": [
+      "The example for this is asking a favorite color to predict app design preferences: stable answers that do not measure what you need.",
+      "",
+      "The example for this is asking a user to walk through their last mobile banking transaction.",
+      "The scores do measure satisfaction, so validity is not the issue; only consistency is."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "134"
+    }
+  },
+  {
+    "id": "UCA-019",
+    "module": "UCA",
+    "section": "Section 4: Field Studies",
+    "type": "factual",
+    "question": "When sequencing interview questions, where should the most important topics be placed?",
+    "options": [
+      "At the very start, ahead of any warm-up",
+      "In the final third, once trust is built",
+      "In the first half of the interview",
+      "Spread evenly from start to finish"
+    ],
+    "answer": 2,
+    "explanation": "The guidance is to open with easy questions that build rapport, then complete the most important topics within the first half. Sensitive questions are warmed up to gradually and the order stays flexible to follow the conversation.",
+    "distractorNotes": [
+      "The opening is reserved for easy questions that make the interviewee comfortable and surface their terminology.",
+      "Leaving key topics late risks running out of time; only sensitive questions are approached gradually.",
+      "",
+      "Even distribution is not the advice; priority topics are front-loaded after the warm-up."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "141"
+    }
+  },
+  {
+    "id": "UCA-020",
+    "module": "UCA",
+    "section": "Section 4: Field Studies",
+    "type": "factual",
+    "question": "Which type of interview question asks for specific accounts of actual events?",
+    "options": [
+      "Diagnostic questions",
+      "Opinion questions",
+      "Close-ended questions",
+      "Performance questions"
+    ],
+    "answer": 3,
+    "explanation": "Performance questions ask the user to recount or show what really happened, for example the last campaign they created. They are preferred over generalizations and opinions, which are best used only as openers.",
+    "distractorNotes": [
+      "Diagnostic questions are aimed at uncovering the user's assumptions.",
+      "Opinions are to be avoided except as openers because they do not reveal actual behavior.",
+      "Close-ended describes the response format (a fixed set of answers), not whether the content concerns actual events.",
+      ""
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "128"
+    }
+  },
+  {
+    "id": "UCA-021",
+    "module": "UCA",
+    "section": "Section 4: Field Studies",
+    "type": "factual",
+    "question": "What is the guidance on recording data while observing users at work?",
+    "options": [
+      "Interpret each action as it happens to save time",
+      "Record behavior first and interpret it later",
+      "Record only the difficulties and errors that occur",
+      "Record only what users say they do"
+    ],
+    "answer": 1,
+    "explanation": "Observation produces a large volume of data, so the advice is to capture behavior (inputs, terminology, navigation patterns, skipped steps, workarounds, job aids) and leave interpretation for afterward. Interpreting on the spot without explanation, follow-up or an insider risks wrong inferences.",
+    "distractorNotes": [
+      "This is the opposite of the advice and invites incorrect inferences.",
+      "",
+      "Difficulties are one item; context, workflow, terminology and supporting materials are also recorded.",
+      "Observation deliberately relies on actual behavior instead of users' descriptions or memory."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "158-159"
+    }
+  },
+  {
+    "id": "UCA-022",
+    "module": "UCA",
+    "section": "Section 4: Field Studies",
+    "type": "scenario",
+    "question": "Warehouse supervisors tell interviewers that they check the inventory dashboard many times a day and manage stock actively. Usage logs, however, show infrequent dashboard visits, and the supervisors cannot explain why stock errors are rising. Which method should the researcher use next?",
+    "options": [
+      "Observe the supervisors doing their work in their own environment",
+      "Survey the supervisors about how often they use the dashboard",
+      "Run a focus group so that supervisors can discuss their dashboard use",
+      "Repeat the interviews using more close-ended questions about frequency"
+    ],
+    "answer": 0,
+    "explanation": "When what users report does not match behavioral metrics, observation (contextual inquiry) reveals the real workflow, including unconscious habits and workarounds users cannot verbalize. It relies on actual behavior instead of memory or description.",
+    "distractorNotes": [
+      "",
+      "A survey again relies on memory and self-report, which is what has already proved inaccurate.",
+      "Talking about something differs from doing it, and focus groups are for brainstorming, not data gathering.",
+      "This still depends on self-report; the gap is between stated and actual behavior."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "154, 156"
+    }
+  },
+  {
+    "id": "UCA-023",
+    "module": "UCA",
+    "section": "Section 4: Field Studies",
+    "type": "scenario",
+    "question": "A researcher has drafted this interview question for small-shop owners: 'Don't you think the messaging app isn't too complex for your shop, and wouldn't you prefer something simpler?' Which replacement best follows the guidance for effective interview questions?",
+    "options": [
+      "Do you like the messaging features that the app offers your shop?",
+      "Wouldn't a simpler messaging app save your shop quite a lot of time?",
+      "Walk me through how you handled your most recent customer message.",
+      "How often do you use the messaging app: daily, weekly, monthly or rarely?"
+    ],
+    "answer": 2,
+    "explanation": "The draft is leading, uses a double negative and combines two questions. The better form is a neutral, open performance question that asks for a specific account of actual events and lets the participant describe their own process.",
+    "distractorNotes": [
+      "This asks for an opinion or generalization, which is to be avoided except as an opener.",
+      "This is still a leading question that suggests the desired answer.",
+      "",
+      "Vague frequency categories are hard to answer unambiguously and say nothing about how the work is done."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "128-130, 133"
+    }
+  },
+  {
+    "id": "UCA-024",
+    "module": "UCA",
+    "section": "Section 5: Complementary Data-Gathering Methods",
+    "type": "factual",
+    "question": "What are focus groups considered appropriate for?",
+    "options": [
+      "Gathering data on how users perform their tasks",
+      "Evaluating the usability of a proposed design",
+      "Making the final selection of features to build",
+      "Brainstorming and generating early design ideas"
+    ],
+    "answer": 3,
+    "explanation": "Focus groups are flagged as being for brainstorming, best used very early; they are not for data-gathering research and not for evaluation. Participants influence each other, talking differs from doing, and behavior reported in focus groups does not match what is observed in usability testing.",
+    "distractorNotes": [
+      "Focus groups are explicitly not for data-gathering research; reported behavior does not reflect actual behavior.",
+      "Focus groups are explicitly not for evaluation.",
+      "They are good for generating ideas, not for making decisions.",
+      ""
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "171, 173-174"
+    }
+  },
+  {
+    "id": "UCA-025",
+    "module": "UCA",
+    "section": "Section 5: Complementary Data-Gathering Methods",
+    "type": "factual",
+    "question": "Which description matches the System Usability Scale (SUS)?",
+    "options": [
+      "Ten affirmative and negative items rated on a 5-point scale",
+      "Ten affirmative-only items rated on a 7-point scale",
+      "Five affirmative and negative items rated on a 10-point scale",
+      "Twenty open-ended items scored by a trained evaluator"
+    ],
+    "answer": 0,
+    "explanation": "SUS is a ten-question survey that mixes positively and negatively worded statements on a 5-point Likert scale. It gives a measurable benchmark and lets a current design be compared with proposed designs or similar products.",
+    "distractorNotes": [
+      "",
+      "SUS mixes affirmative and negative items and uses 5 points; 5 to 7 points is only the general rating-scale range.",
+      "The item count and scale length are reversed here.",
+      "SUS is a short fixed-response rating scale, not an open-ended instrument."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "187-188"
+    }
+  },
+  {
+    "id": "UCA-026",
+    "module": "UCA",
+    "section": "Section 5: Complementary Data-Gathering Methods",
+    "type": "factual",
+    "question": "Phone surveys are particularly susceptible to which bias?",
+    "options": [
+      "Primacy bias",
+      "Recency bias",
+      "Negativity bias",
+      "Dropdown blindness"
+    ],
+    "answer": 1,
+    "explanation": "On the phone, respondents tend to pick the last item they heard in a list, which is a recency effect. Paper and internet surveys show the opposite pattern, a primacy bias toward early options.",
+    "distractorNotes": [
+      "Primacy affects paper and internet surveys, where the first options are chosen more often.",
+      "",
+      "Negativity bias is noted as a limitation of social listening, not of phone surveys.",
+      "This is an online-survey problem where options hidden in menus are rarely selected."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "183, 192, 200"
+    }
+  },
+  {
+    "id": "UCA-027",
+    "module": "UCA",
+    "section": "Section 5: Complementary Data-Gathering Methods",
+    "type": "factual",
+    "question": "A survey's sampling frame leaves out part of the population it is supposed to represent. Which type of survey error is this?",
+    "options": [
+      "Sampling error",
+      "Non-response error",
+      "Coverage error",
+      "Measurement error"
+    ],
+    "answer": 2,
+    "explanation": "Coverage error arises when the list from which the sample is drawn excludes parts of the population. It is one of four survey error types alongside sampling, non-response and measurement error.",
+    "distractorNotes": [
+      "Sampling error comes from the sample being small, which reduces generalizability.",
+      "Non-response error occurs when too few of those contacted answer, skewing the results.",
+      "",
+      "Measurement error means the questions fail to measure the intended variables."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "189"
+    }
+  },
+  {
+    "id": "UCA-028",
+    "module": "UCA",
+    "section": "Section 5: Complementary Data-Gathering Methods",
+    "type": "scenario",
+    "question": "A team plans a survey of an employee population of 1,000. They want results at the 95% confidence level with a sampling error of plus or minus 5%, and they expect opinion to be split roughly 50/50. According to the required-response table, how many completed responses do they need?",
+    "options": [
+      "88",
+      "198",
+      "516",
+      "278"
+    ],
+    "answer": 3,
+    "explanation": "For a population of 1,000 at 95% confidence, plus or minus 5% error and a 50/50 split, the table calls for 278 responses. The number depends on tolerated error, population size and how varied the population is, which is why consulting a survey specialist is recommended.",
+    "distractorNotes": [
+      "This is the figure for a much looser plus or minus 10% sampling error.",
+      "This is the figure for an 80/20 split, where the population is less varied.",
+      "This is the figure for a tighter plus or minus 3% sampling error.",
+      ""
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "190"
+    }
+  },
+  {
+    "id": "UCA-029",
+    "module": "UCA",
+    "section": "Section 5: Complementary Data-Gathering Methods",
+    "type": "scenario",
+    "question": "A team has mapped the workflow of product managers using a collaboration platform. They now need to learn how three other roles, all long-time users, organize the same work and where they differ. The participants can bring real project boards to a session held away from their desks. Which method fits best?",
+    "options": [
+      "A user group meeting for each role",
+      "A focus group mixing all the roles",
+      "A facilitated workshop with engineers",
+      "An in-app micro-survey for each role"
+    ],
+    "answer": 0,
+    "explanation": "A user group meeting is like an interview held with a group: it typically involves more sophisticated or longtime users, takes place away from their environment, and has participants present and discuss work samples. In the example, one meeting per role was run against a base flow to surface differences.",
+    "distractorNotes": [
+      "",
+      "Focus groups are moderated brainstorming for generating ideas, not for documenting how work is done.",
+      "Workshops bring stakeholders, engineers and users together to solve a problem or create deliverables, not to compare existing workflows.",
+      "One or two triggered questions give surface-level answers and cannot capture workflow variation or work samples."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "177-179"
+    }
+  },
+  {
+    "id": "UCA-030",
+    "module": "UCA",
+    "section": "Section 6: Task Analysis to Journey Maps",
+    "type": "factual",
+    "question": "Which description identifies a use case, as distinct from the other ways of describing users' work?",
+    "options": [
+      "A contextual narrative of a user pursuing a goal in a specific real-world situation",
+      "A statement of the form 'As a [user], I want [goal] so that [benefit]'",
+      "A structured description of user-system interactions focused on functionality",
+      "An end-to-end view of the experience across touchpoints with emotions"
+    ],
+    "answer": 2,
+    "explanation": "Use cases set out the steps exchanged between user and system and concentrate on functional requirements and system responses, often with technical detail. Scenarios, by contrast, are technology-agnostic stories about goals and context.",
+    "distractorNotes": [
+      "This is a scenario, which stays focused on goals and context and avoids technology detail.",
+      "This is the Agile user story format, linking needs to development priorities.",
+      "",
+      "This is a customer journey map."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "213, 222"
+    }
+  },
+  {
+    "id": "UCA-031",
+    "module": "UCA",
+    "section": "Section 6: Task Analysis to Journey Maps",
+    "type": "factual",
+    "question": "What distinguishes a goal- or task-based scenario from an elaborate scenario?",
+    "options": [
+      "It specifies each system response to every user action",
+      "It states only what the user wants to do, not how they do it",
+      "It adds details of the user's story, context and expectations",
+      "It maps the user's emotions at each touchpoint in a journey"
+    ],
+    "answer": 1,
+    "explanation": "Goal or task-based scenarios give the user's aim and nothing about how it is carried out. Elaborate scenarios add more of the user's story, giving the team a deeper understanding so that content is pitched at the right level.",
+    "distractorNotes": [
+      "That level of system detail belongs to a use case.",
+      "",
+      "That is the definition of the elaborate scenario.",
+      "That describes a customer journey map."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "217"
+    }
+  },
+  {
+    "id": "UCA-032",
+    "module": "UCA",
+    "section": "Section 6: Task Analysis to Journey Maps",
+    "type": "factual",
+    "question": "Compared with documenting a task flow as an outline, what is a strength of documenting it as a diagram?",
+    "options": [
+      "It captures detailed step information",
+      "It is simple to create and to update",
+      "It represents users' emotional states",
+      "It shows branching and decision points"
+    ],
+    "answer": 3,
+    "explanation": "A diagram exposes branches, decision points, loops and error-recovery paths and gives a spatial sense of task depth. An outline is linear: easy to read and update and good for step detail, but weak at showing decisions, parallel tasks and task relationships.",
+    "distractorNotes": [
+      "This is a strength of the outline; diagrams find it hard to show task detail and context.",
+      "This is listed as an outline strength.",
+      "Representing emotional states is listed as a limitation of the diagram.",
+      ""
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "231-232"
+    }
+  },
+  {
+    "id": "UCA-033",
+    "module": "UCA",
+    "section": "Section 6: Task Analysis to Journey Maps",
+    "type": "factual",
+    "question": "Task flow design is iterative. In what order does it progress?",
+    "options": [
+      "High-level tasks, then steps for each task, then page or screen flow",
+      "Page or screen flow, then steps for each task, then high-level tasks",
+      "Steps for each task, then high-level tasks, then page or screen flow",
+      "High-level tasks, then page or screen flow, then steps for each task"
+    ],
+    "answer": 0,
+    "explanation": "The work moves from how tasks fit together in the user's mental model, to the flow of steps within each task, and finally to the pages or screens. A screen may support one step or several, and a step may need several screens.",
+    "distractorNotes": [
+      "",
+      "This reverses the order; screens are derived last.",
+      "The big picture of how tasks relate comes before the steps inside them.",
+      "Screens are laid out only after the steps they must support are known."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "229"
+    }
+  },
+  {
+    "id": "UCA-034",
+    "module": "UCA",
+    "section": "Section 6: Task Analysis to Journey Maps",
+    "type": "scenario",
+    "question": "A backlog for a contract-management tool contains these user stories: 'The user will view a contract', 'The user will add a contract', 'The user will change a contract', 'The user will delete a contract'. What is the main concern with them?",
+    "options": [
+      "They describe user goals but leave out the technical detail developers need",
+      "They are system functions phrased as user activities, not from the user's viewpoint",
+      "They are elaborate scenarios and should be shortened to task-based scenarios",
+      "They are too fine-grained and should be merged into one broader 'manage contracts' story"
+    ],
+    "answer": 1,
+    "explanation": "Listing functions as if they were user needs is the common user-story mistake. True user-centered stories name who the user is, what they want and why, for example a project manager needing to find contract details quickly to answer client questions in a meeting.",
+    "distractorNotes": [
+      "Missing technical detail is not the problem; the stories do not express real user goals at all.",
+      "",
+      "They are neither kind of scenario; they contain no user, goal or context.",
+      "Granularity is not the issue; the lack of user viewpoint and benefit is."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "214"
+    }
+  },
+  {
+    "id": "UCA-035",
+    "module": "UCA",
+    "section": "Section 6: Task Analysis to Journey Maps",
+    "type": "scenario",
+    "question": "An analyst documents a login task down to the level of 'visually find the mouse' and 'begin moving hand toward the mouse'. The resulting document runs to dozens of sub-steps, and the project team says it can no longer see the key tasks or where improvements lie. What should the analyst do?",
+    "options": [
+      "Keep decomposing, because finer detail always exposes more improvements",
+      "Recast the diagram as an outline so the many extra sub-steps are easier for the team to read",
+      "Pull back to the level of detail that the intended use of the analysis requires",
+      "Drop task analysis and document the work as a customer journey map"
+    ],
+    "answer": 2,
+    "explanation": "How far to decompose depends on what the analysis is for. Too little detail misses improvements, while too much buries the key tasks, as in the banking example where 47 sub-steps obscured improvements until the documentation was simplified to core journeys.",
+    "distractorNotes": [
+      "Excess detail is exactly what loses the key tasks.",
+      "Changing format does not address the wrong level of granularity.",
+      "",
+      "Journey maps serve a different purpose; task analysis is the foundation and just needs the right level."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "235, 246-248"
+    }
+  },
+  {
+    "id": "UCA-036",
+    "module": "UCA",
+    "section": "Section 7: Primary Noun Architecture",
+    "type": "factual",
+    "question": "What must be true of something for it to count as a primary noun?",
+    "options": [
+      "It appears in more than one of the task flows",
+      "It is stored as a database table",
+      "It has at least two views",
+      "Users can take meaningful actions on it"
+    ],
+    "answer": 3,
+    "explanation": "Primary nouns are the core entities users act upon or manipulate, and they help convey what the application is for. If users cannot do anything meaningful to an item, such as create, open, edit or delete it, it is not a primary noun.",
+    "distractorNotes": [
+      "Recurrence across flows is not the test; the ability to act on the entity is.",
+      "Primary nouns often map to data entities, but the definition is from the user's side: something they act on.",
+      "A primary noun with a count of one needs only a detail view.",
+      ""
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "262, 267"
+    }
+  },
+  {
+    "id": "UCA-037",
+    "module": "UCA",
+    "section": "Section 7: Primary Noun Architecture",
+    "type": "factual",
+    "question": "In a primary noun table, the count column shows 'one' for a given primary noun. Which views does it need?",
+    "options": [
+      "A detail view only",
+      "A list view only",
+      "A list view and a detail view",
+      "A table view and a card view"
+    ],
+    "answer": 0,
+    "explanation": "When there is only one instance from the user's perspective, a detail view is sufficient. When there are many, both a list view and a detail view are needed. Count is always judged from the user's perspective, not the system's.",
+    "distractorNotes": [
+      "",
+      "A list is for scanning many instances; with one instance there is nothing to list.",
+      "This pairing applies when the count is many.",
+      "These are alternative view patterns for collections and are not what the count rule prescribes."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "279"
+    }
+  },
+  {
+    "id": "UCA-038",
+    "module": "UCA",
+    "section": "Section 7: Primary Noun Architecture",
+    "type": "factual",
+    "question": "When primary noun architecture is mapped onto a design system, what do attributes correspond to?",
+    "options": [
+      "Core components",
+      "Layout templates",
+      "Form components",
+      "Interactive components"
+    ],
+    "answer": 2,
+    "explanation": "The mapping is: primary nouns to core components, views to layout templates, actions to interactive components and attributes to form components. Attributes are the form-level details that appear inside a view, such as sender, subject line or date.",
+    "distractorNotes": [
+      "Core components correspond to the primary nouns themselves.",
+      "Layout templates correspond to views.",
+      "",
+      "Interactive components correspond to actions."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "272, 286"
+    }
+  },
+  {
+    "id": "UCA-039",
+    "module": "UCA",
+    "section": "Section 7: Primary Noun Architecture",
+    "type": "scenario",
+    "question": "An analyst is building a primary noun table from a task flow for ordering office supplies. The circled nouns include 'account', 'products', 'shopping cart' and 'product search results'. How should 'product search results' be classified?",
+    "options": [
+      "As a primary noun in its own right",
+      "As a view of the Products primary noun",
+      "As an attribute of the Shopping Cart",
+      "As an action taken on the Account"
+    ],
+    "answer": 1,
+    "explanation": "Search results are one way of presenting products, so they are a list view of the Products primary noun, alongside the products list and product details. The primary nouns in the example are Account, Products and Shopping Cart, the things users act on.",
+    "distractorNotes": [
+      "Search results are not a separate entity users act on; they are a presentation of products.",
+      "",
+      "Attributes are form-level details such as item quantities or payment information.",
+      "Actions are the verbs in the task flow, such as search, view, select and add."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "276-281"
+    }
+  },
+  {
+    "id": "UCA-040",
+    "module": "UCA",
+    "section": "Section 8: Information Architecture",
+    "type": "factual",
+    "question": "Exact organization schemes such as alphabetical, chronological and geographical work best under what condition?",
+    "options": [
+      "Users want to explore and browse through the content",
+      "Users belong to several audience groups",
+      "Users are carrying out transactions",
+      "Users know exactly what they are looking for"
+    ],
+    "answer": 3,
+    "explanation": "Exact schemes divide content into unambiguous slots, which is efficient only when the user already knows the precise item. Categorical schemes such as topic, task or user suit browsing, though their categories may not be mutually exclusive.",
+    "distractorNotes": [
+      "Exploration and browsing are what categorical schemes encourage.",
+      "Overlapping audiences is a problem discussed for organizing by user, a categorical scheme.",
+      "Applications and transaction sites are mainly organized by task.",
+      ""
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "301-302, 305"
+    }
+  },
+  {
+    "id": "UCA-041",
+    "module": "UCA",
+    "section": "Section 8: Information Architecture",
+    "type": "factual",
+    "question": "Which organization scheme is described as typical and good for content sites but the hardest to design correctly?",
+    "options": [
+      "By topic",
+      "By task",
+      "By user",
+      "By date"
+    ],
+    "answer": 0,
+    "explanation": "Topical organization suits content sites, yet it is difficult because labels are ambiguous, different users hold different mental models and some content belongs under several topics. Organizing by task is mainly for applications and transaction sites.",
+    "distractorNotes": [
+      "",
+      "Task-based organization is mainly for applications and transaction sites.",
+      "Organizing by user is linked to giving or restricting access for groups such as members and non-members.",
+      "Chronological is an exact scheme, straightforward to build but useful only when users know what they want."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "303-305"
+    }
+  },
+  {
+    "id": "UCA-042",
+    "module": "UCA",
+    "section": "Section 8: Information Architecture",
+    "type": "factual",
+    "question": "According to the Jakob Nielsen figure cited for card sorting, how many participants give a 0.90 correlation with the ultimate results, marking the start of diminishing returns?",
+    "options": [
+      "5",
+      "15",
+      "30",
+      "46"
+    ],
+    "answer": 1,
+    "explanation": "Nielsen's argument is that 15 card-sort participants produce results correlating 0.90 with the eventual outcome, so returns diminish from there. A separate intranet study found diminishing returns after about 20 to 30 participants.",
+    "distractorNotes": [
+      "No five-participant figure is given for card sorting; the cited number is three times that.",
+      "",
+      "The intranet study with about 160 employees saw diminishing returns at roughly 20 to 30, which is a different finding.",
+      "This is the number of cards used in that intranet study, not a participant count."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "330"
+    }
+  },
+  {
+    "id": "UCA-043",
+    "module": "UCA",
+    "section": "Section 8: Information Architecture",
+    "type": "factual",
+    "question": "Which of the following can card sorting tell you?",
+    "options": [
+      "The order in which users visit the various groups on the site",
+      "The groups that users visit most frequently",
+      "The terminology users apply through their group labels",
+      "The groupings users rely on while doing a task"
+    ],
+    "answer": 2,
+    "explanation": "Card sorting reveals users' logical groupings and, through the labels they write, their vocabulary. It is not goal-directed, so it does not show how items are grouped during a task, which groups are visited most or in what order.",
+    "distractorNotes": [
+      "Sequence of visiting groups is explicitly something card sorting does not reveal.",
+      "Frequency of use is not captured by sorting cards; analytics would be needed.",
+      "",
+      "Card sorting is not task-directed, so task-time groupings are outside what it shows."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "331"
+    }
+  },
+  {
+    "id": "UCA-044",
+    "module": "UCA",
+    "section": "Section 8: Information Architecture",
+    "type": "factual",
+    "question": "Which principle of pervasive information architecture is about minimizing cognitive load as users switch between platforms?",
+    "options": [
+      "Resilience",
+      "Correlation",
+      "Place-making",
+      "Reduction"
+    ],
+    "answer": 3,
+    "explanation": "The five principles are place-making, consistency, resilience, reduction and correlation. Reduction concerns keeping cognitive load low across platform switches in a multi- and cross-channel experience.",
+    "distractorNotes": [
+      "Resilience is about adapting to users' contexts and device capabilities.",
+      "Correlation is about smart connections between related pieces of information.",
+      "Place-making is about consistent orientation across all touchpoints.",
+      ""
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "334-335"
+    }
+  },
+  {
+    "id": "UCA-045",
+    "module": "UCA",
+    "section": "Section 8: Information Architecture",
+    "type": "scenario",
+    "question": "A start-up is creating a city-guide app from scratch. There is no existing navigation, and the team wants to learn how prospective users would group the content and what they would call each group. Which approach is most appropriate?",
+    "options": [
+      "A closed card sort with representative users",
+      "An open card sort with representative users",
+      "An affinity diagram built by the design team",
+      "A tree test of the app's proposed navigation"
+    ],
+    "answer": 1,
+    "explanation": "In an open card sort participants group the cards and create their own category labels, which suits creating a new information architecture and discovering users' terminology. Data from actual users is preferred whenever possible.",
+    "distractorNotes": [
+      "A closed sort has participants place cards under existing labels; here no categories exist yet.",
+      "",
+      "This yields the team's groupings, not users'; it is a fallback when content volume forces a starting point.",
+      "Tree testing checks findability in a structure that already exists, so it complements card sorting later."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "324-327, 332"
+    }
+  },
+  {
+    "id": "UCA-046",
+    "module": "UCA",
+    "section": "Section 8: Information Architecture",
+    "type": "scenario",
+    "question": "A stakeholder insists that a large site's main menu be cut to three items so it 'looks clean'. The resulting labels are 'Solutions', 'Resources' and 'More'. What is the principal information architecture risk?",
+    "options": [
+      "The labels become so general that they hide the content beneath them",
+      "The hierarchy becomes too broad and shallow for users on mobile devices",
+      "The menu mixes several organization schemes and so adds memory load",
+      "The menu items no longer meet the minimum size for touch targets"
+    ],
+    "answer": 0,
+    "explanation": "Restricting the number of top-level choices forces overly general labels that can hide content. Users must be able to discriminate among choices, and good labels that mimic users' vocabulary are the key to usable navigation.",
+    "distractorNotes": [
+      "",
+      "Cutting top-level items makes the structure narrower and deeper, not broader and shallower.",
+      "Mixed schemes are the hybrid-scheme problem; here the issue is vague labels, not mixed logic.",
+      "The 44px touch-target minimum concerns control size, not the number or wording of menu items."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "315, 317-318, 321"
+    }
+  },
+  {
+    "id": "UCA-047",
+    "module": "UCA",
+    "section": "Section 9: Getting Ready for Design",
+    "type": "factual",
+    "question": "If a concept sketch is used during initial data gathering, when in the session should it be shown to the user?",
+    "options": [
+      "At the start of the session",
+      "Midway, as soon as a relevant task comes up",
+      "At the end of the same session",
+      "Only in a separate session held afterward"
+    ],
+    "answer": 2,
+    "explanation": "The sketch is held back until the researcher has learned all they can about the user's tasks. The discussion can then be about how well the sketch matches what the user has already described, and it does not steer the earlier conversation.",
+    "distractorNotes": [
+      "Opening with the sketch would bias what the user says about their tasks and limit data gathering.",
+      "Introducing it mid-session cuts short learning about the tasks before critique begins.",
+      "",
+      "No separate session is called for; the sketch is shared at the end of the same session."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "353"
+    }
+  },
+  {
+    "id": "UCA-048",
+    "module": "UCA",
+    "section": "Section 9: Getting Ready for Design",
+    "type": "factual",
+    "question": "When UCA is integrated with Agile development, when should the initial user data gathering take place?",
+    "options": [
+      "In the first development sprint",
+      "In a hardening sprint before release",
+      "In each sprint retrospective",
+      "In sprint 0 or even before it"
+    ],
+    "answer": 3,
+    "explanation": "User research is planned for sprint 0, or before it, because the later the UX professional gets involved the less they can steer the project. The data is then brought to collaboration meetings and used to fill out the personas.",
+    "distractorNotes": [
+      "By then direction is already being set in code; research is meant to precede development sprints.",
+      "This is far too late for research to give the project appropriate direction.",
+      "Retrospectives review the team's process; they are not where user data gathering is done.",
+      ""
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "365, 367"
+    }
+  },
+  {
+    "id": "UCA-049",
+    "module": "UCA",
+    "section": "Section 9: Getting Ready for Design",
+    "type": "factual",
+    "question": "Which usability criterion category concerns how hard it is for a user to get back up to speed after time away from the interface?",
+    "options": [
+      "Learning/training",
+      "Memorability",
+      "Efficiency",
+      "Error reduction"
+    ],
+    "answer": 1,
+    "explanation": "Memorability addresses returning users re-engaging after a gap. It sits alongside learning/training, efficiency, error reduction and satisfaction as categories for which specific, measurable pass/fail criteria are set.",
+    "distractorNotes": [
+      "This concerns how long it should take a user to learn the interface in the first place.",
+      "",
+      "Efficiency covers how well the interface performs, using time, accuracy and success-ratio measures.",
+      "This concerns minimizing the likelihood of errors, especially critical ones."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "374"
+    }
+  },
+  {
+    "id": "UCA-050",
+    "module": "UCA",
+    "section": "Section 9: Getting Ready for Design",
+    "type": "scenario",
+    "question": "An executive keeps requesting a feature without appreciating what it would do to the overall design. The UX lead has drawn a concept sketch that makes the consequences visible and also has user interviews scheduled for next week. What should the lead do with the sketch?",
+    "options": [
+      "Share it with the executive and leave it out of the user interviews",
+      "Open each user interview with it to collect first reactions",
+      "Show it at the end of each interview and report the reactions",
+      "Hold it back from the executive and users until formal usability testing begins"
+    ],
+    "answer": 0,
+    "explanation": "When the aim is for a stakeholder to understand the ramifications of what they are asking for, the sketch goes to the stakeholder, not to users. Having design ideas does not mean users must see them this early.",
+    "distractorNotes": [
+      "",
+      "Showing it first would bias the interviews and take time from learning about users.",
+      "End-of-session is the right timing when user feedback is the goal, but here the audience that needs it is the stakeholder.",
+      "Withholding it fails to help the executive understand the consequences of the request."
+    ],
+    "source": {
+      "doc": "UCA Participant Manual",
+      "pages": "352-354"
+    }
+  }
+]

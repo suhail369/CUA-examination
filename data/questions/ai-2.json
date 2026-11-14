@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "AI-051",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "What does the Coffee Test require of an AI system to show general intelligence?",
+    "options": [
+      "Hold a text-only chat that cannot be told apart from a human",
+      "Enrol at a university, attend classes and graduate",
+      "Enter a typical home and make a cup of coffee unaided",
+      "Successfully perform a range of jobs that people do"
+    ],
+    "answer": 2,
+    "explanation": "The Coffee Test asks an AI to walk into an ordinary home and make coffee on its own. The task looks simple but draws on many general-intelligence functions at once, such as perception, planning and manipulation.",
+    "distractorNotes": [
+      "This is the Turing Test, which relies only on text conversation.",
+      "This is the Robot College Student Test, which stresses learning in complex real-world settings.",
+      "",
+      "This is the Employment Test, which stresses handling diverse tasks and environments."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "17"
+    }
+  },
+  {
+    "id": "AI-052",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "How is Artificial Super AI (ASI) described among the types of AI systems?",
+    "options": [
+      "A theoretical model that would surpass humans at synthesising knowledge",
+      "A general model able to learn and mimic basic human thinking",
+      "A model designed for very specific tasks and lacking the capacity to learn",
+      "A distributed set of narrow components acting as one ecosystem"
+    ],
+    "answer": 0,
+    "explanation": "ASI is a theoretical model that would exceed human capacity to use and synthesise very large amounts of data and knowledge. It sits beyond AGI and is treated as a distant goal, with public ideas of it shaped largely by science fiction.",
+    "distractorNotes": [
+      "",
+      "This describes Artificial General AI (AGI), not ASI.",
+      "This describes Artificial Narrow AI (ANI).",
+      "This describes the fragmented, distributed nature of current narrow AI, not a type of AI system."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "13, 16"
+    }
+  },
+  {
+    "id": "AI-053",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "Among the characteristics of intelligence, what does \"social awareness and skills\" involve?",
+    "options": [
+      "Using naturally developed language rather than artificial codes",
+      "Conveying details about objects and interpreting their purpose",
+      "Creating sequences of actions that lead to an intended goal",
+      "Anticipating others' responses and adjusting one's behaviour to fit"
+    ],
+    "answer": 3,
+    "explanation": "Social awareness and skills means perceiving and anticipating how others will respond during an interaction and adapting one's own behaviour to the situation or to their expected reactions.",
+    "distractorNotes": [
+      "This is natural language communication.",
+      "This is representing knowledge.",
+      "This is planning.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "9"
+    }
+  },
+  {
+    "id": "AI-054",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "Which characteristic of intelligence refers to combining the other capabilities to solve new, unexpected or undefined problems?",
+    "options": [
+      "Reasoning (problem solving)",
+      "General intelligence",
+      "Social awareness and skills",
+      "Representing knowledge"
+    ],
+    "answer": 1,
+    "explanation": "General intelligence is the integration of the individual intelligence capabilities so that novel or ill-defined problems can be handled. It is also what makes AGI so hard to build, because it must cope with countless unpredictable situations.",
+    "distractorNotes": [
+      "Reasoning is interpreting surroundings, applying logic and adapting actions to incoming or prior information.",
+      "",
+      "Social awareness is anticipating others' responses and adjusting behaviour to suit.",
+      "Representing knowledge is conveying details about objects, actions or the environment and their purpose."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "9"
+    }
+  },
+  {
+    "id": "AI-055",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "scenario",
+    "question": "A team assesses a smart speaker against the characteristics of intelligence. It understands spoken requests and replies in everyday speech, but it cannot move around or physically act on any object. Which characteristic does this gap correspond to?",
+    "options": [
+      "Natural language communication",
+      "Motion and manipulation",
+      "Perception",
+      "Representing knowledge"
+    ],
+    "answer": 1,
+    "explanation": "Motion and manipulation is the ability to move independently and exert control over objects. A smart speaker has no means of doing either, so this is the characteristic it clearly lacks.",
+    "distractorNotes": [
+      "The speaker does communicate in everyday speech, so it shows this characteristic.",
+      "",
+      "It processes spoken sensory input, which is a form of perception.",
+      "Nothing in the scenario points to a gap in conveying information about objects or actions."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "8, 10"
+    }
+  },
+  {
+    "id": "AI-056",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "How is \"natural language communication\" defined as a characteristic of intelligence?",
+    "options": [
+      "Processing sensory input presented directly or gathered from around",
+      "Gaining knowledge or skill through study or through experience",
+      "Interpreting surroundings and applying logic to adapt actions",
+      "Communicating in naturally developed language, not artificial systems"
+    ],
+    "answer": 3,
+    "explanation": "Natural language communication is the use of language that developed naturally among people, as opposed to artificially created systems such as programming codes.",
+    "distractorNotes": [
+      "This describes perception.",
+      "This describes learning.",
+      "This describes reasoning (problem solving).",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "8"
+    }
+  },
+  {
+    "id": "AI-057",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "Which reason is given for regarding humans as generally more intelligent than other species?",
+    "options": [
+      "They use tools to extend their abilities and overcome their limits",
+      "They navigate long distances without relying on any technology",
+      "They build complex structures through organised collective effort",
+      "They use sonar-like senses to hunt and move about in darkness"
+    ],
+    "answer": 0,
+    "explanation": "Humans are seen as more intelligent because they have broader knowledge, grasp abstract ideas, use tools to overcome limitations, and engage in complex activities such as farming, play and art. Some animals still have unique abilities that humans lack.",
+    "distractorNotes": [
+      "",
+      "Superior navigation without technology is the example given for pigeons.",
+      "Sophisticated construction of complex structures is the example given for ants.",
+      "Advanced sonar for hunting in darkness is the example given for dolphins."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "7"
+    }
+  },
+  {
+    "id": "AI-058",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "When judging intelligence, which question falls under \"problem-solving and action\"?",
+    "options": [
+      "Does it seem well-informed and insightful about its world?",
+      "Can it adjust when it meets situations it has not seen before?",
+      "Can it solve problems effectively and reach its stated goals?",
+      "Does it generate new ideas and concepts of its own accord?"
+    ],
+    "answer": 2,
+    "explanation": "Problem-solving and action asks whether an entity can solve problems effectively and achieve the goals it sets out to reach. It is one of five lenses alongside knowledge and perception, communication, adaptability and learning, and creativity.",
+    "distractorNotes": [
+      "This question belongs to knowledge and perception.",
+      "This question belongs to adaptability and learning.",
+      "",
+      "This question belongs to creativity."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "6"
+    }
+  },
+  {
+    "id": "AI-059",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "What effect did frequent portrayals of AI in films and television have on the public?",
+    "options": [
+      "They drew in the funding that sped up early real-world AI research",
+      "They led people to see AI as an everyday, present-day technology",
+      "They made people picture AI mainly as software rather than robots",
+      "They raised awareness of AI but created unrealistic expectations"
+    ],
+    "answer": 3,
+    "explanation": "While real AI research moved slowly because of limited funding, popular culture kept the idea alive. This increased awareness but led to unrealistic expectations, and people pictured AI as robots and assumed it belonged to the future.",
+    "distractorNotes": [
+      "Real research was held back by funding limits; fiction did not supply the funding.",
+      "The public assumed AI was a futuristic technology, not a present-day one.",
+      "The public pictured AI as robots, not mainly as software.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "12"
+    }
+  },
+  {
+    "id": "AI-060",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "Why might people not realise the full extent of an AI system they are using?",
+    "options": [
+      "Most AI runs as one central program hidden behind a single interface",
+      "Narrow AI deliberately conceals its components to protect user trust",
+      "AI is spread across devices and services, and they touch only one part",
+      "General AI blends its functions so seamlessly that the separate parts vanish"
+    ],
+    "answer": 2,
+    "explanation": "Modern AI is distributed across many devices, services and applications. Users often interact with only one piece of this wider ecosystem, so they may not see the whole system at work.",
+    "distractorNotes": [
+      "The point made is the opposite: AI is distributed, not one central program.",
+      "Nothing suggests narrow AI hides its parts on purpose; the issue is distribution.",
+      "",
+      "Current systems are narrow AI, not general AI."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "14"
+    }
+  },
+  {
+    "id": "AI-061",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "scenario",
+    "question": "An insurer wants software that automatically reads thousands of handwritten claim forms and turns the writing into usable data. Which building block of narrow AI does this capability belong to?",
+    "options": [
+      "Computer vision",
+      "Natural language processing",
+      "Intelligent automation",
+      "Intelligent analytics"
+    ],
+    "answer": 0,
+    "explanation": "Text and handwriting recognition is listed under computer vision, alongside image processing and recognition and video processing. Reading handwriting is a visual recognition task before any language processing happens.",
+    "distractorNotes": [
+      "",
+      "NLP covers language generation, recognition and sentiment analysis, not reading handwriting from images.",
+      "Intelligent automation covers RPA, IoT, robotics and autonomous vehicles.",
+      "Intelligent analytics covers intelligent search, forecasting and anomaly detection."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "15"
+    }
+  },
+  {
+    "id": "AI-062",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "What characterises Generative AI as a subset of Machine Learning?",
+    "options": [
+      "It uses artificial neural networks that mimic how the human brain learns",
+      "It creates original artifacts that keep a likeness to the data it learned from",
+      "It focuses on dialogue with people through chatbots and virtual agents",
+      "It learns patterns from data without being explicitly programmed to"
+    ],
+    "answer": 1,
+    "explanation": "Generative AI learns a representation of artifacts from data and models, then uses it to produce brand-new, original artifacts that still resemble the original data or models.",
+    "distractorNotes": [
+      "This is Deep Learning.",
+      "",
+      "This is Conversational AI, a subset of NLP.",
+      "This is the general definition of Machine Learning."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "18"
+    }
+  },
+  {
+    "id": "AI-063",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "Conversational AI, which focuses on building chatbots and virtual agents, is described as a subset of which field?",
+    "options": [
+      "Natural Language Processing",
+      "Deep Learning and neural networks",
+      "Generative AI",
+      "Intelligent automation"
+    ],
+    "answer": 0,
+    "explanation": "Conversational AI is a subset of Natural Language Processing. It concentrates on chatbots or virtual agents that interact with humans in the form of dialogue.",
+    "distractorNotes": [
+      "",
+      "Deep Learning is a subset of ML using neural networks; Conversational AI is placed under NLP.",
+      "Generative AI is presented as a subset of ML that creates new artifacts.",
+      "Intelligent automation is a building block covering RPA, IoT and robotics."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "19"
+    }
+  },
+  {
+    "id": "AI-064",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "In the overview of AI applications across enterprise functions, code generation is listed under which function?",
+    "options": [
+      "Streamlining operations",
+      "IT security",
+      "Human resources",
+      "Marketing and sales"
+    ],
+    "answer": 1,
+    "explanation": "Code generation is grouped under IT security, together with cybersecurity and threat detection and predictive maintenance of IT assets.",
+    "distractorNotes": [
+      "Streamlining operations lists IPA, anomaly detection, supply chain optimisation and predictive maintenance.",
+      "",
+      "Human resources lists candidate screening, employee training and workforce planning.",
+      "Marketing and sales lists segmentation, recommendations and content generation, and sales forecasting."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "22"
+    }
+  },
+  {
+    "id": "AI-065",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "scenario",
+    "question": "A telecom operator wants AI to flag subscribers who are likely to cancel so that retention offers can go out early. Among enterprise AI applications, where does this use case sit?",
+    "options": [
+      "Finance and accounting, as financial forecasting and budgeting",
+      "Marketing and sales, as sales forecasting and lead scoring",
+      "Customer service and support, as predictive churn analytics",
+      "Business strategy, as risk assessment and mitigation"
+    ],
+    "answer": 2,
+    "explanation": "Predictive analytics for churn prediction is listed under customer service and support, alongside chatbots and sentiment analysis of feedback.",
+    "distractorNotes": [
+      "Financial forecasting concerns budgets, not predicting which customers will leave.",
+      "Lead scoring ranks prospects for sales, not existing customers at risk of leaving.",
+      "",
+      "Risk assessment in strategy concerns business decisions, not individual customer churn."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "22"
+    }
+  },
+  {
+    "id": "AI-066",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "Spotify's Discover Weekly playlist is credited with generating how many streams each month?",
+    "options": [
+      "Over 230 million",
+      "Around 2.3 million",
+      "Over 23 billion",
+      "Over 2.3 billion"
+    ],
+    "answer": 3,
+    "explanation": "Discover Weekly uses data on behaviour, listening patterns and preferences to build a personal playlist. It is credited with more than 2.3 billion streams a month, raising satisfaction and loyalty.",
+    "distractorNotes": [
+      "The figure is ten times larger than this.",
+      "The figure is in billions, not millions.",
+      "The figure is ten times smaller than this.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "24"
+    }
+  },
+  {
+    "id": "AI-067",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "What share of customer inquiries did Amazon's support chatbots resolve without human help?",
+    "options": [
+      "About 40%",
+      "About 63%",
+      "Over 75%",
+      "Nearly 90%"
+    ],
+    "answer": 2,
+    "explanation": "Amazon's chatbots and automated responses handled more than 75% of customer inquiries autonomously, giving faster responses and lower operating costs.",
+    "distractorNotes": [
+      "40% is the drop in unexpected breakdowns in the Toyota case.",
+      "63% is not the Amazon figure; the chatbots handled over 75%.",
+      "",
+      "The reported figure is over 75%, not over 90%."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "31"
+    }
+  },
+  {
+    "id": "AI-068",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "Which outcomes were reported for Hilton Hotels' AI chatbots for guest services?",
+    "options": [
+      "20% more positive feedback and 10% shorter check-in times",
+      "20% more online sales and 25% higher customer retention",
+      "12% higher satisfaction and 10% fewer service complaints",
+      "15% higher engagement and 10% better conversion rates"
+    ],
+    "answer": 0,
+    "explanation": "Hilton's chatbots for booking, check-in and activity recommendations led to a 20% rise in positive feedback and a 10% cut in check-in duration.",
+    "distractorNotes": [
+      "",
+      "These are the L'Oreal virtual consultation results.",
+      "These are the Delta Airlines predictive service results.",
+      "These are the Adobe personalised campaign results."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "26-30"
+    }
+  },
+  {
+    "id": "AI-069",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "scenario",
+    "question": "An airline's AI predicts which passengers may need extra help on a trip, such as those with tight connections. The team is deciding how support offers should reach passengers. Which approach reflects the UX contributions in the Delta case?",
+    "options": [
+      "Show mandatory pop-ups asking passengers to confirm each prediction",
+      "Route offers only through staff so passengers never see AI output",
+      "Attach a detailed model explanation to every support notification",
+      "Send timely, clear offers that do not intrude on the passenger"
+    ],
+    "answer": 3,
+    "explanation": "In the Delta case, UX contributed timely, clear and non-intrusive notifications or support offers based on AI predictions, integrated across channels for passengers and staff, with an empathetic, prioritised approach.",
+    "distractorNotes": [
+      "Mandatory confirmations would be intrusive, the opposite of the stated approach.",
+      "Delta integrated the system across all channels for both passengers and staff.",
+      "Heavy explanations on every alert would overwhelm rather than keep offers clear and light.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "28"
+    }
+  },
+  {
+    "id": "AI-070",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "scenario",
+    "question": "A car maker's AI detects that a vehicle's brakes will soon need attention. Designers must decide what the in-car alert should do. Which approach reflects the UX contributions in the Toyota predictive maintenance case?",
+    "options": [
+      "Show the raw sensor readings so that the driver can judge the level of risk without guidance",
+      "Give a clear, actionable alert, e.g. directing the driver to a nearby service centre",
+      "Deliver alerts through a separate app so the vehicle interface stays unchanged",
+      "Hold the alert until the next scheduled service so the driver is not alarmed"
+    ],
+    "answer": 1,
+    "explanation": "Toyota's UX contributions were clear, intuitive alerts, seamless integration into the existing vehicle interface without overwhelming the driver, and actionable recommendations such as guidance to nearby service centres.",
+    "distractorNotes": [
+      "Raw readings are neither clear nor actionable for a driver.",
+      "",
+      "The system was integrated into the vehicle's existing interface, not split out.",
+      "The aim is to flag issues in advance; delaying the alert defeats prediction."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "27"
+    }
+  },
+  {
+    "id": "AI-071",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "scenario",
+    "question": "A retailer's supply chain AI produces demand forecasts and supplier risk scores, but planners and store managers at different levels find the outputs hard to act on. Which UX contributions from the Nordstrom case apply?",
+    "options": [
+      "Restrict the outputs to senior analysts who are able to read and interpret the raw model data",
+      "Turn data into clear dashboards and alerts, and explain how key decisions are made",
+      "Replace the forecasts with fixed reorder rules that need no explanation to users",
+      "Hide the AI's role so that managers judge each forecast purely on its merits"
+    ],
+    "answer": 1,
+    "explanation": "In the Nordstrom case, UX simplified large datasets into dashboards, graphs and alerts, built trust by explaining how critical AI decisions are made, and made the system accessible to roles at all levels.",
+    "distractorNotes": [
+      "Nordstrom aimed for adoption across all levels, not only senior analysts.",
+      "",
+      "Dropping the AI forecasts removes the value rather than making it usable.",
+      "Transparency about how AI decisions are made was a stated UX contribution."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "32"
+    }
+  },
+  {
+    "id": "AI-072",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "scenario",
+    "question": "A utility company's app spots a likely billing error, corrects it and notifies the customer before they ever contact support. Which AI capability from the opportunity list does this illustrate?",
+    "options": [
+      "Predictive next best action",
+      "Real-time response",
+      "Decision support",
+      "Proactive resolution"
+    ],
+    "answer": 3,
+    "explanation": "Proactive resolution means anticipating and addressing issues before they arise or before the user raises them. Fixing the bill before the customer complains is a direct example.",
+    "distractorNotes": [
+      "Next best action guides users with intelligent suggestions about what to do, rather than fixing issues for them.",
+      "Real-time response is an instant reaction to user input or behaviour.",
+      "Decision support assists people in making decisions through large-scale data analysis.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "33"
+    }
+  },
+  {
+    "id": "AI-073",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "scenario",
+    "question": "An AI dashboard for clinicians displays every variable the model considered. Staff say they spend too long hunting for what matters before acting. Which UX intervention for AI-based systems addresses this?",
+    "options": [
+      "Present only relevant information and guide users through key actions",
+      "Add channels so clinicians can rate each recommendation for refinement",
+      "Audit the outputs for bias against particular groups of patients",
+      "Make the interface accessible to a wider range of users and devices"
+    ],
+    "answer": 0,
+    "explanation": "One stated UX role in AI systems is reducing mental effort by presenting only the relevant information and guiding users through key actions. That targets the overload the clinicians describe.",
+    "distractorNotes": [
+      "",
+      "Feedback channels help the system evolve but do not cut the current overload.",
+      "Bias checks support fairness, not the effort of finding key information.",
+      "Broad accessibility is valuable but does not address information overload."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "23"
+    }
+  },
+  {
+    "id": "AI-074",
+    "module": "AI",
+    "section": "Module 1: Overview of Artificial Intelligence",
+    "type": "factual",
+    "question": "The 1956 conference that launched AI brought together researchers from various disciplines. Which disciplines are named as examples?",
+    "options": [
+      "Linguistics and philosophy",
+      "Biology and neuroscience",
+      "Psychology and economics",
+      "Engineering and physics"
+    ],
+    "answer": 2,
+    "explanation": "The Dartmouth Conference explored how machines could simulate learning, language use and problem solving. It established AI as a field and drew researchers from disciplines such as psychology and economics.",
+    "distractorNotes": [
+      "Linguistics and philosophy are not the disciplines named.",
+      "Biology and neuroscience are not the disciplines named.",
+      "",
+      "Engineering and physics are not the disciplines named."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "11"
+    }
+  },
+  {
+    "id": "AI-075",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "Why did McDonald's end its trial of AI for taking drive-thru orders?",
+    "options": [
+      "A tribunal held it liable for prices that its AI had quoted",
+      "The AI made a false public accusation against a customer",
+      "The AI favoured certain customers because of biased training data",
+      "The AI often misheard orders, causing wrong items and frustration"
+    ],
+    "answer": 3,
+    "explanation": "The drive-thru AI frequently misunderstood orders and added incorrect items, including a viral case where it kept adding Chicken McNuggets. Accuracy problems and customer frustration ended the trial.",
+    "distractorNotes": [
+      "This is the Air Canada chatbot case.",
+      "This resembles the Grok hallucination case, which involved a basketball player.",
+      "Bias was not the stated problem in the McDonald's trial.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "41"
+    }
+  },
+  {
+    "id": "AI-076",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "What is the likely cause given for Grok falsely claiming that a basketball player had broken windows in Sacramento?",
+    "options": [
+      "It was trained on historical arrest records that named him wrongly",
+      "It was fed a fabricated policy document by a malicious user",
+      "It misread posts that used \"throwing bricks\" to describe his poor game",
+      "It confused two players with similar names in the news data it was trained on"
+    ],
+    "answer": 2,
+    "explanation": "The false accusation appears to be a hallucination. Grok probably misinterpreted social media posts that used the phrase \"throwing bricks\" to describe Klay Thompson's poor shooting in his last game for the Warriors.",
+    "distractorNotes": [
+      "Historical arrest data is linked to predictive policing bias, not this case.",
+      "No fabricated document is involved; the error came from misreading posts.",
+      "",
+      "Name confusion is not the explanation given."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "42"
+    }
+  },
+  {
+    "id": "AI-077",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "Which example of AI bias in healthcare is cited?",
+    "options": [
+      "Diagnosis systems gave lower accuracy for black patients than white",
+      "Diagnosis tools recommended costlier treatments to older patients",
+      "Triage chatbots misread patients who spoke with regional accents",
+      "Imaging tools marked women's scans as healthy far more often"
+    ],
+    "answer": 0,
+    "explanation": "Computer-aided diagnosis (CAD) systems were found to return less accurate results for black patients than for white patients, a high-profile case of AI bias.",
+    "distractorNotes": [
+      "",
+      "No treatment-cost bias is cited for healthcare.",
+      "Accent-related triage errors are not among the cited examples.",
+      "A gender-based imaging error is not the cited healthcare example."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "44"
+    }
+  },
+  {
+    "id": "AI-078",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "What bias was observed when Midjourney created images of people in specialised professions?",
+    "options": [
+      "Younger people shown in those roles were always women",
+      "Older people shown in those roles were always men",
+      "Only men appeared, whatever the age requested",
+      "Women appeared only in junior or support roles"
+    ],
+    "answer": 1,
+    "explanation": "Midjourney showed both younger and older people, but the older ones were always men. This reinforced a gendered bias about women's roles in the workplace.",
+    "distractorNotes": [
+      "The pattern concerned older figures always being men, not younger figures being women.",
+      "",
+      "Both younger and older people appeared; the bias showed in who the older ones were.",
+      "The cited pattern was about age and gender, not seniority of role."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "44"
+    }
+  },
+  {
+    "id": "AI-079",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "scenario",
+    "question": "A city is considering an AI tool that forecasts where crime is likely, trained on past arrest records. A UX researcher on the review panel raises a concern. Which risk has been identified for tools of this kind?",
+    "options": [
+      "They can reinforce existing racial profiling found in historical arrest data",
+      "They tend to hallucinate incidents by misreading slang in public social media posts",
+      "They lose accuracy because crime records are too sparse to learn from",
+      "They expose officers' personal data through on-device processing"
+    ],
+    "answer": 0,
+    "explanation": "Predictive policing tools often rely on historical arrest data, which can carry forward patterns of racial profiling and disproportionate targeting of minority communities.",
+    "distractorNotes": [
+      "",
+      "Misreading slang describes the Grok hallucination, not predictive policing.",
+      "Data sparsity is not the risk identified.",
+      "On-device processing is a privacy safeguard, not a policing risk."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "44"
+    }
+  },
+  {
+    "id": "AI-080",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "Among the shifts AI brings to human-centered systems, what does human-machine hybrid intelligence replace?",
+    "options": [
+      "Simple human-computer interaction",
+      "Isolated human intelligence",
+      "User interface usability",
+      "Rule-based expert systems"
+    ],
+    "answer": 1,
+    "explanation": "One shift is from isolated human intelligence to hybrid intelligence, where machines add cognitive skills like learning and reasoning to human intelligence. The other shifts are from simple interaction to human-led collaboration, and from UI usability to explainable AI.",
+    "distractorNotes": [
+      "Simple interaction gives way to human-led collaboration with autonomous agents.",
+      "",
+      "UI usability gives way to explainable AI (XAI).",
+      "Rule-based expert systems are not one of the shifts described."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "45"
+    }
+  },
+  {
+    "id": "AI-081",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "In the user-technology-ethics framework for HCAI, what does the user-focused perspective ensure?",
+    "options": [
+      "AI addresses fairness, privacy and human values",
+      "Human and machine intelligence combine to lift potential",
+      "AI systems stay controllable, intuitive and transparent",
+      "AI runs with minimal human intervention or oversight"
+    ],
+    "answer": 2,
+    "explanation": "The user perspective in the HCAI framework keeps AI systems controllable, intuitive and transparent. The technology perspective combines human and machine intelligence, and the ethics perspective covers fairness, privacy and human values.",
+    "distractorNotes": [
+      "This is the ethical dimension of the framework.",
+      "This is the technology perspective.",
+      "",
+      "Minimal human intervention describes agentic AI, not the user perspective of HCAI."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "46"
+    }
+  },
+  {
+    "id": "AI-082",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "In the HCAI view of autonomous vehicle systems, which concerns belong to the broadest, sociotechnical level?",
+    "options": [
+      "Coordination among vehicles and with intelligent traffic networks",
+      "Coordination between the driver and the onboard AI in each car",
+      "Collision detection and emergency braking inside each vehicle",
+      "Ethical and safety standards, public awareness, privacy and governance"
+    ],
+    "answer": 3,
+    "explanation": "The outermost, sociotechnical level of the autonomous vehicle example covers ethics and safety standards, public awareness, behaviour adaptation, data privacy, security and governance.",
+    "distractorNotes": [
+      "This is the intelligent ecosystem level.",
+      "This is the individual human-AI system level.",
+      "In-vehicle safety features are not the sociotechnical concerns listed.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "47-48"
+    }
+  },
+  {
+    "id": "AI-083",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "Into how many categories do the HCAI design guiding principles fall?",
+    "options": [
+      "Five",
+      "Six",
+      "Eight",
+      "Twelve"
+    ],
+    "answer": 2,
+    "explanation": "The HCAI guiding principles are grouped into eight categories: transparency and explainability, user control and empowerment, ethical alignment, user experience, human augmentation and collaboration, safety and robustness, accountability, and sustainability.",
+    "distractorNotes": [
+      "Five is too few; there are eight categories.",
+      "Six is too few; there are eight categories.",
+      "",
+      "Twelve is too many; there are eight categories."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "49"
+    }
+  },
+  {
+    "id": "AI-084",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "Tesla's Autopilot, with its intuitive interface and real-time alerts that build driver trust, is used to illustrate which HCAI guiding principle?",
+    "options": [
+      "User Experience",
+      "Safety and Robustness",
+      "Accountability",
+      "Transparency and Explainability"
+    ],
+    "answer": 0,
+    "explanation": "Tesla Autopilot is the example for the User Experience principle: interactions that are engaging, user-friendly, inclusive and matched to user needs, with an intuitive interface and real-time alerts that build trust and confidence.",
+    "distractorNotes": [
+      "",
+      "Safety and Robustness is illustrated by ADAS in Volvo buses.",
+      "Accountability is illustrated by GPT-3 safety mitigations and Facebook's moderation governance.",
+      "Transparency is illustrated by IBM Watson and Google's XAI tools."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "57"
+    }
+  },
+  {
+    "id": "AI-085",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "scenario",
+    "question": "A bus operator adds AI that watches the road through cameras, sensors and radar, brakes automatically when a collision looms and keeps working in heavy rain or traffic. Which HCAI guiding principle does this mainly serve?",
+    "options": [
+      "User Experience",
+      "Accountability",
+      "Human Augmentation and Collaboration",
+      "Safety and Robustness"
+    ],
+    "answer": 3,
+    "explanation": "Safety and Robustness focuses on user safety and dependable performance across situations. The ADAS example in Volvo buses uses collision detection, emergency braking and lane-keeping that adapt to bad weather and heavy traffic.",
+    "distractorNotes": [
+      "User Experience concerns engaging, intuitive interactions rather than accident prevention.",
+      "Accountability concerns keeping humans answerable for AI outcomes.",
+      "Augmentation amplifies a human's skills while they stay in control; here the focus is preventing accidents.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "59"
+    }
+  },
+  {
+    "id": "AI-086",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "According to the HCAI principles, robustness through predictability is built by doing what?",
+    "options": [
+      "Disclosing the sources of the data used to train the AI model",
+      "Keeping the system's behaviour consistent across different scenarios",
+      "Letting users report inaccurate information and suggest edits",
+      "Monitoring the AI system continuously to detect and fix issues"
+    ],
+    "answer": 1,
+    "explanation": "Predictability comes from maintaining consistent behaviour across scenarios. Microsoft Office 365 is the example, offering consistent AI grammar checks and smart suggestions across its products.",
+    "distractorNotes": [
+      "Disclosing data sources is data provenance, part of transparency.",
+      "",
+      "Reporting and suggesting edits is a feedback mechanism for user control.",
+      "Continuous monitoring is accountability through governance."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "60-61"
+    }
+  },
+  {
+    "id": "AI-087",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "What does the Accountability principle in HCAI establish?",
+    "options": [
+      "Settings that let users customise AI behaviour and their own preferences",
+      "Frameworks that keep humans, such as operators, answerable for AI outcomes",
+      "Toolkits that let developers measure and reduce bias in their models",
+      "Systems that amplify human skills while the person stays fully in charge"
+    ],
+    "answer": 1,
+    "explanation": "Accountability means setting up responsible AI frameworks so that humans, such as operators, are accountable for the actions and outcomes of AI systems. Safety mitigations and usage guidelines for GPT-3 are the example.",
+    "distractorNotes": [
+      "Customisation belongs to User Control and Empowerment.",
+      "",
+      "Bias toolkits such as Fairlearn belong to Ethical Alignment (fairness).",
+      "This describes Human Augmentation and Collaboration."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "62"
+    }
+  },
+  {
+    "id": "AI-088",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "scenario",
+    "question": "A social platform launches an AI content moderation model and plans to leave it running untouched. A reviewer argues this falls short of accountability through governance. What does governance call for?",
+    "options": [
+      "A single ethics review that is signed off once before launch",
+      "An option for each individual user to switch the AI moderation model off for themselves",
+      "Publication of the data sources used to train the moderation model",
+      "Continuous surveillance of the AI to catch issues, with regular updates"
+    ],
+    "answer": 3,
+    "explanation": "Accountability through governance means continuously monitoring AI systems to detect and address issues. Facebook's AI moderation, with regular updates to improve accuracy, is the example.",
+    "distractorNotes": [
+      "A one-off review is not continuous surveillance.",
+      "User opt-outs relate to user control, not governance.",
+      "Publishing data sources is data provenance for transparency.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "63"
+    }
+  },
+  {
+    "id": "AI-089",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "Which of these is posed as a challenge in implementing HCAI systems?",
+    "options": [
+      "Balancing innovation with privacy, data collection and user control",
+      "Cutting the cost of training large models so HCAI becomes affordable",
+      "Replacing human decision makers at each stage of AI development",
+      "Making AI-written content impossible to tell apart from human writing"
+    ],
+    "answer": 0,
+    "explanation": "One stated challenge is how to balance AI's potential for innovation against privacy, data collection and user control. Others include responsible governance, empowering individuals, and preserving human control at every stage.",
+    "distractorNotes": [
+      "",
+      "Training cost is not among the challenges listed.",
+      "The challenge is to preserve human control at every stage, not replace it.",
+      "Indistinguishable AI writing is not posed as an HCAI challenge."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "64"
+    }
+  },
+  {
+    "id": "AI-090",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "In the lifecycle stages for building a large language model, which stage comes immediately after training and fine-tuning?",
+    "options": [
+      "Deployment",
+      "Model selection and architecture design",
+      "Evaluation and validation",
+      "Monitoring and improvement"
+    ],
+    "answer": 2,
+    "explanation": "The LLM lifecycle runs from problems and requirements, to data collection and preparation, model selection and architecture design, training and fine-tuning, evaluation and validation, deployment, and finally monitoring and improvement.",
+    "distractorNotes": [
+      "Deployment follows evaluation and validation.",
+      "Model selection comes before training.",
+      "",
+      "Monitoring and improvement is the last stage, after deployment."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "66"
+    }
+  },
+  {
+    "id": "AI-091",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "In the technical LLM lifecycle, what is the main purpose of the monitoring and improvement stage?",
+    "options": [
+      "Testing on standard benchmarks while probing for vulnerabilities",
+      "Choosing scalable architectures for performance and memory use",
+      "Defining requirements for model output, accuracy and speed",
+      "Tracking model performance to spot drift and update the model"
+    ],
+    "answer": 3,
+    "explanation": "In the monitoring and improvement stage, model performance is tracked to identify drift, and the model is updated to maintain quality.",
+    "distractorNotes": [
+      "This is the evaluation and validation stage.",
+      "This is the model selection and architecture design stage.",
+      "This is the problems and requirements stage.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "66"
+    }
+  },
+  {
+    "id": "AI-092",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "In the suggested HCD process for an LLM, what is recommended at the model selection and architecture design stage?",
+    "options": [
+      "Use inclusive, fair training data and apply human oversight to strip out harmful content",
+      "Add human feedback loops and thorough ethical reviews during model tuning",
+      "Prefer explainable architectures and build in human-in- or on-the-loop oversight",
+      "Tell users about changes in responses and validate each update with them"
+    ],
+    "answer": 2,
+    "explanation": "At model selection, the HCD process recommends architectures that prioritise explainability, human-in-the-loop (HITL) or human-on-the-loop (HOTL) oversight, and support for multimodal inputs.",
+    "distractorNotes": [
+      "This belongs to data collection and preparation.",
+      "This belongs to training and fine-tuning.",
+      "",
+      "This belongs to monitoring and improvement."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "67"
+    }
+  },
+  {
+    "id": "AI-093",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "scenario",
+    "question": "A team has a working LLM-based assistant and is about to validate it before release. The engineers plan to rely only on standard technical benchmarks. What does the suggested HCD process add at this stage?",
+    "options": [
+      "Iterative testing with real users on interpretability, relevance and ethical impact",
+      "Choosing a model architecture that puts explainability ahead of raw technical performance",
+      "Balancing the multimodal training data so it does not produce skewed outputs",
+      "Defining value-driven goals such as transparency and fairness with stakeholders"
+    ],
+    "answer": 0,
+    "explanation": "For evaluation and validation, the HCD process adds iterative testing with real users using user-centered metrics such as interpretability, relevance and ethical impact, and checks prompt response quality, usability and fairness.",
+    "distractorNotes": [
+      "",
+      "Architecture choice happens at the earlier model selection stage.",
+      "Balancing multimodal data happens at data collection and preparation.",
+      "Value-driven goals are set at the problems and requirements stage."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "67"
+    }
+  },
+  {
+    "id": "AI-094",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "scenario",
+    "question": "After an update to an LLM chatbot, users notice that its answers have changed in style and scope, and some feel misled. Under the suggested HCD process for monitoring and improvement, what should the team have done?",
+    "options": [
+      "Rolled back to the original training data to prevent any model drift",
+      "Informed users about the changes and validated the update with them",
+      "Re-run the standard technical benchmarks before releasing the update",
+      "Removed prompt customisation so that every output stays uniform"
+    ],
+    "answer": 1,
+    "explanation": "In monitoring and improvement, the HCD process calls for engaging users for feedback, watching for ethical and cultural issues, telling users about changes in prompt responses or multimodal performance, and validating updates with users.",
+    "distractorNotes": [
+      "Rolling back data is not the HCD recommendation; communication and validation with users are.",
+      "",
+      "Technical benchmarks alone are the engineering view, not the human-centered addition.",
+      "Prompt customisation is something the HCD process wants to provide, not remove."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "67"
+    }
+  },
+  {
+    "id": "AI-095",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "In the suggested HCD process for an LLM, what happens at the problems and requirements stage?",
+    "options": [
+      "Users and stakeholders help set human-centered goals like ethics, safety and social impact",
+      "The team pre-trains and fine-tunes the model for high accuracy and alignment with ethical norms",
+      "The team collects and preprocesses large datasets that represent general language use",
+      "The team chooses scalable model architectures with a focus on memory efficiency"
+    ],
+    "answer": 0,
+    "explanation": "At the start, the HCD process engages users and stakeholders to set human-centered objectives such as ethics, safety and social impact, and defines value goals like transparency and fairness with UX targets such as accessibility.",
+    "distractorNotes": [
+      "",
+      "This is the technical training and fine-tuning stage.",
+      "This is the technical data collection and preparation stage.",
+      "This is the technical model selection stage."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "67"
+    }
+  },
+  {
+    "id": "AI-096",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "scenario",
+    "question": "A company's email system uses AI to move junk messages into a separate folder automatically. In the comparison of traditional, generative and agentic AI, where does this system sit?",
+    "options": [
+      "Generative AI",
+      "Traditional AI",
+      "Agentic AI",
+      "Artificial General AI"
+    ],
+    "answer": 1,
+    "explanation": "Spam filters are given as an example of traditional AI, along with basic chatbots and recommendation engines. Generative AI includes ChatGPT and DALL-E, and agentic AI pursues complex goals autonomously.",
+    "distractorNotes": [
+      "Generative AI creates new content; a spam filter only classifies messages.",
+      "",
+      "Agentic AI manages multiple complex goals autonomously, which a spam filter does not.",
+      "AGI is general intelligence; a spam filter is a narrow, single-task system."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "70"
+    }
+  },
+  {
+    "id": "AI-097",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "How do agentic AI systems make contextual decisions and improve over time?",
+    "options": [
+      "Through explicit rules written by domain experts",
+      "Through constant human supervision of each goal",
+      "Through reinforcement learning and meta-learning",
+      "Through supervised labelling of every decision made"
+    ],
+    "answer": 2,
+    "explanation": "Independent decision-making in agentic AI relies on reinforcement learning and meta-learning, which let the system make contextual decisions and improve over time.",
+    "distractorNotes": [
+      "Hand-written rules would not let the system adapt and improve on its own.",
+      "Agentic AI is defined by working without constant human supervision.",
+      "",
+      "Per-decision labelling is not the mechanism named."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "70"
+    }
+  },
+  {
+    "id": "AI-098",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "Which applications of agentic AI are named for the finance sector?",
+    "options": [
+      "Predictive maintenance and optimisation of production processes",
+      "Autonomous patient monitoring and early warning of deterioration",
+      "Disaster management, adaptive software and personalised medicine",
+      "Algorithmic trading, fraud detection and tailored investment strategies"
+    ],
+    "answer": 3,
+    "explanation": "In finance, agentic AI supports algorithmic trading, fraud detection and tailored investment strategies.",
+    "distractorNotes": [
+      "These are the manufacturing applications.",
+      "These are healthcare applications.",
+      "These are listed as emerging areas.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "71"
+    }
+  },
+  {
+    "id": "AI-099",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "What was the global AI agents market valued at in 2024?",
+    "options": [
+      "USD 45.8 billion",
+      "USD 540 million",
+      "USD 5.40 billion",
+      "USD 5.40 trillion"
+    ],
+    "answer": 2,
+    "explanation": "The global AI agents market was valued at USD 5.40 billion in 2024, with fast growth projected to 2030 driven by demand for automation, NLP advances and personalisation.",
+    "distractorNotes": [
+      "45.8 is the projected CAGR percentage, not the market value.",
+      "This is ten times smaller than the stated value.",
+      "",
+      "This is a thousand times the stated value."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "72"
+    }
+  },
+  {
+    "id": "AI-100",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "Among the areas where UX can contribute to agentic AI, what does \"personification\" involve?",
+    "options": [
+      "Building personas for AI agents that use digital channels for their humans",
+      "Giving each agent a human name and voice so that users trust it more",
+      "Making agentic systems usable for diverse users, including disabled users",
+      "Simplifying the front end of complex multi-agent workflows for users"
+    ],
+    "answer": 0,
+    "explanation": "Personification means helping build personas for the different types of AI agents that will use digital channels on behalf of their human personas.",
+    "distractorNotes": [
+      "",
+      "Branding an agent with a human name is not what personification means here.",
+      "This is the accessibility contribution.",
+      "This is the managing complexity contribution."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "74"
+    }
+  },
+  {
+    "id": "AI-101",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "scenario",
+    "question": "An AI agent that files expense claims for employees sometimes submits a claim under the wrong category. The design team wants to plan for such cases before launch. Which UX contribution to agentic AI does this fall under?",
+    "options": [
+      "Managing complexity",
+      "Building trust",
+      "Personification",
+      "Error handling"
+    ],
+    "answer": 3,
+    "explanation": "Error handling means pre-empting and designing for situations where the AI makes mistakes or fails to meet user expectations, which is exactly what the team is planning for.",
+    "distractorNotes": [
+      "Managing complexity simplifies intricate workflows and multi-agent interactions.",
+      "Building trust helps users understand how the agent makes decisions.",
+      "Personification builds personas for AI agents acting for humans.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "74"
+    }
+  },
+  {
+    "id": "AI-102",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "scenario",
+    "question": "A logistics platform runs several AI agents that negotiate with carriers, schedule pickups and reroute shipments. Operations staff find the interplay between the agents bewildering. Which UX contribution is most relevant?",
+    "options": [
+      "Personification by creating personas for each agent's human owner",
+      "Managing complexity by simplifying the front end of multi-agent workflows",
+      "Accessibility by making the system usable for staff with disabilities",
+      "Error handling by designing ahead for the cases where an individual agent fails"
+    ],
+    "answer": 1,
+    "explanation": "Managing complexity means simplifying the front end of the intricate workflows and multi-agent interactions typical of agentic systems, which matches the staff's confusion.",
+    "distractorNotes": [
+      "Personification builds personas for agents, not a clearer view of their interplay.",
+      "",
+      "Accessibility is not the problem described.",
+      "No agent failure is described; the issue is understanding the overall workflow."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "74"
+    }
+  },
+  {
+    "id": "AI-103",
+    "module": "AI",
+    "section": "Module 2: Human-Centered and Agentic AI Systems",
+    "type": "factual",
+    "question": "According to the discussion of challenges in designing AI agents, at what level do most of those challenges sit?",
+    "options": [
+      "The user interface and interaction level",
+      "The engineering and architecture level",
+      "The regulatory and legal compliance level",
+      "The data collection and labelling level"
+    ],
+    "answer": 1,
+    "explanation": "Most challenges in designing AI agents are at the engineering and architecture level. The open question posed is how HCD principles can be used for seamless integration with humans in or on the loop.",
+    "distractorNotes": [
+      "The interface level is where UX can contribute, but most challenges are said to be in engineering and architecture.",
+      "",
+      "Regulation is not given as the main level.",
+      "Data labelling is not given as the main level."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "73"
+    }
+  },
+  {
+    "id": "AI-104",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "factual",
+    "question": "Which statement reflects the current state of best-practice guidance on prompt engineering?",
+    "options": [
+      "Documentation from AI platform vendors is the one authoritative source",
+      "Academic HCI research has already produced a fixed, standard rule set",
+      "An international standards body sets the official prompting practices",
+      "No single definitive source exists yet; insights come from several communities"
+    ],
+    "answer": 3,
+    "explanation": "A definitive, static source for prompting best practice is still emerging. Useful guidance comes from UX firms experimenting with AI, AI developer communities, HCI and NLP research, and AI platform documentation.",
+    "distractorNotes": [
+      "Platform documentation is one source among several, not the only authority.",
+      "Academic research contributes insights but has not fixed a standard rule set.",
+      "No standards body is named as setting prompting practice.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "83"
+    }
+  },
+  {
+    "id": "AI-105",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "factual",
+    "question": "Why is the number of people with low prompt-writing skills likely higher than the number with low reading literacy?",
+    "options": [
+      "Writing is generally harder than reading",
+      "Most AI tools accept prompts only in English",
+      "AI tools reject prompts containing typos",
+      "Literacy rates are falling in rich nations"
+    ],
+    "answer": 0,
+    "explanation": "Prompt-driven AI relies on writing detailed, descriptive prompts. Since writing is generally considered harder than reading, more people are likely to lack the articulation skills for prompting than lack reading literacy.",
+    "distractorNotes": [
+      "",
+      "Language restrictions are not the reason given.",
+      "Spelling errors are not part of the argument.",
+      "No trend of falling literacy is cited."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "84"
+    }
+  },
+  {
+    "id": "AI-106",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "factual",
+    "question": "Which prompt augmentation feature is associated with Perplexity?",
+    "options": [
+      "A dropdown for specifying camera movements in video",
+      "A parameterised UI for setting a query's parameters",
+      "Related prompts that help users build on their query",
+      "Themed style galleries for visualising a requirement"
+    ],
+    "answer": 2,
+    "explanation": "Perplexity's related prompts feature shows progressive and related prompts that help users build on their query, an example of prompt augmentation.",
+    "distractorNotes": [
+      "The camera movement dropdown is the prompt builder in Kling.",
+      "The parameterised UI is in ChatGPT Canvas.",
+      "",
+      "Style galleries are the Runway example."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "85"
+    }
+  },
+  {
+    "id": "AI-107",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "scenario",
+    "question": "A team building an AI image tool finds that many users cannot describe in words the visual style they want. Which design approach applies the idea of prompt augmentation?",
+    "options": [
+      "Raise the prompt character limit so users can write a longer request",
+      "Publish a guide that teaches users how to write more descriptive prompts",
+      "Generate many random images and let users keep whichever they like",
+      "Offer themed style galleries users can pick from to shape the prompt"
+    ],
+    "answer": 3,
+    "explanation": "Prompt augmentation features enhance or expand a user's prompt so the AI understands their intent. Style galleries, as in Runway, let users show what they want visually instead of describing it.",
+    "distractorNotes": [
+      "A longer limit still depends on the user's ability to articulate the style.",
+      "A guide puts the burden back on writing skill rather than augmenting the prompt.",
+      "Random generation does not help the AI understand the user's intent.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "85"
+    }
+  },
+  {
+    "id": "AI-108",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "factual",
+    "question": "In the study of AI's effect on performance, how did teams without AI compare with individuals working without AI?",
+    "options": [
+      "Individuals outperformed teams on most of the problems",
+      "There was no meaningful difference between the two",
+      "Teams outperformed individuals by a measurable margin",
+      "Teams did better only on the top-10% quality solutions"
+    ],
+    "answer": 2,
+    "explanation": "Teams without AI beat individuals without AI by a measurable margin, which reinforces the value of teamwork. AI then let individuals match those traditional teams.",
+    "distractorNotes": [
+      "The study found the opposite: teams did better.",
+      "The difference was measurable, not negligible.",
+      "",
+      "The top-10% advantage was found for teams using AI, not teams without it."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "79"
+    }
+  },
+  {
+    "id": "AI-109",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "factual",
+    "question": "In the same performance study, how did teams using AI compare with individuals using AI on overall performance?",
+    "options": [
+      "Teams scored highest, but not significantly above individuals with AI",
+      "Teams scored far higher than individuals with AI on every measure",
+      "Individuals with AI outscored teams with AI on overall performance",
+      "Both groups scored below traditional teams that worked without AI"
+    ],
+    "answer": 0,
+    "explanation": "Teams with AI achieved the highest overall performance, but their results were not significantly different from those of individuals with AI. Their clearer edge appeared in exceptional, top-tier solutions.",
+    "distractorNotes": [
+      "",
+      "The difference in overall results was not significant.",
+      "Teams with AI scored highest overall, not lower.",
+      "Both AI groups did at least as well as traditional teams."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "79"
+    }
+  },
+  {
+    "id": "AI-110",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "factual",
+    "question": "Which emotional effect was reported for individuals using AI at work?",
+    "options": [
+      "Higher enthusiasm, but also noticeably higher anxiety levels",
+      "Lower anxiety and frustration than those working without AI",
+      "Emotions similar to solo work, and below those of human teams",
+      "Lower energy because their tasks felt less challenging overall"
+    ],
+    "answer": 1,
+    "explanation": "People using AI reported more excitement, energy and enthusiasm, and less anxiety and frustration. Their emotional experience was comparable to or better than that of people working in human teams.",
+    "distractorNotes": [
+      "Anxiety was lower, not higher, for AI users.",
+      "",
+      "Their emotions were comparable to or better than those in human teams.",
+      "Energy was reported as higher, not lower."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "81"
+    }
+  },
+  {
+    "id": "AI-111",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "factual",
+    "question": "According to the Microsoft study of knowledge workers, how does critical thinking shift when people use GenAI?",
+    "options": [
+      "From gathering information to verifying it",
+      "From verifying information to gathering it",
+      "From oversight to carrying out the task",
+      "From integrating AI output to solving problems directly"
+    ],
+    "answer": 0,
+    "explanation": "The study found effort shifts from gathering information to verifying it, from solving problems directly to integrating AI responses, and from executing tasks to overseeing them.",
+    "distractorNotes": [
+      "",
+      "This reverses the direction found in the study.",
+      "The shift runs from task execution to oversight, not the other way.",
+      "The shift runs from direct problem solving to integrating AI responses."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "82"
+    }
+  },
+  {
+    "id": "AI-112",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "factual",
+    "question": "The Microsoft study suggests GenAI tools should support critical thinking by addressing which user limitations?",
+    "options": [
+      "Literacy, articulation and vocabulary",
+      "Awareness, motivation and ability",
+      "Trust, confidence and dependency",
+      "Speed, accuracy and consistency"
+    ],
+    "answer": 1,
+    "explanation": "The study recommends that GenAI tools facilitate critical thinking by addressing limitations in users' awareness, motivation and ability.",
+    "distractorNotes": [
+      "These relate to the articulation barrier in prompting, not this study's recommendation.",
+      "",
+      "Confidence and dependency are findings of the study, not the limitations to address.",
+      "These are output qualities, not user limitations."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "82"
+    }
+  },
+  {
+    "id": "AI-113",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "scenario",
+    "question": "A designer asks an AI for minimalist UI ideas for a health tracker and gets bland, near-identical concepts. She wants ideas that stay on brief but include some surprise. Which prompting practice fits best?",
+    "options": [
+      "Ask the AI to explain the reasoning behind each of the minimalist concepts it has produced",
+      "Assign the AI a persona, such as a senior visual designer, before asking again",
+      "Combine constraints with freedom: three minimalist ideas plus one unconventional feature",
+      "Break the request into separate prompts covering each screen of the app"
+    ],
+    "answer": 2,
+    "explanation": "Being specific, clear and detailed includes combining constraints and freedom in the prompt. Asking for minimalist ideas but with one unconventional feature keeps the brief while inviting novelty.",
+    "distractorNotes": [
+      "Reasoning helps evaluate ideas but does not make them more varied.",
+      "A persona sets tone and perspective but does not directly add creative latitude.",
+      "",
+      "Breaking down a task helps with complex requests, not with bland output."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "86"
+    }
+  },
+  {
+    "id": "AI-114",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "scenario",
+    "question": "A designer asks an AI for \"usability considerations for a prescription ordering app\" and gets generic advice that could apply to any app. The real audience is elderly people with limited tech experience. Which prompting practice addresses this?",
+    "options": [
+      "Define the desired format and length of the response",
+      "Set a formal tone and assign the AI an expert persona",
+      "Use open-ended prompting to explore extreme scenarios",
+      "Give context on the intended users and the product"
+    ],
+    "answer": 3,
+    "explanation": "Providing context means giving the AI the background it needs, such as the intended users, the product and the business goals. Stating that users are elderly with limited tech experience makes the advice specific.",
+    "distractorNotes": [
+      "Format controls how the answer is laid out, not how relevant it is.",
+      "Tone and persona shape voice, but without user details the advice stays generic.",
+      "Open-ended prompting broadens creativity rather than targeting a specific audience.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "87"
+    }
+  },
+  {
+    "id": "AI-115",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "scenario",
+    "question": "A researcher gets a first-draft persona from an AI that is generic but broadly on target. What does the iterating and refining practice suggest doing next?",
+    "options": [
+      "Discard the draft and write a much longer prompt from the very beginning",
+      "Accept the draft, since a first AI output is usually of final quality",
+      "Follow up asking for specifics, such as frustrations with the current app",
+      "Switch to a different AI tool and compare the two drafts side by side"
+    ],
+    "answer": 2,
+    "explanation": "AI responses are a foundation to build on. Iteration means adjusting requests based on the first attempt, for example asking the AI to add concrete frustrations with the current mobile app.",
+    "distractorNotes": [
+      "Starting over wastes a usable foundation; the guidance is to refine it.",
+      "First outputs are treated as foundational, not final.",
+      "",
+      "Comparing tools is not the refinement practice described."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "91"
+    }
+  },
+  {
+    "id": "AI-116",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "scenario",
+    "question": "A UX lead asks an AI for three information architecture options for an e-commerce site. They arrive as bare lists, and she cannot tell which one to pursue. Which prompting practice would help most?",
+    "options": [
+      "Ask the AI to explain the rationale behind each structure",
+      "Set a friendly, casual tone for the AI's response",
+      "Ask for the three structures in a table format",
+      "Open the prompt to unusual or extreme scenarios"
+    ],
+    "answer": 0,
+    "explanation": "Asking the AI for its reasoning gives insight into its decision-making. Requesting the rationale behind each IA structure gives the lead a basis to compare them.",
+    "distractorNotes": [
+      "",
+      "Tone affects voice, not the basis for choosing between options.",
+      "A table changes layout but still gives no rationale.",
+      "Extreme scenarios broaden ideas rather than explain these options."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "92"
+    }
+  },
+  {
+    "id": "AI-117",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "scenario",
+    "question": "A product manager asks an AI to suggest features for a food delivery app and receives vague, generic ideas. Which change to the prompt would best steer the AI toward the type of features wanted?",
+    "options": [
+      "Ask the AI to give the answer as bullet points with a strict word limit for each one",
+      "Tell the AI to take on the persona of a seasoned UX researcher",
+      "Break the request into one prompt for each screen of the app",
+      "Include an example, such as personalised recommendations and live order tracking"
+    ],
+    "answer": 3,
+    "explanation": "Using examples within prompts steers the AI toward the specific kind of output wanted. Naming features like personalised recommendations and live tracking, as a known app offers, signals the level and type expected.",
+    "distractorNotes": [
+      "Format controls layout and length, not the type of ideas.",
+      "A persona changes perspective but does not show the kind of feature wanted.",
+      "Breaking down helps complex tasks but does not clarify the target type of feature.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "92"
+    }
+  },
+  {
+    "id": "AI-118",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "factual",
+    "question": "Under open-ended prompting, who remains responsible for the final refinement and validation of AI output?",
+    "options": [
+      "The AI tool, through self-checking",
+      "The human expert using the tool",
+      "The provider of the AI platform",
+      "The end users of the final product"
+    ],
+    "answer": 1,
+    "explanation": "Open-ended prompts encourage creative ideas, drafts and summaries, and asking about unusual or extreme cases gives fuller answers. Final refinement and validation still rest with the human expert.",
+    "distractorNotes": [
+      "The AI generates output; validation is a human responsibility.",
+      "",
+      "Platform providers are not given this responsibility.",
+      "End users are not responsible for validating the designer's AI output."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "93"
+    }
+  },
+  {
+    "id": "AI-119",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "factual",
+    "question": "How are AI-generated data-driven personas positioned in the design process?",
+    "options": [
+      "As finished personas ready to drive design decisions directly",
+      "As a starting point to build into detailed, empathetic personas",
+      "As a replacement for interviews and observation with real users",
+      "As statistical segments that should not be treated as personas at all"
+    ],
+    "answer": 1,
+    "explanation": "Data-driven personas extracted by AI from numerical data give structured representations of user groups. They are a starting point to be reviewed, validated and enriched with expectations, values, pain points and routines.",
+    "distractorNotes": [
+      "They need review and enrichment before use; they are not finished.",
+      "",
+      "Nothing suggests they replace research with users.",
+      "They are presented as personas, just early-stage ones."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "96"
+    }
+  },
+  {
+    "id": "AI-120",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "scenario",
+    "question": "A team uses GenAI to draft an interview guide and a survey for young working investors. The drafts look polished. What does the recommended practice call for before using them?",
+    "options": [
+      "Run them as they are, since AI tools follow established research standards by default",
+      "Check only spelling and grammar, then launch the interviews and the survey straight away",
+      "Ask the AI to rate the reliability of each of its own questions and keep only the highest-rated ones",
+      "Review as a team, regenerate with their own inputs and ask for the sources and standards used"
+    ],
+    "answer": 3,
+    "explanation": "In preparing for research, teams should review the AI output together, regenerate it with their own inputs, and ask the AI for the sources and standards used to build the protocol.",
+    "distractorNotes": [
+      "AI output is a head start, not a validated protocol.",
+      "A surface check ignores the validity and reliability of the questions.",
+      "Self-rating by the AI is not the recommended check.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "98-99"
+    }
+  },
+  {
+    "id": "AI-121",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "scenario",
+    "question": "A team prompts an AI for user flows for a micro-mentoring app. The output covers only the ideal path where everything goes right. What does the ideation guidance suggest?",
+    "options": [
+      "Ask the AI to consider a wide range of scenarios, including edge cases",
+      "Accept the happy path and leave edge cases for developers to handle",
+      "Switch to qualitative analysis to find recurring themes in the flows",
+      "Generate high-fidelity screens first, then refine the flows from them"
+    ],
+    "answer": 0,
+    "explanation": "AI tools can generate initial user flows that are then refined through expertise and research. A wide range of user scenarios, including edge cases, should be considered while ideating.",
+    "distractorNotes": [
+      "",
+      "Edge cases are part of ideation, not something to hand off.",
+      "Qualitative analysis is for interview data, not for widening user flows.",
+      "Flows are refined before moving to high-fidelity screens."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "102"
+    }
+  },
+  {
+    "id": "AI-122",
+    "module": "AI",
+    "section": "Module 3: Building Mindsets to Adopt AI Tools",
+    "type": "factual",
+    "question": "What kinds of insight is user review data described as providing for UX work?",
+    "options": [
+      "Exact usage frequencies and task completion times for each feature",
+      "Detailed demographic profiles of users for segmenting the market",
+      "Existing design challenges, potential requirements and wider UX information",
+      "Predicted conversion rates for features that have been proposed"
+    ],
+    "answer": 2,
+    "explanation": "User reviews reveal existing design challenges, potential user requirements and broader user experience information, which is why review mining is one of the AI application areas in UX.",
+    "distractorNotes": [
+      "Reviews are free-text opinions, not precise behavioural metrics.",
+      "Demographic profiling is not what reviews are said to provide.",
+      "",
+      "Reviews do not predict conversion rates."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "94"
+    }
+  },
+  {
+    "id": "AI-123",
+    "module": "AI",
+    "section": "Module 4: AI Tools for UX",
+    "type": "factual",
+    "question": "In the AI-assisted Family Connect process, what input is given to an LLM to create user scenarios?",
+    "options": [
+      "The site map and high-level designs from the IA generation tool",
+      "Usability test findings from the low-fidelity mock-up sessions",
+      "The colour palette and typography chosen for the final screens",
+      "Persona details and attributes plus the context of use of the app"
+    ],
+    "answer": 3,
+    "explanation": "Scenarios are generated by giving an LLM details and attributes of the persona together with the context in which the app or website is used.",
+    "distractorNotes": [
+      "The IA step comes after scenarios and draws on them, not the other way round.",
+      "Testing happens much later than scenario creation.",
+      "Visual styling is part of high-fidelity design, not scenario writing.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "116"
+    }
+  },
+  {
+    "id": "AI-124",
+    "module": "AI",
+    "section": "Module 4: AI Tools for UX",
+    "type": "factual",
+    "question": "Which tool is used to create task flows for the key tasks in the Family Connect walkthrough?",
+    "options": [
+      "The AI Assistant on Octopus.do",
+      "The UX Pilot plug-in in Figma",
+      "The AI Generator in FigJam",
+      "Readdy AI with chain prompting"
+    ],
+    "answer": 2,
+    "explanation": "Step 4 uses the AI Generator in FigJam to create task flows for the key tasks identified from the design strategy, persona and scenarios.",
+    "distractorNotes": [
+      "Octopus.do is used for information architecture and site maps.",
+      "UX Pilot is used for low-fidelity mock-ups.",
+      "",
+      "Readdy AI is used for high-fidelity screens."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "119"
+    }
+  },
+  {
+    "id": "AI-125",
+    "module": "AI",
+    "section": "Module 4: AI Tools for UX",
+    "type": "factual",
+    "question": "How does UX Pilot create low-fidelity mock-ups in the walkthrough?",
+    "options": [
+      "The user selects mode, app type and design system, and adds a prompt",
+      "The user imports a site map and the tool fills in each screen",
+      "The user uploads hand sketches that are turned into wireframes",
+      "The user selects a design file and the tool builds a style guide"
+    ],
+    "answer": 0,
+    "explanation": "UX Pilot, or its Figma plug-in, creates low-fidelity mock-ups after the user selects modes, application type and design systems and provides a prompt describing the project and screens.",
+    "distractorNotes": [
+      "",
+      "Importing a site map is not how UX Pilot is described.",
+      "Sketch conversion is not described.",
+      "Building a style guide from a design file is Creatie AI's design system step."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "125"
+    }
+  },
+  {
+    "id": "AI-126",
+    "module": "AI",
+    "section": "Module 4: AI Tools for UX",
+    "type": "factual",
+    "question": "The prompt for the low-fidelity usability test protocol asks it to focus on which areas?",
+    "options": [
+      "Task completion time, error rate and post-task satisfaction scores",
+      "Navigation clarity, ease of use, and emotional comfort and trust signals",
+      "Visual hierarchy, colour contrast and typography for accessibility",
+      "Attention hot spots, design clarity and how exciting the layout looks"
+    ],
+    "answer": 1,
+    "explanation": "The protocol prompt for the Family Connect wireframes focuses on clarity of navigation, ease of use, emotional comfort and trust signals, and any friction caused by layout, language or flow.",
+    "distractorNotes": [
+      "These are common metrics but not the focus areas in the prompt.",
+      "",
+      "Visual styling is not the focus of a low-fidelity test protocol here.",
+      "These are EyeQuant outputs used for high-fidelity testing."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "129"
+    }
+  },
+  {
+    "id": "AI-127",
+    "module": "AI",
+    "section": "Module 4: AI Tools for UX",
+    "type": "factual",
+    "question": "Which tool is mentioned for generating illustration-style images?",
+    "options": [
+      "Imagine.art",
+      "Leonardo.Ai",
+      "Invideo AI",
+      "Magicon in Creatie AI"
+    ],
+    "answer": 0,
+    "explanation": "Leonardo.Ai is the main tool for generating images or videos from basic specifications, and Imagine.art is noted as an option that generates illustration-style images.",
+    "distractorNotes": [
+      "",
+      "Leonardo.Ai is the general image and video tool, not the one singled out for illustration style.",
+      "Invideo AI generates videos.",
+      "Magicon in Creatie AI generates icons and graphics."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "131"
+    }
+  },
+  {
+    "id": "AI-128",
+    "module": "AI",
+    "section": "Module 4: AI Tools for UX",
+    "type": "scenario",
+    "question": "A meditation app team wants a short ambient clip of rain on leaves to play on its welcome screen, generated from a text description. Which tool from the walkthrough fits this need?",
+    "options": [
+      "Invideo AI",
+      "Eleven Labs",
+      "The AI Generator in FigJam",
+      "Creatie AI"
+    ],
+    "answer": 1,
+    "explanation": "Eleven Labs is used to create sound effects by prompting it with the context and a description of the sound, such as children playing in nature.",
+    "distractorNotes": [
+      "Invideo AI is used for generating videos, not standalone sound effects.",
+      "",
+      "FigJam's AI Generator is used to create task flows.",
+      "Creatie AI is used for icons and design systems."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "143"
+    }
+  },
+  {
+    "id": "AI-129",
+    "module": "AI",
+    "section": "Module 4: AI Tools for UX",
+    "type": "scenario",
+    "question": "A charity needs a short video explaining its fostering process, generated from a description of what it should cover. Which tool in the walkthrough is used for this kind of output?",
+    "options": [
+      "Eleven Labs",
+      "UX Pilot",
+      "Invideo AI",
+      "Readdy AI"
+    ],
+    "answer": 2,
+    "explanation": "Invideo AI generates videos when prompted with specifications, context and a description of the video, as in the adoption-journey video for Family Connect.",
+    "distractorNotes": [
+      "Eleven Labs generates sound effects.",
+      "UX Pilot generates low-fidelity mock-ups.",
+      "",
+      "Readdy AI generates high-fidelity screens."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "137"
+    }
+  },
+  {
+    "id": "AI-130",
+    "module": "AI",
+    "section": "Module 4: AI Tools for UX",
+    "type": "factual",
+    "question": "What is distinctive about how Readdy AI produces high-fidelity screens?",
+    "options": [
+      "It turns low-fidelity wireframes made in UX Pilot into fully polished final screens",
+      "It simulates eye-tracking to rank alternative layouts before generating",
+      "It builds a consistent style guide from a design file the user selects",
+      "It lists screens and elements, editable by chain prompting, before generating"
+    ],
+    "answer": 3,
+    "explanation": "Readdy AI first creates a list of screens and their elements, which can be edited through chain prompting. When the user clicks generate, it produces high-fidelity screens that can be edited and exported.",
+    "distractorNotes": [
+      "No hand-off from UX Pilot is described.",
+      "Eye-tracking simulation is what EyeQuant does.",
+      "Building a style guide from a design file is Creatie AI's role.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "146"
+    }
+  },
+  {
+    "id": "AI-131",
+    "module": "AI",
+    "section": "Module 4: AI Tools for UX",
+    "type": "factual",
+    "question": "Among EyeQuant's outputs, what does the clarity map show?",
+    "options": [
+      "Which content gets the most attention",
+      "What users see or miss in 3 seconds",
+      "How clean and clear the design is",
+      "How exciting the design appears"
+    ],
+    "answer": 2,
+    "explanation": "The clarity map indicates how clean and clear a design is. Other outputs are the perception map, attention heatmap, hot spots and excitingness map.",
+    "distractorNotes": [
+      "This is the attention heatmap.",
+      "This is the perception map.",
+      "",
+      "This is the excitingness map."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "152"
+    }
+  },
+  {
+    "id": "AI-132",
+    "module": "AI",
+    "section": "Module 4: AI Tools for UX",
+    "type": "scenario",
+    "question": "A brand team worries its new campaign landing page looks dull. Before recruiting anyone, it wants a predictive read on how stimulating the page appears. Which EyeQuant output answers this?",
+    "options": [
+      "The excitingness map",
+      "The clarity map",
+      "The attention heatmap",
+      "The perception map"
+    ],
+    "answer": 0,
+    "explanation": "The excitingness map shows how exciting and stimulating a design looks, which is exactly the team's concern.",
+    "distractorNotes": [
+      "",
+      "The clarity map shows how clean and clear the design is.",
+      "The attention heatmap shows which content will receive the most attention.",
+      "The perception map shows what users see or miss in the first three seconds."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "151-152"
+    }
+  },
+  {
+    "id": "AI-133",
+    "module": "AI",
+    "section": "Module 4: AI Tools for UX",
+    "type": "factual",
+    "question": "Which option in Figma is named as an alternative to the AI Designer plug-in for creating personas?",
+    "options": [
+      "UX Pilot",
+      "Readdy AI",
+      "Creatie AI",
+      "QoQo.ai"
+    ],
+    "answer": 3,
+    "explanation": "Personas are created with the free Figma plug-in AI Designer, and QoQo.ai is mentioned as another option in Figma.",
+    "distractorNotes": [
+      "UX Pilot is used for low-fidelity mock-ups.",
+      "Readdy AI is used for high-fidelity screens.",
+      "Creatie AI is used for icons and design systems.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "113"
+    }
+  },
+  {
+    "id": "AI-134",
+    "module": "AI",
+    "section": "Module 4: AI Tools for UX",
+    "type": "scenario",
+    "question": "A team's AI-generated task flows list only the user's steps and prove hard to turn into wireframes. Based on the task flow prompt in the walkthrough, what should they also request?",
+    "options": [
+      "A colour palette and typography recommendation for each step",
+      "The key user decisions or inputs and the system response at each step",
+      "An attention heatmap for each screen that appears in the flow",
+      "An emotionally grounded user scenario for every persona involved in the flow"
+    ],
+    "answer": 1,
+    "explanation": "The task flow prompt asks for a step-by-step breakdown of user actions, the key decisions or inputs needed from the user, and system responses or feedback at each step, so the output is ready for wireframing.",
+    "distractorNotes": [
+      "Visual styling belongs to the high-fidelity screen prompt.",
+      "",
+      "Attention heatmaps come from EyeQuant testing of finished screens.",
+      "Scenarios are an earlier step, not part of the task flow request."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "120"
+    }
+  },
+  {
+    "id": "AI-135",
+    "module": "AI",
+    "section": "Module 4: AI Tools for UX",
+    "type": "factual",
+    "question": "What tip is given for writing prompts for AI image generation?",
+    "options": [
+      "Describe every element of the scene in long detail",
+      "Keep the prompt precise and within character limits",
+      "Always include a reference image link in the prompt",
+      "State the output resolution before describing content"
+    ],
+    "answer": 1,
+    "explanation": "For image generation, the prompt needs to be precise and within the tool's character limits.",
+    "distractorNotes": [
+      "Long, exhaustive descriptions run against the advice to be precise and within limits.",
+      "",
+      "Reference images are not mentioned in the tip.",
+      "Resolution settings are not mentioned in the tip."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "132"
+    }
+  },
+  {
+    "id": "AI-136",
+    "module": "AI",
+    "section": "Module 5: Digital Experience Architecture",
+    "type": "factual",
+    "question": "How is Digital Transformation (DT) described?",
+    "options": [
+      "Moving an organisation's paper records and manual processes onto online systems and cloud tools",
+      "Redesigning an organisation's customer-facing websites and apps for usability",
+      "Replacing intuition-led product decisions with A/B testing in every channel",
+      "Integrating digital technology into all areas of a business, changing how it delivers value"
+    ],
+    "answer": 3,
+    "explanation": "Digital Transformation integrates digital technologies into all areas of a business and fundamentally changes how the organisation operates and delivers value to customers.",
+    "distractorNotes": [
+      "Digitising records is narrower than the business-wide change described.",
+      "Front-end redesign is only one part of what DT touches.",
+      "A/B testing is a technique, not the definition of DT.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "158"
+    }
+  },
+  {
+    "id": "AI-137",
+    "module": "AI",
+    "section": "Module 5: Digital Experience Architecture",
+    "type": "factual",
+    "question": "What change to organisational decision-making is attributed to Digital Transformation?",
+    "options": [
+      "Data-driven insights guide key decisions instead of intuition",
+      "Decisions move from teams to a central digital office",
+      "Intuition becomes more valuable as data volumes grow",
+      "Key decisions are delegated to autonomous AI agents"
+    ],
+    "answer": 0,
+    "explanation": "DT has empowered organisations to shape their vision around data-driven insights that guide key decisions, replacing intuition-based choices.",
+    "distractorNotes": [
+      "",
+      "Centralising decisions is not described; DT encourages agile, collaborative methods.",
+      "The shift is away from intuition, not towards it.",
+      "Delegation to AI agents is not described as a DT effect."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "159"
+    }
+  },
+  {
+    "id": "AI-138",
+    "module": "AI",
+    "section": "Module 5: Digital Experience Architecture",
+    "type": "scenario",
+    "question": "After a digital transformation programme, a bank rolls out new collaboration and analytics tools, but many staff struggle to use them. Which consequence of digital transformation does this reflect?",
+    "options": [
+      "A move from data-driven decisions back to intuition-led ones",
+      "A culture of trying ideas and learning from market feedback",
+      "The need to build digital skills and train staff on new tools",
+      "The licensing of proprietary features to partner companies"
+    ],
+    "answer": 2,
+    "explanation": "DT has made it necessary to develop digital skills in the workforce and to train employees to adapt to new tools and processes.",
+    "distractorNotes": [
+      "DT moves organisations towards data-driven decisions, not away from them.",
+      "Experimentation is a DT effect, but not the one the staff struggle illustrates.",
+      "",
+      "Licensing, as with Amazon 1-Click, is unrelated to staff skills."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "159"
+    }
+  },
+  {
+    "id": "AI-139",
+    "module": "AI",
+    "section": "Module 5: Digital Experience Architecture",
+    "type": "factual",
+    "question": "How have employee expectations changed as a result of Digital Transformation?",
+    "options": [
+      "They expect fixed processes with close and clear supervision",
+      "They expect AI to take over most of their day-to-day tasks",
+      "They prefer separate, specialised tools for each of their teams",
+      "They expect more independence and influence in their roles"
+    ],
+    "answer": 3,
+    "explanation": "Employees now expect greater independence and influence in their roles, while users demand intuitive, seamless digital experiences. Organisations must therefore build cohesive experiences for both.",
+    "distractorNotes": [
+      "This is the opposite of the greater independence described.",
+      "AI taking over tasks is not the stated expectation.",
+      "The call is for cohesive, holistic experiences, not separate tools.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "160"
+    }
+  },
+  {
+    "id": "AI-140",
+    "module": "AI",
+    "section": "Module 5: Digital Experience Architecture",
+    "type": "factual",
+    "question": "Which timeline matches Amazon's \"Buy Now with 1-Click\" feature?",
+    "options": [
+      "Launched in 1995 and licensed by Apple in 1999",
+      "Launched in 2000 and licensed by Apple in 2007",
+      "Launched in 1999 and licensed by Apple in 2000",
+      "Launched in 1999 and licensed by Google in 2000"
+    ],
+    "answer": 2,
+    "explanation": "Amazon launched 1-Click ordering in 1999, helping it grow from a virtual bookstore into a large online marketplace. In 2000, Apple licensed the technology for iTunes, iPhoto and the App Store.",
+    "distractorNotes": [
+      "Both years are wrong.",
+      "Both years are wrong.",
+      "",
+      "The licensee was Apple, not Google."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "163"
+    }
+  },
+  {
+    "id": "AI-141",
+    "module": "AI",
+    "section": "Module 5: Digital Experience Architecture",
+    "type": "factual",
+    "question": "According to 2024 Baymard Institute data, what share of US online shoppers abandoned an order in the past quarter solely because checkout was too long or complicated?",
+    "options": [
+      "22%",
+      "25%",
+      "50%",
+      "70.19%"
+    ],
+    "answer": 0,
+    "explanation": "Baymard reports that 22% of US online shoppers abandoned an order in the past quarter only because of a long or complicated checkout.",
+    "distractorNotes": [
+      "",
+      "25% is the share who did not trust the site with their card details.",
+      "50% is not a Baymard figure here.",
+      "70.19% is the overall average cart abandonment rate."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "164"
+    }
+  },
+  {
+    "id": "AI-142",
+    "module": "AI",
+    "section": "Module 5: Digital Experience Architecture",
+    "type": "factual",
+    "question": "According to 2024 Baymard Institute data, what share of users said they did not trust a site with their credit card information?",
+    "options": [
+      "22%",
+      "25%",
+      "12%",
+      "70.19%"
+    ],
+    "answer": 1,
+    "explanation": "Baymard found that 25% of users abandoned because they did not trust the site with their credit card information, pointing to the role of trust in checkout design.",
+    "distractorNotes": [
+      "22% is the share who abandoned over a long or complicated checkout.",
+      "",
+      "12% is not a Baymard figure here.",
+      "70.19% is the overall average cart abandonment rate."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "164"
+    }
+  },
+  {
+    "id": "AI-143",
+    "module": "AI",
+    "section": "Module 5: Digital Experience Architecture",
+    "type": "factual",
+    "question": "According to the Forbes figures on UX and ROI, what share of users have switched companies because of poor experiences?",
+    "options": [
+      "More than 50%",
+      "About 25%",
+      "More than 70%",
+      "Approximately 30%"
+    ],
+    "answer": 0,
+    "explanation": "Forbes reports that more than half of users have switched companies due to poor experiences, so fixing what is wrong is essential to keep users.",
+    "distractorNotes": [
+      "",
+      "The figure is more than half, not about a quarter.",
+      "70% relates to the share of app use held by 200 apps.",
+      "The figure is more than half, not about 30%."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "165"
+    }
+  },
+  {
+    "id": "AI-144",
+    "module": "AI",
+    "section": "Module 5: Digital Experience Architecture",
+    "type": "factual",
+    "question": "Of 1.6 million apps, roughly how many account for 70% of use, according to Forbes?",
+    "options": [
+      "2,000",
+      "200",
+      "20,000",
+      "1,600"
+    ],
+    "answer": 1,
+    "explanation": "Forbes notes that just 200 of 1.6 million apps account for 70% of use, showing how few products win most attention.",
+    "distractorNotes": [
+      "The figure is ten times smaller.",
+      "",
+      "The figure is a hundred times smaller.",
+      "The figure is 200, not 1,600."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "165"
+    }
+  },
+  {
+    "id": "AI-145",
+    "module": "AI",
+    "section": "Module 5: Digital Experience Architecture",
+    "type": "scenario",
+    "question": "A redesign of an internal claims tool lets staff process cases noticeably faster. In the ROI of UX framework, how should this gain be classified?",
+    "options": [
+      "As a hard-dollar benefit: fewer calls to the support team",
+      "As a hard-dollar benefit: an increase in overall sales",
+      "As a soft-dollar benefit: productivity and efficiency gains",
+      "As a hard-dollar benefit: less spent on development"
+    ],
+    "answer": 2,
+    "explanation": "Productivity gains and increased efficiency are listed as soft-dollar returns, alongside customer loyalty, NPS and word-of-mouth referrals. Hard dollars are fewer support calls, lower development spend, fewer redo cases and increased sales.",
+    "distractorNotes": [
+      "Fewer support calls is a hard-dollar item, but the scenario describes faster work, not fewer calls.",
+      "No sales increase is described.",
+      "",
+      "No reduction in development cost is described."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "166"
+    }
+  },
+  {
+    "id": "AI-146",
+    "module": "AI",
+    "section": "Module 5: Digital Experience Architecture",
+    "type": "factual",
+    "question": "Which of these is listed among the areas of knowledge needed to grow in the Digital Experience Architecture pathway?",
+    "options": [
+      "Front-end frameworks",
+      "Financial auditing",
+      "Project management certification",
+      "Structured innovation"
+    ],
+    "answer": 3,
+    "explanation": "The DxA pathway requires knowledge across usability and UX, CX, AI and analytics, digital product design, digital transformation, structured innovation, branding, trends, customer-centric strategy, markets and experience governance.",
+    "distractorNotes": [
+      "Front-end development frameworks are not in the list.",
+      "Financial auditing is not in the list.",
+      "Project management certification is not in the list.",
+      ""
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "171"
+    }
+  },
+  {
+    "id": "AI-147",
+    "module": "AI",
+    "section": "Module 5: Digital Experience Architecture",
+    "type": "factual",
+    "question": "In the pyramid of levels within Digital Experience Architecture, which level sits at the top?",
+    "options": [
+      "Digital Experience Architecture",
+      "CX, Innovation and Channel Strategy",
+      "Digital Experience Championship",
+      "Digital Persuasion and Communication"
+    ],
+    "answer": 2,
+    "explanation": "The DxA pyramid rises from usability and UX, through digital persuasion and communication and CX, innovation and channel strategy, to digital experience architecture, with digital experience championship at the apex.",
+    "distractorNotes": [
+      "This is the level just below the apex.",
+      "This is a middle level of the pyramid.",
+      "",
+      "This is a lower level, just above usability and UX."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "170"
+    }
+  },
+  {
+    "id": "AI-148",
+    "module": "AI",
+    "section": "Module 5: Digital Experience Architecture",
+    "type": "factual",
+    "question": "In the UX metrics feedback loop, what does usability testing on prototypes measure, and what does it yield?",
+    "options": [
+      "Real utility value, yielding friction points",
+      "Perceived usability value, yielding a SUS score",
+      "Perceived visual value, yielding rankings",
+      "Customer satisfaction, yielding an index"
+    ],
+    "answer": 0,
+    "explanation": "In the customer feedback loop, usability testing on prototypes measures real utility value and produces friction points. SUS surveys measure perceived usability, and A/B or preference tests measure perceived visual value.",
+    "distractorNotes": [
+      "",
+      "This is the SUS survey on live touchpoints.",
+      "This is the A/B or preference test.",
+      "The satisfaction index is an aggregate result, not the output of prototype testing."
+    ],
+    "source": {
+      "doc": "AI for HCD Student Handout",
+      "pages": "167"
+    }
+  }
+]

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CUA Exam Simulator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">CUA</span>
+      <span class="brand-text">Exam Simulator</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#/" data-nav="home">Exams</a>
+      <a href="#/kb" data-nav="kb">Study Materials / Knowledge Base</a>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <dialog id="confirm" aria-labelledby="confirm-title">
+    <h2 id="confirm-title"></h2>
+    <div id="confirm-body"></div>
+    <div class="dialog-actions">
+      <button type="button" class="btn ghost" id="confirm-cancel">Keep working</button>
+      <button type="button" class="btn primary" id="confirm-ok">Submit exam</button>
+    </div>
+  </dialog>
+
+  <footer class="foot">
+    Personal study aid. Questions and notes are paraphrased from your own HFI course materials, with page references back to the originals. Not affiliated with or endorsed by HFI.
+  </footer>
+
+  <script src="data/bank.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

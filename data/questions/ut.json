@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "UT-001",
+    "module": "UT",
+    "section": "Section 1: Why and When to Test",
+    "type": "factual",
+    "question": "Which description best matches the definition of a usability test?",
+    "options": [
+      "Prospective users giving opinions on a proposed design",
+      "Design team members walking through their own screens",
+      "Real users carrying out real tasks on a real system",
+      "Quality staff checking software against its requirements"
+    ],
+    "answer": 2,
+    "explanation": "Usability testing is defined by three ingredients: genuine users, genuine tasks and a genuine system. It is contrasted with team members or friends offering opinions about a hypothetical design.",
+    "distractorNotes": [
+      "Asking for opinions about an imagined design is explicitly what usability testing is not; this is closer to a focus group.",
+      "The design or development team, colleagues and friends are excluded as participants because they know too much about the design.",
+      "",
+      "This describes user acceptance testing, which verifies that the build matches written requirements rather than observing users."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "9"
+    }
+  },
+  {
+    "id": "UT-002",
+    "module": "UT",
+    "section": "Section 1: Why and When to Test",
+    "type": "factual",
+    "question": "How much more is a problem said to cost to fix after development than during design?",
+    "options": [
+      "Roughly 10 to 100 times as much",
+      "Roughly 2 to 5 times as much",
+      "Roughly 5 to 10 times as much",
+      "Roughly 100 to 1,000 times as much"
+    ],
+    "answer": 0,
+    "explanation": "The material states that early fixes save 10-100x: a problem costing $1 to fix in design costs $10-100 once development is done. This is the core ROI argument for testing early.",
+    "distractorNotes": [
+      "",
+      "This understates the figure; the stated ratio is $1 in design against $10-100 after development.",
+      "Ten times is only the bottom of the quoted range, which runs up to one hundred times.",
+      "This overstates the figure; one hundred times is the top of the quoted range."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "17"
+    }
+  },
+  {
+    "id": "UT-003",
+    "module": "UT",
+    "section": "Section 1: Why and When to Test",
+    "type": "factual",
+    "question": "Which of these benefits of usability testing is classed as a 'hard dollar' return?",
+    "options": [
+      "Higher Net Promoter Scores",
+      "More word-of-mouth customer referrals",
+      "Gains in user productivity",
+      "Fewer calls to customer support"
+    ],
+    "answer": 3,
+    "explanation": "Hard dollars are directly countable savings or revenue: fewer support calls, less spent on development, fewer redo cases and increased sales. Loyalty/NPS, referrals and productivity gains are treated as soft dollars.",
+    "distractorNotes": [
+      "Customer loyalty and NPS gains are listed as soft-dollar benefits.",
+      "Referrals are listed among the soft-dollar benefits.",
+      "Productivity and efficiency gains are grouped with the soft-dollar benefits.",
+      ""
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "19"
+    }
+  },
+  {
+    "id": "UT-004",
+    "module": "UT",
+    "section": "Section 1: Why and When to Test",
+    "type": "factual",
+    "question": "Structural design testing mainly checks whether users who look at the initial display can do what?",
+    "options": [
+      "Complete timed tasks within the set benchmarks",
+      "Explain what it does and how to navigate it",
+      "Confirm a real need exists for the product",
+      "Show the live product performs as expected"
+    ],
+    "answer": 1,
+    "explanation": "Structural design testing confirms that the high-level structure is self-evident: users should be able to say what the product does and how they would move around it. It may also check that the visual design supports the intended brand perception.",
+    "distractorNotes": [
+      "Timing against benchmarks belongs to summative testing at the build stage.",
+      "",
+      "Establishing whether the product is needed is the purpose of concept testing.",
+      "Checking that an active product does what was expected is operational testing."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "33-34"
+    }
+  },
+  {
+    "id": "UT-005",
+    "module": "UT",
+    "section": "Section 1: Why and When to Test",
+    "type": "factual",
+    "question": "Why is the emphasis in usability testing placed on task performance rather than subjective ratings?",
+    "options": [
+      "Ratings need far larger samples than performance measures",
+      "People often say they are satisfied with poorly designed products",
+      "Participants tend to exaggerate the problems they ran into during tasks",
+      "Ratings can only be gathered after a product has shipped"
+    ],
+    "answer": 1,
+    "explanation": "Subjective ratings can mislead because users downplay problems, report satisfaction with weak designs, and act differently from how they say they will. Hence the need to observe behaviour directly.",
+    "distractorNotes": [
+      "Sample size is not the argument made; the point is that self-report diverges from actual behaviour.",
+      "",
+      "The material says the opposite: users typically downplay problems.",
+      "Ratings can be collected at any stage; the concern is that they can mislead."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "11"
+    }
+  },
+  {
+    "id": "UT-006",
+    "module": "UT",
+    "section": "Section 1: Why and When to Test",
+    "type": "factual",
+    "question": "Which of the following is named as a technique that does NOT improve design?",
+    "options": [
+      "Reverse card sorts",
+      "Expectancy tests",
+      "Performance tests",
+      "Focus groups"
+    ],
+    "answer": 3,
+    "explanation": "Executive and peer review, focus groups and user acceptance testing are singled out as evaluation techniques that do not improve design. They gather opinions or verify requirements rather than observing real users performing tasks.",
+    "distractorNotes": [
+      "Reverse card sorts are a recommended way to test an information architecture.",
+      "Expectancy tests are a recommended early technique for checking the user's mental model.",
+      "Performance tests are the core usability testing technique.",
+      ""
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "60"
+    }
+  },
+  {
+    "id": "UT-007",
+    "module": "UT",
+    "section": "Section 1: Why and When to Test",
+    "type": "scenario",
+    "question": "A product is nearly finished. The team wants to know whether it is ready for release, how many people can complete the key tasks, and how long those tasks take. Which kind of test fits?",
+    "options": [
+      "A summative test with timing and no probing",
+      "A formative test with frequent probing",
+      "A concept test using specialised user interviews",
+      "An expectancy test of the initial screen"
+    ],
+    "answer": 0,
+    "explanation": "Testing at the build stage is summative: it decides release readiness, may time tasks and counts how many people complete them. Probing is not appropriate because the aim is measurement rather than diagnosis.",
+    "distractorNotes": [
+      "",
+      "Formative testing happens during development to find and fix design bugs; probing would also distort the timing data.",
+      "Concept testing asks whether the product is needed at all, before design begins.",
+      "Expectancy tests explore the initial mental model on early prototypes, not release readiness."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "44, 50"
+    }
+  },
+  {
+    "id": "UT-008",
+    "module": "UT",
+    "section": "Section 1: Why and When to Test",
+    "type": "scenario",
+    "question": "Management wants proof, generalisable to the whole customer base, that a new checkout flow outperforms the current one by a statistically significant margin. Which approach is appropriate?",
+    "options": [
+      "Small-scale qualitative usability testing",
+      "Structural design testing",
+      "Large-scale quantitative testing",
+      "Guerrilla usability testing"
+    ],
+    "answer": 2,
+    "explanation": "Large-scale quantitative testing is for validation and prediction: large samples make it possible to detect statistically significant differences between alternatives and to generalise to the user population.",
+    "distractorNotes": [
+      "Small qualitative studies yield issues and insights; their results must not be generalised or reported as statistics.",
+      "This checks whether the high-level structure and navigation are understood, not comparative performance.",
+      "",
+      "Guerrilla testing is quick and cheap but has reduced accuracy and consistency, so it cannot support statistical claims."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "51-56"
+    }
+  },
+  {
+    "id": "UT-009",
+    "module": "UT",
+    "section": "Section 1: Why and When to Test",
+    "type": "scenario",
+    "question": "Executives are excited about an app that would get first-time investors to put large sums into mutual funds. No design work has started. What should the UX team do first?",
+    "options": [
+      "Run a validation test against the set benchmarks",
+      "Run a reverse card sort on the menu labels",
+      "Run an A-B test of two landing page designs",
+      "Run concept testing to see if the need is real"
+    ],
+    "answer": 3,
+    "explanation": "Concept testing comes first to establish whether potential users actually need and understand the product, so the team does not build a usable version of the wrong thing. In the corresponding case study, research into users' fear of risk led to a recommendation not to build the app.",
+    "distractorNotes": [
+      "Validation is summative testing of a finished design; there is nothing built to validate yet.",
+      "A reverse card sort tests an existing information architecture, which does not exist yet.",
+      "A-B testing needs fully functioning production pages and large traffic.",
+      ""
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "24-32"
+    }
+  },
+  {
+    "id": "UT-010",
+    "module": "UT",
+    "section": "Section 2: UT Labs and Tools",
+    "type": "factual",
+    "question": "Which of the following is a strength of a formal usability laboratory?",
+    "options": [
+      "It is inexpensive to build and then maintain",
+      "It raises the visibility of UX research internally",
+      "It places participants in their own natural setting",
+      "It removes the need for anyone to travel to it"
+    ],
+    "answer": 1,
+    "explanation": "Formal labs give control over equipment and security, increase the visibility of UX research in the organisation, attract nearby observers and can double as team workspace. Their drawbacks are cost, travel and an artificial setting.",
+    "distractorNotes": [
+      "Cost to build and maintain is listed as a limitation of formal labs.",
+      "",
+      "The unfamiliar context and one-way mirrors may actually influence performance; natural settings are a strength of guerrilla or home testing.",
+      "Participants, facilitator and observers may all need to travel, which is a listed limitation."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "72"
+    }
+  },
+  {
+    "id": "UT-011",
+    "module": "UT",
+    "section": "Section 2: UT Labs and Tools",
+    "type": "factual",
+    "question": "Which of the following is a limitation of guerrilla usability testing?",
+    "options": [
+      "Researchers tend to approach people like themselves",
+      "Sessions are difficult to schedule in advance",
+      "The cost per session is comparatively high",
+      "Users are taken out of their natural, everyday setting"
+    ],
+    "answer": 0,
+    "explanation": "Guerrilla testing is fast and cheap but has reduced accuracy, unpredictable consistency and little environmental control. A specific sampling risk is that the researcher is likely to approach people who resemble them, and persona matches may be hard to find.",
+    "distractorNotes": [
+      "",
+      "Few scheduling problems is listed as a strength, since people are approached on the spot.",
+      "Affordability is one of the method's listed strengths.",
+      "Guerrilla testing happens in public places, so users being in a natural environment is a strength."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "76-77"
+    }
+  },
+  {
+    "id": "UT-012",
+    "module": "UT",
+    "section": "Section 2: UT Labs and Tools",
+    "type": "factual",
+    "question": "What does eye tracking primarily tell a researcher?",
+    "options": [
+      "What people take in through peripheral vision",
+      "Why people are looking at a particular screen location",
+      "What people may be looking at with central vision",
+      "How strongly people are emotionally aroused"
+    ],
+    "answer": 2,
+    "explanation": "Eye tracking records foveal (central) fixations, showing what people may be seeing and what they may be missing. It cannot explain why they look there, and a fixation may signal either interest or confusion.",
+    "distractorNotes": [
+      "Eye tracking does not help with peripheral vision, which matters for emotion, danger detection and sense of place.",
+      "It shows where the gaze falls but not what is actually seen or the reason for looking there.",
+      "",
+      "Arousal is measured by heart rate, galvanic skin response and respiration, not eye tracking."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "88, 93"
+    }
+  },
+  {
+    "id": "UT-013",
+    "module": "UT",
+    "section": "Section 2: UT Labs and Tools",
+    "type": "factual",
+    "question": "Which biometric measure is classed as an indicator of sympathetic nervous system arousal?",
+    "options": [
+      "Galvanic skin response",
+      "Facial coding",
+      "Electroencephalography",
+      "Eye fixation charts"
+    ],
+    "answer": 0,
+    "explanation": "Heart rate, galvanic skin (electro-dermal) response and respiration are the arousal measures. They can flag that arousal happened but not whether it was positive or negative, or why.",
+    "distractorNotes": [
+      "",
+      "Facial coding is grouped under measures of emotional expression.",
+      "EEG is a measure of electrical brain activity.",
+      "Fixation charts (scan paths) are an eye-tracking output and relate to vision."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "87, 94"
+    }
+  },
+  {
+    "id": "UT-014",
+    "module": "UT",
+    "section": "Section 2: UT Labs and Tools",
+    "type": "factual",
+    "question": "In a moderated remote test, with whom may observers communicate during the session?",
+    "options": [
+      "The participant, but not the facilitator",
+      "Both the facilitator and the participant",
+      "The facilitator, but not the participant",
+      "Neither of them until the session is over"
+    ],
+    "answer": 2,
+    "explanation": "In the moderated remote set-up, observers watch live or recorded sessions and can message the facilitator, but they have no channel to the participant. This keeps a single neutral voice in the session.",
+    "distractorNotes": [
+      "Observers never interact with the participant; any questions are routed through the facilitator.",
+      "Only the facilitator talks to the participant during a session.",
+      "",
+      "Observers can pass messages to the facilitator by audio or text while the session runs."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "81"
+    }
+  },
+  {
+    "id": "UT-015",
+    "module": "UT",
+    "section": "Section 2: UT Labs and Tools",
+    "type": "scenario",
+    "question": "You need quick feedback on a single task in an internal HR tool. Company policy forbids paying employees incentives for research, and you have no lab. Which approach suits this best?",
+    "options": [
+      "Home testing in each employee's own house",
+      "Cookie testing at a table in a busy area",
+      "Simulated-environment testing in VR",
+      "Eye tracking with wearable glasses"
+    ],
+    "answer": 1,
+    "explanation": "Cookie testing sets up a table with treats near a busy area and is described as best for internal products or when incentives are not permitted. It is suited to a single task or to gathering impressions of options.",
+    "distractorNotes": [
+      "Home testing adds context-of-use information but is challenging to complete and unnecessary for one quick task.",
+      "",
+      "Simulation is for when the real environment is dangerous, inaccessible or legally restricted.",
+      "Eye tracking adds equipment and analysis effort and does not address the recruiting or incentive constraint."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "78"
+    }
+  },
+  {
+    "id": "UT-016",
+    "module": "UT",
+    "section": "Section 2: UT Labs and Tools",
+    "type": "scenario",
+    "question": "A website prototype will be used in Australia, the United States and Canada. The travel budget is small, and the team expects to ask follow-up questions as participants work. Which format fits best?",
+    "options": [
+      "Unmoderated remote testing",
+      "Formal laboratory testing",
+      "Guerrilla usability testing",
+      "Moderated remote testing"
+    ],
+    "answer": 3,
+    "explanation": "Moderated remote testing is recommended when participants are widely dispersed and cost or time limits rule out face-to-face sessions. Because a facilitator is present in real time, additional questions can still be asked.",
+    "distractorNotes": [
+      "Unmoderated testing suits large samples and simple issues; it offers no chance to ask follow-up questions.",
+      "A lab would require participants or the team to travel between three countries.",
+      "Approaching strangers in public places cannot cover three countries on a small travel budget and gives little control.",
+      ""
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "79-80"
+    }
+  },
+  {
+    "id": "UT-017",
+    "module": "UT",
+    "section": "Section 3: Designing a Usability Test",
+    "type": "factual",
+    "question": "According to the quick guidelines on sample size, about how many users are suggested for a quantitative study?",
+    "options": [
+      "5",
+      "11",
+      "40",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "The quick guidelines pair 5 users for qualitative work with 40 for quantitative work, 3-4 per group for multiple audiences, and a minimum of 2 for agile or budget-constrained teams.",
+    "distractorNotes": [
+      "Five is the guideline for a standard qualitative study.",
+      "Eleven is quoted as the industry-average number of participants per study, not the quantitative guideline.",
+      "",
+      "Eight is the upper end of the 5-8 range beyond which most projects see diminishing returns."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "111"
+    }
+  },
+  {
+    "id": "UT-018",
+    "module": "UT",
+    "section": "Section 3: Designing a Usability Test",
+    "type": "factual",
+    "question": "In a comparison study, when is counterbalancing necessary?",
+    "options": [
+      "When each participant tests only one of the designs",
+      "When the designs are tested in separate labs",
+      "When the sample exceeds forty participants",
+      "When each participant tests all of the designs"
+    ],
+    "answer": 3,
+    "explanation": "A within-subjects design has every participant try all designs in one session, so the order must be counterbalanced. In a between-subjects design each person sees one design and counterbalancing is unnecessary.",
+    "distractorNotes": [
+      "That is a between-subjects design, where order effects cannot arise and counterbalancing is not needed.",
+      "Location is not what drives the need; it is whether the same person sees more than one design.",
+      "Sample size does not determine the need for counterbalancing.",
+      ""
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "130"
+    }
+  },
+  {
+    "id": "UT-019",
+    "module": "UT",
+    "section": "Section 3: Designing a Usability Test",
+    "type": "factual",
+    "question": "Which is a characteristic of a well-written usability test scenario?",
+    "options": [
+      "It is phrased in the user's own terminology",
+      "It lists the steps needed to finish the task",
+      "It repeats the labels shown on the screen",
+      "It leaves out any motivation or context"
+    ],
+    "answer": 0,
+    "explanation": "A scenario gives a brief story with needed details and an action to perform, in the user's vocabulary and without ambiguity. It must not provide the steps or give away the answer.",
+    "distractorNotes": [
+      "",
+      "A scenario must not supply the steps; the point is to see what action the participant chooses.",
+      "Reusing on-screen words gives away the answer; the workbook flags this as a wording fault.",
+      "Scenarios exist precisely to supply motivation, rationale and context; bare tasks omit them."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "125-126"
+    }
+  },
+  {
+    "id": "UT-020",
+    "module": "UT",
+    "section": "Section 3: Designing a Usability Test",
+    "type": "factual",
+    "question": "What is normally done with the data collected in a pilot test session?",
+    "options": [
+      "It is pooled with the main sessions",
+      "It is left out of the study results",
+      "It is used to set the success criteria",
+      "It is reported as a separate user group"
+    ],
+    "answer": 1,
+    "explanation": "A pilot is a dry run of the whole test with all materials, focused on flow and timing. Its data is normally not used; instead the materials are revised, which is why it is scheduled a few days ahead.",
+    "distractorNotes": [
+      "Pilot data is normally not used, since materials may still change after the pilot.",
+      "",
+      "Criteria come from UX and organisational issues agreed with stakeholders, not from the pilot.",
+      "The pilot checks the test itself; it is not treated as a participant group."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "133"
+    }
+  },
+  {
+    "id": "UT-021",
+    "module": "UT",
+    "section": "Section 3: Designing a Usability Test",
+    "type": "factual",
+    "question": "When scheduling sessions, what is a 'floater'?",
+    "options": [
+      "A backup booked into the last session of each test day",
+      "A team member who takes part in the pilot session",
+      "An observer who relays questions from the guests",
+      "A standby participant on hand for about half a day"
+    ],
+    "answer": 3,
+    "explanation": "Floaters are standby participants who are typically available for half of the day and sometimes receive a higher incentive. Backups, by contrast, are booked for the last slot each day.",
+    "distractorNotes": [
+      "This describes a backup participant, who is cancelled if not needed but paid anyway.",
+      "Team members can help pilot the test, but they are not called floaters.",
+      "That is part of the observer role, not a participant scheduling term.",
+      ""
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "122"
+    }
+  },
+  {
+    "id": "UT-022",
+    "module": "UT",
+    "section": "Section 3: Designing a Usability Test",
+    "type": "scenario",
+    "question": "A team is planning a test of a hospital medication-ordering system used by doctors, pharmacists and technicians, where errors could harm patients. A colleague proposes the usual five participants. What is the better guidance?",
+    "options": [
+      "Increase the sample, as the design is safety-critical",
+      "Keep to five, as that always finds most problems",
+      "Reduce the sample, as there are several separate user groups",
+      "Use two, as that is the minimum for any agile team"
+    ],
+    "answer": 0,
+    "explanation": "Sample size should vary with the test. Critical or dangerous designs, clinical applications, mission-critical products and multiple user groups all call for more participants.",
+    "distractorNotes": [
+      "",
+      "Five is a default for standard qualitative tests; context and study goals determine the right size.",
+      "Multiple user groups are a reason to increase, not decrease, the sample.",
+      "Two is a floor for budget-constrained agile work, not suitable for critical or dangerous designs."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "112-113"
+    }
+  },
+  {
+    "id": "UT-023",
+    "module": "UT",
+    "section": "Section 3: Designing a Usability Test",
+    "type": "scenario",
+    "question": "You have budget for 15 participants to improve a wireframe that is still being iterated. How should the sessions be organised for the best cost/benefit?",
+    "options": [
+      "One round of fifteen, then a single full redesign",
+      "Five rounds of three, with no design changes",
+      "Three rounds of five, redesigning between rounds",
+      "Two rounds: a pilot of one, then fourteen"
+    ],
+    "answer": 2,
+    "explanation": "Multiple small rounds beat one large test: test with five, fix the issues, and test again. Because of diminishing returns, this gives a better cost/benefit than one test with 15 users.",
+    "distractorNotes": [
+      "One big test finds progressively fewer new issues per person and leaves the fixes themselves untested.",
+      "Without redesign between rounds, the same issues would simply be found again.",
+      "",
+      "A pilot checks the test materials; it does not make a single large round any more efficient."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "110, 114"
+    }
+  },
+  {
+    "id": "UT-024",
+    "module": "UT",
+    "section": "Section 4: Early Prototype Testing",
+    "type": "factual",
+    "question": "At what point in a test session is an expectancy test usually conducted?",
+    "options": [
+      "Last, after the post-test questionnaire",
+      "First, before the performance test questions",
+      "Midway, between the two halves of the task set",
+      "Whenever a participant becomes stuck"
+    ],
+    "answer": 1,
+    "explanation": "An expectancy test captures the participant's initial understanding of the purpose, value and benefit of the product. It is therefore usually run at the start, before performance tasks alter that first impression.",
+    "distractorNotes": [
+      "Asking at the end would be contaminated by everything learned while using the design.",
+      "",
+      "The test targets the initial mental model, so it must precede any task work.",
+      "That is a moment for gentle probing, not for an expectancy test."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "153"
+    }
+  },
+  {
+    "id": "UT-025",
+    "module": "UT",
+    "section": "Section 4: Early Prototype Testing",
+    "type": "factual",
+    "question": "Which of the following is a strength of low-fidelity prototypes?",
+    "options": [
+      "They confirm the design is technically feasible",
+      "Users are more willing to critique work in progress",
+      "They show how users operate individual controls",
+      "Their appearance is close to that of the final product"
+    ],
+    "answer": 1,
+    "explanation": "Low-fidelity prototypes are quick to create and change, have no technology constraints, and invite criticism because they look unfinished. Designers are also more willing to accept that criticism.",
+    "distractorNotes": [
+      "Validating performance and technical feasibility is a strength of advanced prototypes.",
+      "",
+      "Use of controls is something low-fidelity prototypes usually do not test.",
+      "Closeness to the real product is a strength of advanced prototypes; low-fi has no graphical treatment."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "150"
+    }
+  },
+  {
+    "id": "UT-026",
+    "module": "UT",
+    "section": "Section 4: Early Prototype Testing",
+    "type": "factual",
+    "question": "Which limitation is associated with brand definition testing?",
+    "options": [
+      "It cannot be run with unmoderated testing tools",
+      "It adds nothing to understanding the user's mental model",
+      "It may be seen as competing with marketing's research",
+      "It requires a fully functioning production site"
+    ],
+    "answer": 2,
+    "explanation": "Testing impressions of brand elements may be viewed as outside UX research and as overlapping with work done elsewhere in the company, usually marketing.",
+    "distractorNotes": [
+      "It can be done efficiently and cheaply with unmoderated tools; this is a strength.",
+      "Knowing how a brand is perceived is said to contribute to understanding the user's mental model.",
+      "",
+      "That is a limitation of A-B testing; brand tests can use a screenshot."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "164-166"
+    }
+  },
+  {
+    "id": "UT-027",
+    "module": "UT",
+    "section": "Section 4: Early Prototype Testing",
+    "type": "factual",
+    "question": "When should participants in a performance test NOT be asked to think aloud?",
+    "options": [
+      "When a paper prototype is being used",
+      "When the navigation is being evaluated",
+      "When the test is run by a facilitator",
+      "When the behaviour is being timed"
+    ],
+    "answer": 3,
+    "explanation": "Thinking aloud slows people down, so it should not be requested, nor other questions asked, when behaviour is timed or rapid interaction is needed. Otherwise it helps clarify mental model and terminology problems.",
+    "distractorNotes": [
+      "Think-aloud is encouraged with early prototypes; fidelity is not the deciding factor.",
+      "Evaluating navigation is a main use of think-aloud performance tests.",
+      "A facilitator is the person who normally prompts thinking aloud.",
+      ""
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "157-158"
+    }
+  },
+  {
+    "id": "UT-028",
+    "module": "UT",
+    "section": "Section 4: Early Prototype Testing",
+    "type": "scenario",
+    "question": "On a wireframe, several small images look like buttons but are purely decorative, while some real links look like plain text. The team wants to know which elements users believe they can click. Which test should be used?",
+    "options": [
+      "A visual affordance test",
+      "A brand definition test",
+      "A free exploration test",
+      "A reverse card sort test"
+    ],
+    "answer": 0,
+    "explanation": "A visual affordance test determines whether interactive elements are perceived as interactive rather than decorative, exposing false affordances. Participants are asked where they could click or what they would expect an element to do.",
+    "distractorNotes": [
+      "",
+      "This collects impressions conveyed by branding elements, not perceived clickability.",
+      "This observes unscripted use of an advanced prototype to see actual usage.",
+      "This checks whether people can find items under existing category labels."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "160-163"
+    }
+  },
+  {
+    "id": "UT-029",
+    "module": "UT",
+    "section": "Section 5: Advanced Prototype Testing",
+    "type": "factual",
+    "question": "Who typically performs user acceptance testing (UAT), and to what end?",
+    "options": [
+      "QA staff, to check software matches written requirements",
+      "Representative users, to reduce risk on finished designs",
+      "UX facilitators, to probe the user's mental model",
+      "Stakeholders, to rank findings by business impact"
+    ],
+    "answer": 0,
+    "explanation": "UAT is carried out by quality assurance employees to ensure the software matches its written requirements and that all parts work. Validation testing instead has representative users attempt tasks on the finished design.",
+    "distractorNotes": [
+      "",
+      "This describes validation testing, which is contrasted with UAT.",
+      "Probing mental models belongs to formative usability testing.",
+      "Stakeholders may need to approve UAT, but ranking findings is part of analysis and reporting."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "184"
+    }
+  },
+  {
+    "id": "UT-030",
+    "module": "UT",
+    "section": "Section 5: Advanced Prototype Testing",
+    "type": "factual",
+    "question": "When evaluating an advanced prototype, which test is recommended for learning about actual usage?",
+    "options": [
+      "Performance test",
+      "Visual affordance test",
+      "Multi-device test",
+      "Free exploration test"
+    ],
+    "answer": 3,
+    "explanation": "In the overview of advanced prototype evaluation, actual usage is matched with the free exploration test, in which participants use the design without set scenarios so that typical exploration can be observed.",
+    "distractorNotes": [
+      "Performance tests are paired with evaluating content organisation and navigation design.",
+      "This, with eye tracking, is paired with layout, task flow, controls and content.",
+      "This is paired with checking cross-platform consistency.",
+      ""
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "174"
+    }
+  },
+  {
+    "id": "UT-031",
+    "module": "UT",
+    "section": "Section 5: Advanced Prototype Testing",
+    "type": "scenario",
+    "question": "During a validation test of a finished banking app, an observer messages the facilitator asking her to interrupt and ask the participant why he hesitated on the transfer screen. What should the facilitator do?",
+    "options": [
+      "Agree; probing is the main purpose of validation",
+      "Decline; validation measures and does not probe",
+      "Agree, but only once the task timer has been paused",
+      "Decline; observers must not message the facilitator"
+    ],
+    "answer": 1,
+    "explanation": "Summative validation is risk management: it just measures timing, success or failure and subjective satisfaction. Probes are not used because they would interfere with the performance being measured.",
+    "distractorNotes": [
+      "Probing serves formative diagnosis; validation is about measuring against benchmarks.",
+      "",
+      "Pausing still interrupts the natural task and departs from the measure-only approach.",
+      "Observers may prompt the facilitator; the issue here is the nature of a validation test."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "182-183"
+    }
+  },
+  {
+    "id": "UT-032",
+    "module": "UT",
+    "section": "Section 6: Analysis and Reporting",
+    "type": "factual",
+    "question": "In the six steps for analysing and reporting a usability test, which step comes directly after 'Prioritize Findings'?",
+    "options": [
+      "Analyze data and list findings",
+      "Create a management presentation",
+      "Create redesign recommendations",
+      "Tabulate the session data"
+    ],
+    "answer": 2,
+    "explanation": "The sequence is: tabulate data, analyse data and list findings, prioritise findings, create redesign recommendations, create a management presentation or report, and follow up.",
+    "distractorNotes": [
+      "This is step 2 and comes before prioritisation.",
+      "This is step 5, after recommendations have been developed.",
+      "",
+      "This is step 1, the starting point of the analysis."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "217"
+    }
+  },
+  {
+    "id": "UT-033",
+    "module": "UT",
+    "section": "Section 6: Analysis and Reporting",
+    "type": "factual",
+    "question": "Redesign recommendations arising from a usability test must meet which three criteria?",
+    "options": [
+      "Effective, efficient and satisfying",
+      "Specific, measurable and achievable",
+      "Effective, usable and implementable",
+      "Useful, learnable and memorable"
+    ],
+    "answer": 2,
+    "explanation": "A recommendation must solve the problem (effective), follow user-centred best practice (usable) and be buildable, which is why developers should preview the ideas (implementable). Generic advice such as 'make it more obvious' should be avoided.",
+    "distractorNotes": [
+      "These are general usability dimensions, not the stated criteria for recommendations.",
+      "This is a goal-setting formula; specificity is advised but this is not the stated trio.",
+      "",
+      "These echo questionnaire factors rather than the criteria for a recommendation."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "203"
+    }
+  },
+  {
+    "id": "UT-034",
+    "module": "UT",
+    "section": "Section 6: Analysis and Reporting",
+    "type": "factual",
+    "question": "Which of the following is an example of a descriptive statistic?",
+    "options": [
+      "Margin of error",
+      "Standard deviation",
+      "Analysis of variance",
+      "Confidence level"
+    ],
+    "answer": 1,
+    "explanation": "Descriptive statistics such as counts, percentages, averages and standard deviations summarise only the sample tested. Inferential statistics make claims about the wider population.",
+    "distractorNotes": [
+      "Margin of error is listed as an inferential statistic, relating the sample to the population.",
+      "",
+      "ANOVA is an inferential technique used in comparison tests.",
+      "Confidence level is inferential; it expresses the accepted risk of error when generalising."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "218"
+    }
+  },
+  {
+    "id": "UT-035",
+    "module": "UT",
+    "section": "Section 6: Analysis and Reporting",
+    "type": "factual",
+    "question": "If 5 of 10 participants succeed at a task, what range can be stated with 95% confidence for the wider population's success rate?",
+    "options": [
+      "24% to 76%",
+      "38% to 62%",
+      "48% to 96%",
+      "40% to 60%"
+    ],
+    "answer": 0,
+    "explanation": "With only ten participants the margin of error is very wide: a 50% observed success rate corresponds to roughly 24-76% in the population. With sixty participants the same rate narrows to 38-62%.",
+    "distractorNotes": [
+      "",
+      "This is the interval for the same 50% success rate when the sample is 60 rather than 10.",
+      "This is the interval for 8 of 10 participants succeeding.",
+      "This comes from the separate illustration of a 50% result with a 10% margin of error."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "223-224"
+    }
+  },
+  {
+    "id": "UT-036",
+    "module": "UT",
+    "section": "Section 6: Analysis and Reporting",
+    "type": "factual",
+    "question": "Which way of delivering test results carries the risk of focusing on short-term fixes rather than longer-term strategic improvements?",
+    "options": [
+      "Full written report",
+      "Top 10 list of issues",
+      "Working team meeting",
+      "Quick list of results"
+    ],
+    "answer": 3,
+    "explanation": "A quick list gives immediate feedback and recommendations on the main results, but may concentrate on short-term fixes at the expense of strategic improvements.",
+    "distractorNotes": [
+      "Its listed drawbacks are that it is lengthy, may not be read and takes longer to produce.",
+      "Its listed drawback is that it might omit other useful results.",
+      "Its listed drawbacks are thin documentation and difficulty coordinating everyone.",
+      ""
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "204"
+    }
+  },
+  {
+    "id": "UT-037",
+    "module": "UT",
+    "section": "Section 6: Analysis and Reporting",
+    "type": "scenario",
+    "question": "After a test you have twenty findings. Representatives from business, IT, UX and marketing each hold different views on what matters most, and you want a shared, defensible ranking. Which approach fits?",
+    "options": [
+      "Inferential statistics on how often each finding occurred",
+      "A full report that lists findings in task order",
+      "Having the facilitator rank them independently",
+      "Affinity analysis with votes on two agreed criteria"
+    ],
+    "answer": 3,
+    "explanation": "The team-based approach is affinity analysis: opinion leaders agree two criteria, then each places a sticky note along two axes for every finding and a rough average is recorded on the findings spreadsheet.",
+    "distractorNotes": [
+      "Statistical significance should not be applied to small-sample findings and would not reconcile business and UX views.",
+      "Ordering by task documents the findings but does not prioritise them.",
+      "One person can prioritise, but a cross-functional team is said to be better.",
+      ""
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "198-200"
+    }
+  },
+  {
+    "id": "UT-038",
+    "module": "UT",
+    "section": "Section 6: Analysis and Reporting",
+    "type": "scenario",
+    "question": "You tested a prototype with six users. Your manager asks for a slide showing the percentage of users who failed each task so the numbers can go into a revenue forecast. What is the recommended response?",
+    "options": [
+      "Report the percentages along with a T-test result",
+      "Report the percentages rounded to the nearest ten",
+      "Show trends and video clips, not percentages",
+      "Withhold results until sixty users have been run"
+    ],
+    "answer": 2,
+    "explanation": "For small qualitative studies, counts and percentages give a false sense of precision and cannot be generalised. The advice is to manage expectations, focus on obvious trends, use video clips to convey severity, and present the proposed solution.",
+    "distractorNotes": [
+      "Inferential tests on six users are inappropriate and would give false authority to the numbers.",
+      "Rounding does not remove the false precision of percentages from a tiny sample.",
+      "",
+      "The qualitative findings are valuable now; the point is how they are framed."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "220-222"
+    }
+  },
+  {
+    "id": "UT-039",
+    "module": "UT",
+    "section": "Section 7: Unmoderated Remote Testing",
+    "type": "factual",
+    "question": "How does the 'five second test' work?",
+    "options": [
+      "Each task must be finished within five seconds",
+      "One screen is shown briefly, then one question is asked",
+      "Five screens are shown in turn and then ranked",
+      "Participants pause for five seconds before making each click"
+    ],
+    "answer": 1,
+    "explanation": "In this unmoderated first-impression test, an image of a single screen is displayed for five seconds and the participant then answers one question about what they saw, such as what they remember.",
+    "distractorNotes": [
+      "The five seconds refers to exposure to a screen image, not a task time limit.",
+      "",
+      "Only a single screen image is used.",
+      "No such pause is involved; the method measures first impressions."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "231"
+    }
+  },
+  {
+    "id": "UT-040",
+    "module": "UT",
+    "section": "Section 7: Unmoderated Remote Testing",
+    "type": "factual",
+    "question": "Which of the following is a limitation of unmoderated testing?",
+    "options": [
+      "It works best for tech-savvy people",
+      "It costs more than face-to-face testing",
+      "It is confined to a single geographic area",
+      "It introduces more moderator bias"
+    ],
+    "answer": 0,
+    "explanation": "Unmoderated testing cannot probe, may draw on an inadequate or 'professional' participant pool, offers no help with technical problems and works best for tech-savvy people. Its strengths include cost, reach, speed and reduced moderator bias.",
+    "distractorNotes": [
+      "",
+      "Lower cost than face-to-face testing is a listed strength.",
+      "Fewer geographical limits is a listed strength.",
+      "Less moderator bias is a listed strength, as no facilitator is present."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "235-236"
+    }
+  },
+  {
+    "id": "UT-041",
+    "module": "UT",
+    "section": "Section 7: Unmoderated Remote Testing",
+    "type": "scenario",
+    "question": "A hospital group has settled on eight top-level categories for its new site. Before detailed design, the team wants to know whether visitors understand the labels and would look in the right place for items such as 'pay a bill online'. Which technique fits?",
+    "options": [
+      "An unmoderated five second test",
+      "An unmoderated reverse card sort",
+      "A multivariate test of the labels",
+      "A brand definition test of the site"
+    ],
+    "answer": 1,
+    "explanation": "A reverse (closed) card sort shows participants the existing categories and asks where they would go for specific items. It is used once categories are defined to check that labels are understood and content can be found.",
+    "distractorNotes": [
+      "This captures first impressions of a single screen, not findability within categories.",
+      "",
+      "Multivariate testing compares page-element variants on a live production site with very large samples.",
+      "This gathers adjectives describing brand impression, not where content is expected."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "239-242"
+    }
+  },
+  {
+    "id": "UT-042",
+    "module": "UT",
+    "section": "Section 8: Live-Site Analysis and Analytics",
+    "type": "factual",
+    "question": "What distinguishes multivariate testing from traditional A-B testing?",
+    "options": [
+      "It compares variations within part of a page",
+      "It compares two entirely different page designs",
+      "It can be run on low-fidelity prototypes",
+      "It explains why one version performs better"
+    ],
+    "answer": 0,
+    "explanation": "Traditional A-B testing compares two or more completely different full-page designs. Multivariate testing compares variations in a part of the page, such as button labels, headlines or offers.",
+    "distractorNotes": [
+      "",
+      "Comparing whole full-page concepts is what traditional A-B testing does.",
+      "Both forms require fully functioning production sites.",
+      "Neither form reveals why; qualitative methods are needed for that."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "249"
+    }
+  },
+  {
+    "id": "UT-043",
+    "module": "UT",
+    "section": "Section 8: Live-Site Analysis and Analytics",
+    "type": "factual",
+    "question": "Which of the following is a limitation of web-server log files?",
+    "options": [
+      "Records are held by a third-party service",
+      "They cover only short periods of time",
+      "They reflect behaviour on a prototype",
+      "Retrieval of cached pages is not recorded"
+    ],
+    "answer": 3,
+    "explanation": "Server logs miss cached page views, count everyone behind a firewall as one user, can be huge and hard to analyse, and say nothing about satisfaction. Page tagging can detect cached page opens.",
+    "distractorNotes": [
+      "Log files sit on your own server and you own them; third-party storage applies to page tagging.",
+      "Logs provide data on all users over long periods, which is a strength.",
+      "Logs reflect actual behaviour on the real site.",
+      ""
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "254, 256"
+    }
+  },
+  {
+    "id": "UT-044",
+    "module": "UT",
+    "section": "Section 8: Live-Site Analysis and Analytics",
+    "type": "factual",
+    "question": "In the Net Promoter Score calculation, which responses on the 0-10 scale count as detractors?",
+    "options": [
+      "0 to 4",
+      "0 to 5",
+      "0 to 6",
+      "7 to 8"
+    ],
+    "answer": 2,
+    "explanation": "NPS is the percentage of promoters (9-10) minus the percentage of detractors (0-6). The material cautions that it is easy to manipulate, does not predict well and does not explain why.",
+    "distractorNotes": [
+      "The detractor band is wider than this; it extends up to 6.",
+      "A score of 6 is also counted as a detractor.",
+      "",
+      "Scores of 7-8 are neither promoters nor detractors and drop out of the calculation."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "270"
+    }
+  },
+  {
+    "id": "UT-045",
+    "module": "UT",
+    "section": "Section 8: Live-Site Analysis and Analytics",
+    "type": "factual",
+    "question": "Compared with a similar-looking eye-tracking report, what can a heatmap of first clicks NOT show?",
+    "options": [
+      "Whether something on the page is being ignored",
+      "Which navigation labels draw the most interest",
+      "Whether people are using the navigation at all",
+      "Where people chose to begin on the page"
+    ],
+    "answer": 0,
+    "explanation": "A click heatmap shows that navigation is used and which labels attract clicks. Unlike an eye-tracking heat map, it cannot tell you whether an element was seen and ignored or simply never noticed.",
+    "distractorNotes": [
+      "",
+      "This is exactly what a first-click heatmap can indicate.",
+      "Clicks on navigation are visible in the heatmap.",
+      "First clicks do indicate where people want to start, though not why."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "263"
+    }
+  },
+  {
+    "id": "UT-046",
+    "module": "UT",
+    "section": "Section 8: Live-Site Analysis and Analytics",
+    "type": "scenario",
+    "question": "An A-B test on a live store shows that version B of the product page converts noticeably better than version A. The product owner now asks why B works better so the lesson can be reused elsewhere. What should you do?",
+    "options": [
+      "Re-run the A-B test with a larger sample",
+      "Add interviews and qualitative usability tests",
+      "Examine the web-server logs for both page versions",
+      "Compare the Net Promoter Score of each"
+    ],
+    "answer": 1,
+    "explanation": "A-B testing reveals which design performs better but not why, and is suited only to quantitative measures. It should be complemented with user interviews and small-scale qualitative usability testing.",
+    "distractorNotes": [
+      "A larger sample sharpens the measurement but still cannot explain the cause.",
+      "",
+      "Logs show what was requested, not the reasons or satisfaction behind behaviour.",
+      "NPS is noted as not telling us why and not predicting well."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "253"
+    }
+  },
+  {
+    "id": "UT-047",
+    "module": "UT",
+    "section": "Section 9: Refining Your Facilitating Technique",
+    "type": "factual",
+    "question": "What effect is a facilitator's presence reported to have on participants' behaviour?",
+    "options": [
+      "About half the time and a third of the links clicked",
+      "About the same time but far fewer links clicked",
+      "About twice the time and three times the links clicked",
+      "About three times the time and twice the links clicked"
+    ],
+    "answer": 2,
+    "explanation": "Participants spend about twice as long and click on three times as many links when a facilitator is present. Facilitated sessions can therefore produce artificially diligent attempts compared with unfacilitated ones.",
+    "distractorNotes": [
+      "This reverses the finding; facilitated participants try harder, not less.",
+      "Both time and number of links increase when a facilitator is present.",
+      "",
+      "The figures are transposed; time roughly doubles and links roughly triple."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "290"
+    }
+  },
+  {
+    "id": "UT-048",
+    "module": "UT",
+    "section": "Section 9: Refining Your Facilitating Technique",
+    "type": "factual",
+    "question": "On the 0/1/2 task rating scale, which outcome is scored as a Fail (0)?",
+    "options": [
+      "Tried several paths before completing the task",
+      "Asked what to do, then completed the task",
+      "Sighed and shook their head but finished alone",
+      "Did the wrong thing but believes it was right"
+    ],
+    "answer": 3,
+    "explanation": "Fail covers cases where the participant would not have succeeded alone, ran out of time, got stuck, would have given up, or did the wrong thing while thinking it was right. Difficulty covers eventual success with false starts, questions, errors or frustration.",
+    "distractorNotes": [
+      "False starts with eventual completion are scored as Difficulty (1).",
+      "Questions about what to do indicate Difficulty (1).",
+      "Visible frustration with completion is Difficulty (1).",
+      ""
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "285"
+    }
+  },
+  {
+    "id": "UT-049",
+    "module": "UT",
+    "section": "Section 9: Refining Your Facilitating Technique",
+    "type": "scenario",
+    "question": "A participant has been unable to create an account for several minutes and is clearly stuck. Every remaining task requires being logged in. What should the facilitator do?",
+    "options": [
+      "End the session and bring in the backup participant",
+      "Ask how they would redesign the sign-up screen",
+      "Complete the step for them so the session can go on",
+      "Keep waiting silently until they find the way"
+    ],
+    "answer": 2,
+    "explanation": "When a task must be completed for the test to continue, the facilitator may finish it for the participant or casually tell them how, framing it as setting things up so they can carry on.",
+    "distractorNotes": [
+      "The remaining tasks can still yield data; ending early wastes the session.",
+      "Participants should not be asked to redesign; users are usually not designers.",
+      "",
+      "Intervention is appropriate when a participant is hopelessly lost and later tasks depend on this one."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "289, 291"
+    }
+  },
+  {
+    "id": "UT-050",
+    "module": "UT",
+    "section": "Section 9: Refining Your Facilitating Technique",
+    "type": "scenario",
+    "question": "Halfway through a session, a participant finishes a task by an unexpected route and asks, \"Did I get that right?\" Which reply follows recommended facilitation practice?",
+    "options": [
+      "\"You did what we needed you to do.\"",
+      "\"Yes, that was exactly the right answer.\"",
+      "\"Not quite; most people use the menu.\"",
+      "\"Why do you feel you need to ask that?\""
+    ],
+    "answer": 0,
+    "explanation": "Facilitators should stay neutral, accept any answer and never let participants feel they were wrong. The suggested reply simply confirms the participant did what was needed, without judging correctness.",
+    "distractorNotes": [
+      "",
+      "Showing more acceptance of 'correct' answers biases the participant and breaks neutrality.",
+      "This makes the participant feel incorrect and reveals the expected path.",
+      "Repeated 'why' questions are discouraged and this could make the participant defensive."
+    ],
+    "source": {
+      "doc": "UT Manual",
+      "pages": "286, 291"
+    }
+  }
+]

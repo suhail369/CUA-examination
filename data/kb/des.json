@@ -1,0 +1,1137 @@
+{
+  "module": "DES",
+  "title": "The Science and Art of Effective Web and Application Design",
+  "summary": "The design course of the CUA track. It organizes detailed interface design around four focal points (navigation, presentation, content and interaction), then covers standard screen elements, design systems and wireframes. Later sections apply the same user-centered thinking to newer technologies, accessibility, international audiences and the organizational side of running a UX practice.",
+  "sections": [
+    {
+      "title": "Section 1: Design Is Science and Art",
+      "overview": "Positions user-centered design (UCD) as part objective science and part subjective art. Reviews the VIMM model, the ISO definition of UCD, the traits and benefits of usable interfaces, and introduces the four focal points of design and heuristic evaluation.",
+      "concepts": [
+        {
+          "name": "VIMM model",
+          "detail": "Four kinds of work users perform: Visual, Intellectual, Memory and Motor. Design reduces each: match screen flow to task flow and group content (visual); give previews, escapes and consistent controls (intellect); favor recognition over recall and keep options visible (memory); use short distances, large targets and defaults (motor).",
+          "pages": "10-14"
+        },
+        {
+          "name": "ISO 9241-210",
+          "detail": "The standard for human-centered design of interactive systems, formerly ISO 13407. Its cycle is: plan the process, specify context of use, specify user and organizational requirements, produce design solutions, evaluate against requirements, and repeat until requirements are met.",
+          "pages": "15"
+        },
+        {
+          "name": "Six elements of UCD",
+          "detail": "Active involvement of users, clear understanding of user requirements, allocation of function between users and technology, iteration of design solutions, multi-disciplinary design, and attention to the whole user experience.",
+          "pages": "15-23"
+        },
+        {
+          "name": "User involvement by stage",
+          "detail": "Interviews and indirect data gathering come at the beginning, contextual inquiry early, low-fidelity prototype tests early to mid-point, advanced prototype tests at the final stage, and satisfaction surveys at mid-point and final stage.",
+          "pages": "16"
+        },
+        {
+          "name": "Users are not designers",
+          "detail": "Involving users means learning who they are, what they do, what hurts, and watching them attempt tasks. Expert users may act as subject matter experts, but putting users on the team or voting on designs (\"democratic design\") is not UCD.",
+          "pages": "17"
+        },
+        {
+          "name": "Do versus say",
+          "detail": "Self-report is unreliable: people give socially acceptable answers, misremember, rationalize, cannot describe their own mental models and predict their future behavior poorly. Observe behavior instead.",
+          "pages": "18"
+        },
+        {
+          "name": "Allocation of function",
+          "detail": "Give technology the work it does more easily than people, such as remembering and displaying details in a shared calendar.",
+          "pages": "20"
+        },
+        {
+          "name": "Iteration",
+          "detail": "A design, prototype, evaluate loop. Easy to grasp but hard to implement because it contradicts \"right first time\" and makes cycle count and cost hard to predict. The whole process should iterate, not just one design.",
+          "pages": "21-22"
+        },
+        {
+          "name": "Characteristics of usable interfaces",
+          "detail": "Learnable, efficient, memorable and satisfying. A good design is also intuitive (matches the mental model), consistent, error-preventing, feedback-giving and encourages exploration.",
+          "pages": "27"
+        },
+        {
+          "name": "Cost of skipping early research",
+          "detail": "Design freedom is highest at the start, when least is known. Rushing user and task analysis pushes cost downstream into revisions, training and help desk; investing early front-loads cost and lowers the total.",
+          "pages": "29-31"
+        },
+        {
+          "name": "Four focal points of design",
+          "detail": "Navigation (can users find it), Presentation (is it easy to comprehend), Content (is it what users want) and Interaction (can users act on it). Users experience them together; the split is an organizing scheme for assessment.",
+          "pages": "32-33"
+        },
+        {
+          "name": "Heuristic evaluation",
+          "detail": "A systematic inspection of an interface against research-based rules of thumb to find and prioritize problems. It involves no users, and helps focus later usability testing and redesign.",
+          "pages": "34-35"
+        }
+      ],
+      "principles": [
+        "Pay attention to what users do, not what they say (p. 18).",
+        "Adding users to the design team does not make a design user-centered (p. 17).",
+        "Requirements need user, scenario and task context; a design that meets the feature list but is not usable is not appropriate (p. 25).",
+        "Think about users early, while the freedom to change the design is still high (p. 29).",
+        "More user-centered design up front means fewer hidden downstream costs (pp. 30-31).",
+        "Fix known problems through heuristic review so usability testing can reach deeper issues (p. 34)."
+      ],
+      "methods": [
+        {
+          "name": "Heuristic evaluation",
+          "when": "To benchmark an existing design or decide where testing and redesign should focus, without recruiting users.",
+          "steps": [
+            "Choose a checklist organized by the four focal points",
+            "Review several pages against each statement",
+            "Rate each statement 1 (low) to 5 (high)",
+            "Total the ratings per focal point and prioritize the weak areas"
+          ],
+          "pages": "34-35"
+        },
+        {
+          "name": "ISO human-centered design cycle",
+          "when": "As the overall process frame for any interactive system project.",
+          "steps": [
+            "Plan the human-centered process",
+            "Specify the context of use",
+            "Specify user and organizational requirements",
+            "Produce design solutions",
+            "Evaluate designs against requirements and iterate"
+          ],
+          "pages": "15"
+        }
+      ]
+    },
+    {
+      "title": "Section 2: Navigation",
+      "overview": "Navigation is treated as the key to usability, since most observed problems come from users failing to find things. The section defines four primary navigation systems and six supplemental ones, and gives rules for choosing and combining them.",
+      "concepts": [
+        {
+          "name": "Why navigation matters",
+          "detail": "Poorly designed navigation is credited with 80% of observed usability problems. Good navigation lets users answer four questions: where am I, where can I go, how do I get there, and how do I get back.",
+          "pages": "40-49"
+        },
+        {
+          "name": "Sites versus applications",
+          "detail": "On websites the information architecture drives navigation; in applications task flows drive it. Blended domains such as e-commerce and intranets must serve both.",
+          "pages": "51"
+        },
+        {
+          "name": "Hierarchical drill-down",
+          "detail": "Modal \"down and back\" access through a transient menu that disappears after selection. Used when one task must finish before another starts and to cut the number of top-level choices. Single-level hierarchies allow no level skipping; multi-level ones do.",
+          "pages": "53-60"
+        },
+        {
+          "name": "Simple versus annotated link menus",
+          "detail": "Simple link menus suit users who need little context to choose. Annotated link menus add a short description when users need more information to pick the right option.",
+          "pages": "59-60"
+        },
+        {
+          "name": "Text versus icon navigation",
+          "detail": "Some research shows first-time users complete tasks faster with text menus. Icons are often preferred for looks, so weigh preference (willingness to use) against performance.",
+          "pages": "62"
+        },
+        {
+          "name": "Persistent navigation",
+          "detail": "Always available at a given level, giving random, non-modal access. Used when users jump between related tasks or content and the number of choices is manageable. Forms include top bars and tabs, left-hand lists, hamburger, tree, accordion and cascading or mega menus.",
+          "pages": "63-79"
+        },
+        {
+          "name": "Top navigation versus left list",
+          "detail": "A top bar is well understood and leaves full page width for content but only works when options fit one row. A left list shows more choices and multiple levels but long lists overwhelm and fall below the fold.",
+          "pages": "65-69"
+        },
+        {
+          "name": "Hamburger menu",
+          "detail": "For when there is no room for tabs. Low discoverability hurts UX metrics (hiding main navigation is said to cut discoverability almost in half) and there is no information scent. Label it MENU and pair it with visible navigation.",
+          "pages": "70-73"
+        },
+        {
+          "name": "Tree, accordion and mega menus",
+          "detail": "Trees let several sections stay open; accordions open one at a time. Mega menus group cascading options in one large panel, keeping options above the fold but covering content when open.",
+          "pages": "74-79"
+        },
+        {
+          "name": "Sequential navigation",
+          "detail": "Structures step-by-step tasks, makes the path explicit and reduces entry errors; may be modal or non-modal. Wizards break complex activities into short steps and need numbered steps or a progress indicator. Parallax scrolling is discouraged.",
+          "pages": "80-88"
+        },
+        {
+          "name": "Search",
+          "detail": "Most efficient for known-item needs. Variants are simple search, advanced search (many infrequently needed criteria) and faceted or parametric search (filters added and removed in any order). Recognition beats recall, so browsing must still be well labeled.",
+          "pages": "89-99"
+        },
+        {
+          "name": "Supplemental navigation",
+          "detail": "Index pages, breadcrumbs (location-based, path-based, attribute), quick links, secondary windows, utility (header) links at top right, and footer links including expanded \"fat\" or \"doormat\" footers.",
+          "pages": "101-111"
+        }
+      ],
+      "principles": [
+        "No navigation is best: prefer a single display, scrolling page or sequential interface where possible (p. 100).",
+        "If the task is modal use hierarchical drill-down; if non-modal use persistent navigation (p. 100).",
+        "Use search when the user knows the label or the set is huge; reserve tree views for experts facing very many choices (p. 100).",
+        "Every additional navigation alternative adds complexity and time, so each must be justified (p. 45).",
+        "Group long menus in sets of 8-10 and limit hierarchical menus to two levels (pp. 69, 76, 78).",
+        "Make Home the first tab or top link and always highlight the current selection (pp. 67, 69).",
+        "On results pages show the result count, the original search term and the ordering criteria, with the most relevant first (p. 96).",
+        "Secondary windows should be smaller than the primary, easy to close and limited to one at a time (p. 107)."
+      ],
+      "methods": [
+        {
+          "name": "Selecting a navigation structure",
+          "when": "When deciding the primary navigation model for a site or application.",
+          "steps": [
+            "Ask whether navigation is needed at all",
+            "For exploration focus on the information architecture; for tasks focus on the scenario",
+            "Choose drill-down for modal use and persistent navigation for non-modal use",
+            "Add search for known labels or huge sets",
+            "Layer supplemental systems where users need them"
+          ],
+          "pages": "100-112"
+        },
+        {
+          "name": "Designing simple search",
+          "when": "When adding site search as a navigation aid.",
+          "steps": [
+            "Place search prominently in global navigation on every page",
+            "Make the field wide enough for 2-3 word queries",
+            "Put the action button immediately right of the field and let Enter launch the search",
+            "Consider autosuggest",
+            "Design the results page with counts, search term, priority and chunking"
+          ],
+          "pages": "90-96"
+        }
+      ]
+    },
+    {
+      "title": "Section 3: Presentation",
+      "overview": "Covers how visual design directs attention and supports comprehension. Topics run from eye movement and Gestalt grouping through layout and device strategies to color, graphics and icons, and typography.",
+      "concepts": [
+        {
+          "name": "Fixations and saccades",
+          "detail": "Eye movement alternates between fixations, where the eye pauses to focus, and saccades, the rapid jumps between them. Eye tracking and heat maps show where users look, not what they understand, so task success must still be measured.",
+          "pages": "126-131"
+        },
+        {
+          "name": "Attention drivers",
+          "detail": "Attention goes first to high contrast, irregular shapes, larger areas, saturated color, and faces along with the direction of their gaze.",
+          "pages": "129-133"
+        },
+        {
+          "name": "Gestalt principles",
+          "detail": "People perceive wholes rather than parts. The principles used here are similarity (shape, size, color, shade), proximity, common area (shared bounded region) and connectedness (a linking element).",
+          "pages": "134-136"
+        },
+        {
+          "name": "Hierarchical visual processing",
+          "detail": "Users take in a screen in levels: an initial impression of shapes and color, then distinct content areas, then detail. Western readers scan left to right and top to bottom and look top-middle for key content.",
+          "pages": "140-141"
+        },
+        {
+          "name": "Grid systems",
+          "detail": "Grids are the organizing containers for a design and the basis of templates and standards. Common structures are column, modular and hierarchical grids, with consistent margins and gutters.",
+          "pages": "142-146"
+        },
+        {
+          "name": "The fold and false bottoms",
+          "detail": "Critical information, navigation and links belong above the fold; supporting material below. A false bottom occurs when elements line up so the page appears to end at the fold.",
+          "pages": "148-150"
+        },
+        {
+          "name": "Display layouts",
+          "detail": "Liquid layouts fill the window as it resizes; static centered layouts keep equal outer margins; static left-justified layouts anchor to the upper left.",
+          "pages": "151-152"
+        },
+        {
+          "name": "Responsive versus adaptive design",
+          "detail": "Responsive design uses fluid layouts for one site across devices: one version to maintain and good search performance, but higher load time and no tailoring to context. Adaptive design serves pre-defined layouts per device: best experience and faster loads, but more design and development work.",
+          "pages": "153-158"
+        },
+        {
+          "name": "Density versus clutter",
+          "detail": "Data-dense screens suit time-critical work and expert, frequent users. Clutter is a problem of organization, such as too many alignment points and too little white space, not of quantity.",
+          "pages": "159-163"
+        },
+        {
+          "name": "Color fundamentals and deficiency",
+          "detail": "Color is perceived through hue, saturation, contrast and brightness; RGB is the display model and CMYK the print model. About 9% of men and 0.5% of women are color deficient (protanopia red, deuteranopia green, tritanopia blue).",
+          "pages": "123, 166-172"
+        },
+        {
+          "name": "Hazards of color",
+          "detail": "More than five or six colors slows search because too much pops out. Saturated designs fatigue and add noise. Saturated red and blue together cause chromostereopsis, a vibrating effect arising from chromatic aberration.",
+          "pages": "178-182"
+        },
+        {
+          "name": "Typography and legibility",
+          "detail": "Point size runs from ascender top to descender bottom; x-height explains why equal point sizes look different. Serif or sans-serif is now acceptable on screen. Monospaced type is least readable; all caps historically slowed reading by 14-20%.",
+          "pages": "199-215"
+        }
+      ],
+      "principles": [
+        "Use color for emphasis, never as the only cue; add text labels or textures and test in monochrome (p. 170).",
+        "Limit a color-coding scheme to five or six colors, and use different colors only for differences in meaning (pp. 177-178).",
+        "Use tables for individual, precise values and graphs for large data sets and relationships; prefer 2D charts over 3D (pp. 194-195).",
+        "Always label icons, keep them visually distinct and consistent, and test them as a group (pp. 187-192).",
+        "Reserve underlining for clickable text and avoid italics and all caps in running text (pp. 205-207).",
+        "Adults read fastest near 100 characters per line but prefer 65-75; children and low-literacy readers do best at 45 (p. 213).",
+        "Set line spacing 3-4 pixels larger than the type, for example 14/18, and use relative font units such as ems or rems (pp. 202, 214).",
+        "Capture attention only when necessary, starting with the quietest treatment: dimmed text first, animation and video last (p. 216)."
+      ],
+      "methods": [
+        {
+          "name": "Planning a responsive or adaptive design",
+          "when": "When one browser-based design must serve PC, tablet and smartphone.",
+          "steps": [
+            "Understand the device-specific user experience",
+            "Determine target devices",
+            "Scale the information architecture",
+            "Choose the right navigation mechanism",
+            "Scale content presentation to screen size and decide what moves or disappears",
+            "Design controls for each interaction modality"
+          ],
+          "pages": "154-158"
+        },
+        {
+          "name": "Presentation critique of a cluttered screen",
+          "when": "When evaluating an existing page by principle instead of preference.",
+          "steps": [
+            "Review layout and count alignment points",
+            "Check use of Gestalt grouping",
+            "Check color and shading",
+            "Check graphics and icons",
+            "Check presentation of text",
+            "Recommend improvements for each problem"
+          ],
+          "pages": "159-164"
+        }
+      ]
+    },
+    {
+      "title": "Section 4: Content",
+      "overview": "Addresses writing for screens, where users scan impatiently. It covers writing style, word choice and mechanics, techniques that support scanning, and the governance of content through style guides and content strategy.",
+      "concepts": [
+        {
+          "name": "Print versus digital reading",
+          "detail": "A cited study found no significant difference in reading speed (about 200 wpm on paper, 180 wpm on screen) or comprehension, although participants preferred paper. Preference did not affect comprehension.",
+          "pages": "221-222"
+        },
+        {
+          "name": "Writing style",
+          "detail": "The choices that shape how content appeals to users: informal (relaxed, conversational) or formal (restrained, factual). Second person and contractions create a friendly tone; third person creates distance. Tone must stay consistent because it reflects the brand.",
+          "pages": "224, 229"
+        },
+        {
+          "name": "Capitalization",
+          "detail": "Title case capitalizes major words; sentence case capitalizes only the first word and proper nouns. An example rule set uses title case for navigation tabs, button labels and column headers, and sentence case for page titles, field labels, body text, messages and links.",
+          "pages": "225-226"
+        },
+        {
+          "name": "Active and passive voice",
+          "detail": "Active voice puts the doer before the verb and is preferred, especially for instructions and labels. Passive is acceptable in headlines, links, captions and bullets when it front-loads key words, since users scan the first 7-11 characters.",
+          "pages": "227-228"
+        },
+        {
+          "name": "Denotation, connotation, vagueness",
+          "detail": "Denotation is the literal meaning; connotation the emotional or implied meaning; vague words have unspecific or multiple meanings. Precise wording is the goal.",
+          "pages": "231"
+        },
+        {
+          "name": "Simplicity and jargon",
+          "detail": "Simple terms are processed faster. Avoid acronyms, abbreviations and jargon unless target users would understand them unaided. The Plain Writing Act of 2010 mandates plain language for US government agencies.",
+          "pages": "232-234"
+        },
+        {
+          "name": "Call to action",
+          "detail": "Buttons work as CTAs because of size, color and white space. Keep them under four or five words, convey value, personalize, and avoid friction words such as Submit, Order and Buy. Do not use \"here\" as a link label.",
+          "pages": "235-236"
+        },
+        {
+          "name": "Readability",
+          "detail": "A measure of how easy a passage is to understand. Formulas use word length (semantic difficulty) and sentence length (syntactic complexity), reported against a reading grade level.",
+          "pages": "239"
+        },
+        {
+          "name": "Sentence and paragraph length",
+          "detail": "Vary sentences between 8 and 20 words. Comprehension was 100% under 8 words, above 90% at 14 words and below 10% at 43 words. Paragraphs hold one theme, open with a topic sentence and run one to four sentences.",
+          "pages": "242-244"
+        },
+        {
+          "name": "Inverted pyramid",
+          "detail": "A journalistic structure that states the conclusion first and leaves fine points to the end or another page, matching scanning behavior.",
+          "pages": "245"
+        },
+        {
+          "name": "Lists and headlines",
+          "detail": "Bulleted lists aid skimming; numbered lists are for sequences or numeric hierarchy only. Effective headlines are 5-8 words, summarize the article, use the user's vocabulary and positive language. Curiosity hooks rely on the information-gap theory.",
+          "pages": "246-249"
+        },
+        {
+          "name": "Content strategy",
+          "detail": "A plan for creating, presenting, delivering and governing content. Components: synchronized brand and content guidelines, management of existing content, a consistent development process, and a governance process.",
+          "pages": "255-258"
+        }
+      ],
+      "principles": [
+        "Write for scanning: concise, easily scanned and objective content (p. 241).",
+        "Put important keywords first in headings, links and lead sentences (pp. 228, 242).",
+        "Test competing word choices with users early in design (p. 230).",
+        "Factor out repeated words and be brief without being cryptic (pp. 233-234).",
+        "Inconsistent capitalization and spelling errors damage perceived credibility (pp. 225, 237).",
+        "Write it, set it aside, then review; get a second pair of eyes and use a style reference (p. 238).",
+        "Show last-updated annotations and cite credible sources to assure currency and accuracy (p. 250)."
+      ],
+      "methods": [
+        {
+          "name": "Rewriting for scannability",
+          "when": "When existing dense prose must be made usable on screen.",
+          "steps": [
+            "State the main point first (inverted pyramid)",
+            "Break text into short single-theme paragraphs with meaningful subheadings",
+            "Convert series into bulleted lists and procedures into numbered lists",
+            "Change passive sentences to active and cut unnecessary words",
+            "Add an on-page list of links for long pages"
+          ],
+          "pages": "241-252"
+        },
+        {
+          "name": "Building a content strategy",
+          "when": "When an organization needs effective, reusable and governed content.",
+          "steps": [
+            "Create and synchronize brand and content guidelines",
+            "Inventory and manage existing content with version control",
+            "Define a consistent content development process",
+            "Institute governance to oversee the process and keep guidelines current"
+          ],
+          "pages": "255-256"
+        }
+      ]
+    },
+    {
+      "title": "Section 5: Interaction",
+      "overview": "Interaction is where cognition turns into motor action. The section covers input devices and touch, a catalogue of UI controls with when-to-use guidance, and error prevention, detection, handling and feedback messaging.",
+      "concepts": [
+        {
+          "name": "Graphic states and affordance",
+          "detail": "Controls signal state: normal (available), depressed (selected), disabled (not currently available) and cursor hinting. Perceived affordance means users can tell how an object behaves from its look; ghost and flat buttons signal clickability less clearly.",
+          "pages": "266, 302"
+        },
+        {
+          "name": "Device switching",
+          "detail": "Moving between keyboard and mouse costs about 3-8 keystrokes each time. Keep an interface keyboard- or mouse-oriented and provide shortcuts for experts.",
+          "pages": "268"
+        },
+        {
+          "name": "Touch targets and thumb zones",
+          "detail": "Tappable areas should be 48 x 48 px with 8-10 px padding, and contextual menus should appear above the target. Core functions belong in the natural thumb zone, not the stretch or \"ow\" zones; one-handed use (49%) is the most common grip.",
+          "pages": "271-274"
+        },
+        {
+          "name": "Touch challenges",
+          "detail": "Affordance is hard to convey without hover, and data entry is awkward and error-prone. Reinforce entry with strong visual, audio or haptic feedback.",
+          "pages": "275"
+        },
+        {
+          "name": "Text entry controls",
+          "detail": "Single-line boxes for short variable data; multi-line for long narratives (show remaining character count); formatted or masked boxes for long error-prone strings. Auto-tab suits frequent users and only formatted fields; autosuggest speeds entry from long lists.",
+          "pages": "278-287"
+        },
+        {
+          "name": "Label alignment",
+          "detail": "Top-aligned labels give the fastest completion but use most vertical space. Right-aligned are fast where vertical space is tight and labels are short. Left-aligned are easiest to scan but slowest to complete, useful for unfamiliar data. In-field labels suit very short forms.",
+          "pages": "282-285"
+        },
+        {
+          "name": "Single-choice controls",
+          "detail": "Radio buttons show all mutually exclusive options (never one alone, never to launch actions). Drop-down lists save space but hide options. List boxes keep several options visible. Sliders suit relative values with four or more steps.",
+          "pages": "289-296"
+        },
+        {
+          "name": "Multiple-choice controls",
+          "detail": "Check boxes for a manageable set; checkbox lists when multi-select is essential; multi-select list boxes when it is rare. List builders (add-remove, accumulator) handle very long lists. Text lists of 12 or more items are ordered alphabetically.",
+          "pages": "290, 297-298, 314"
+        },
+        {
+          "name": "Multi-function controls",
+          "detail": "Spin control (small exact numeric steps), date picker, combo box (list plus free entry), deferred create or progressive disclosure, editable grid (frequent fast editing), complex list or table, and tree view (up to four levels).",
+          "pages": "306-317"
+        },
+        {
+          "name": "Buttons versus links",
+          "detail": "Use command buttons, labeled with imperative verbs, for actions and links for navigation. Links should be colored and underlined, descriptive (7-11 words is cited as most useful) and never \"click here\".",
+          "pages": "301-305"
+        },
+        {
+          "name": "Error detection and messages",
+          "detail": "Field-level detection validates at entry; form-level detection validates on submit, checks required fields and cross-page consistency. Messages appear as secondary windows (destructive actions), embedded messages or inline validation.",
+          "pages": "323-327"
+        },
+        {
+          "name": "Information messages",
+          "detail": "Tooltips label controls and infotips describe them, appearing after 0.5 seconds of hover. Show an activity indicator for 2-5 second waits and a progress bar for longer. Confirm important completed transactions with details and next steps.",
+          "pages": "328-330"
+        }
+      ],
+      "principles": [
+        "Choose controls from the user and task: goal, expertise, frequency, complexity, error likelihood and consequences, and space (p. 277).",
+        "Consider a default for any option chosen 80% or more of the time, unless it is dangerous; avoid default opt-ins (pp. 289-290).",
+        "Prevent errors first: prefer selection over entry, disable non-applicable choices, offer previews and confirm destructive actions (pp. 321-322).",
+        "A good error message says what was entered, what was wrong, what to do and the consequences, without blaming or alarming (pp. 326-327).",
+        "When the system knows the fix: fix it, inform the user, or ask permission (p. 324).",
+        "Do not confirm routine repeated actions, and do not auto-redirect away from a confirmation page (p. 330).",
+        "Make text boxes slightly larger than the longest expected entry and place the cursor in the first field (p. 278).",
+        "Show actual progress when time is predictable; otherwise use an indeterminate animated bar (p. 329)."
+      ],
+      "methods": [
+        {
+          "name": "Selecting a UI control",
+          "when": "When matching a control to a task using the UI Controls reference tables.",
+          "steps": [
+            "Identify the task type: enter data, take an action, set a choice, choose from a list, or analog setting",
+            "Establish list length (short or long) and whether data is static or dynamic",
+            "Establish available space and primary input device",
+            "Check whether one option is predictable at 80% probability and set a default",
+            "Pick the control from the matching table row"
+          ],
+          "pages": "UI Controls 3-13"
+        },
+        {
+          "name": "Designing a feedback message",
+          "when": "When a dialog must report progress, confirmation or an error.",
+          "steps": [
+            "Decide the message type: informational, progress, confirmation or error",
+            "Give the dialog a meaningful title and only the window controls it needs",
+            "Write a precise, familiar, non-accusatory message",
+            "State what to do next and any consequences",
+            "Provide appropriately labeled action buttons"
+          ],
+          "pages": "325-331"
+        }
+      ]
+    },
+    {
+      "title": "Section 6: Screen Elements and Wireframes",
+      "overview": "Explains why common screen elements and templates matter and gives standards for login, tables, forms, content and product pages, dashboards and video. It then covers templates, design systems and Atomic Design, and closes with low- and high-fidelity wireframes.",
+      "concepts": [
+        {
+          "name": "Screen elements and consistency",
+          "detail": "Screen elements are portions of a template that support specific user tasks. Internally, reuse saves design, development and maintenance time; externally, consistent designs are easier to learn and build confidence and brand trust.",
+          "pages": "336-338"
+        },
+        {
+          "name": "Designs based on mental models",
+          "detail": "Users carry templates for how kinds of sites should look, and visual complexity lowers appeal. Put elements where users expect them and say as much as possible with as few elements as possible.",
+          "pages": "340"
+        },
+        {
+          "name": "Page layout patterns",
+          "detail": "A consistent high-level structure has fixed elements and predictable zones. Named patterns: F-shape (news), Z-shape (landing pages), card layout (e-commerce) and hidden navigation (mobile apps).",
+          "pages": "341-343"
+        },
+        {
+          "name": "Login and authentication",
+          "detail": "Use logical tab order, offer auto-fill or \"remember me\", make recovery easy, and return failed fields blank with a simple message at the top. Cited security guidance: no forced composition rules or frequent changes, encourage long passwords, allow paste, limit failed attempts, use two-factor authentication.",
+          "pages": "344-346"
+        },
+        {
+          "name": "Tables",
+          "detail": "Left-align most columns, right-align numeric values being compared, match header alignment to data, and center long headers over fixed-length data. Alternate row shading, in groups of 3-5 lines for large lists; show sortable columns with carets and offer filters.",
+          "pages": "347-348"
+        },
+        {
+          "name": "Forms: tab order and length",
+          "detail": "Top-to-bottom then left-to-right is the most conventional tab order. Long scrolling forms suit a single continuous flow; pagination suits natural breaks or follow-up questions that depend on earlier answers.",
+          "pages": "349-351"
+        },
+        {
+          "name": "Scrolling and infinite scroll",
+          "detail": "Cited figures: 57% of viewing time is above the fold and 90% of mobile users scroll within 14 seconds. Infinite scroll is an attention-capture pattern; implement it with break points every 7-8 items, progress indicators and exit ramps.",
+          "pages": "352-353"
+        },
+        {
+          "name": "Product pages and the buying sieve",
+          "detail": "The purchase funnel filters customers through need recognition, information search, evaluation of alternatives, purchase decision and post-purchase evaluation. Show 4-5 reviews on the detail page with a link to more.",
+          "pages": "355-358"
+        },
+        {
+          "name": "Dashboards",
+          "detail": "Operational dashboards show status at a glance; strategic ones track long-term direction. Provide actionable information, put the critical items first, flag what needs attention, place comparable data side by side and allow drill-down.",
+          "pages": "359-361"
+        },
+        {
+          "name": "Templates, standards and specifications",
+          "detail": "Create templates for designs covering 80% of screens and keep them in a central repository run by the central UX team. Standards are high-level and generic; specifications are project-specific and pixel-perfect.",
+          "pages": "367-372"
+        },
+        {
+          "name": "Design systems and Atomic Design",
+          "detail": "A design system is a documented library of connected elements: design tokens (smallest values), icon and component libraries, style guides, grids and tone-of-voice guides. Atomic Design levels are atoms, molecules, organisms, templates and pages.",
+          "pages": "374-380"
+        },
+        {
+          "name": "Wireframe fidelity",
+          "detail": "Low fidelity (paper, sketches, limited color) tests navigation and labeling early; it is fast and invites critique but is unrealistic and cannot test graphics or response time. High fidelity (click-through, partly coded) tests detailed design later, at higher cost and with less openness to criticism.",
+          "pages": "381-390"
+        }
+      ],
+      "principles": [
+        "A team should have a good reason for not starting from a template (p. 368).",
+        "A one-off screen needs to be a good design, not a template (p. 368).",
+        "Do not design detail too early; early testing or scope may remove those screens (p. 381).",
+        "Resistance to change grows with the effort invested, so match fidelity to the design stage (p. 390).",
+        "Place critical calls to action above the fold and avoid false bottoms (p. 352).",
+        "For video, stream where possible, show length and time remaining, give play and pause at minimum, and provide transcripts (p. 366).",
+        "Present the minimum number of form fields and group related ones together (p. 351).",
+        "Wireframes illustrate and explore options; they are not the production front end (p. 373)."
+      ],
+      "methods": [
+        {
+          "name": "Creating a design template",
+          "when": "When a design pattern recurs across most screens and should become a standard.",
+          "steps": [
+            "Describe the template and the problem it addresses",
+            "Outline the solution and its individual elements",
+            "Add example images",
+            "Attach any reusable code",
+            "Decide whether variations belong inside it or as separate templates",
+            "Publish it to the central repository under governance"
+          ],
+          "pages": "367-372"
+        },
+        {
+          "name": "Choosing wireframe fidelity",
+          "when": "At the start of each design and test round.",
+          "steps": [
+            "Weigh time and resources available",
+            "Identify the design stage: early or detailed",
+            "State the testing and evaluation goals",
+            "Decide the type of feedback wanted",
+            "Use low fidelity for structure and labels, high fidelity for controls, flow and graphics"
+          ],
+          "pages": "382-391"
+        }
+      ]
+    },
+    {
+      "title": "Section 7: Digital Transformation (Voice, IoT, etc.)",
+      "overview": "Argues that new technologies such as IoT, bots, voice, AR/VR and AI still need user-centered design, with function allocation as a critical step. It notes high failure rates for technology-led projects and offers technology-specific design tricks.",
+      "concepts": [
+        {
+          "name": "Digital transformation",
+          "detail": "Presented as automating manual activities. Buying fashionable tools is not enough: cited surveys report 74% of IoT projects failing, 30% failing at proof of concept, and only about 17% of companies seeing a big payoff.",
+          "pages": "399-402"
+        },
+        {
+          "name": "Seamless transformation",
+          "detail": "The technology disappears while the experience becomes more intelligent. A smart filter indicator turns complex readings into \"good\", \"replace soon\" or \"change now\", removing the need to remember, calculate or guess.",
+          "pages": "403"
+        },
+        {
+          "name": "Limits of voice assistants",
+          "detail": "Users report satisfaction only about half the time. Problems include multi-step or ambiguous commands, weak contextual memory, dependence on connectivity, accents and slang, limited customization, and privacy worries about always listening.",
+          "pages": "404-405"
+        },
+        {
+          "name": "Function allocation and the Fitts list",
+          "detail": "Paul Fitts's 1951 list underlies function allocation: deciding what people should do and what machines should do. Commonly named human strengths are improvisation, physical adaptability and enjoyment.",
+          "pages": "406-408"
+        },
+        {
+          "name": "AI-enabled personalization",
+          "detail": "In the banking example, a model of the customer by segment and individual (data, lifestyle, tasks in progress, current emotion) drives contextual interaction, cross-channel continuity, next best action and persuasion strategy.",
+          "pages": "410"
+        },
+        {
+          "name": "Chatbot trick",
+          "detail": "In chatbots people prefer selecting buttons to typing, because a button needs only recognition and is physically easier.",
+          "pages": "416"
+        },
+        {
+          "name": "Voice mental models",
+          "detail": "Users conceptualize a voice assistant in one of three ways: as an interface to something else, as a handy helper (personal assistant), or as a huge store of knowledge (a brain).",
+          "pages": "417"
+        },
+        {
+          "name": "VR and AR",
+          "detail": "VR sickness is essentially motion sickness; teleport users instead of making them walk or fly. Augmented reality layers digital content on the physical surroundings so real and virtual interact in real time.",
+          "pages": "418-419"
+        }
+      ],
+      "principles": [
+        "Every new technology still needs user-centered design, good structure and good detailed design (p. 412).",
+        "Function allocation is critical before detailed design of new facilities (pp. 406, 412).",
+        "In voice design, obtain one piece of information at a time and keep prompts brief (p. 413).",
+        "Write for the ear, not the eye, and avoid technical or legal jargon (p. 413).",
+        "Offer a way out when the user is stuck, never blame the user, and use confirmation selectively (p. 413).",
+        "In bots, offer buttons in preference to free-text entry (p. 416).",
+        "In VR, teleport instead of simulating travel (p. 418)."
+      ],
+      "methods": [
+        {
+          "name": "Function allocation",
+          "when": "When automating a manual activity or introducing AI, bots, voice or IoT into a task.",
+          "steps": [
+            "List the functions in the activity",
+            "Assign to technology what it does more easily, such as monitoring, remembering and calculating",
+            "Keep with people what they do better or value, such as improvisation, adaptability and enjoyment",
+            "Then apply normal structural and detailed design, including VIMM analysis"
+          ],
+          "pages": "406-412, 420"
+        }
+      ]
+    },
+    {
+      "title": "Section 8: Accessibility",
+      "overview": "Explains how disability is understood, why and under which laws designs must be accessible, the main disability types and assistive technologies, the WCAG and Section 508 guidelines, and how to evaluate a design for accessibility.",
+      "concepts": [
+        {
+          "name": "Medical versus social model",
+          "detail": "The medical model sees the person as the cause of disability and implies a need for cures. The social model sees disability as the result of environmental, social and attitudinal barriers, placing the onus on society.",
+          "pages": "425-427"
+        },
+        {
+          "name": "Why design accessibly",
+          "detail": "Barrier-free design benefits everyone and widens reach; an estimated 20% of the general population has some form of disability. Reasons given are technological, moral, legal and financial.",
+          "pages": "428-430"
+        },
+        {
+          "name": "Accessibility laws",
+          "detail": "United States: Americans with Disabilities Act, Rehabilitation Act Section 508 (federal procurement of accessible IT) and the CVAA (communications and video). United Kingdom: Disability Discrimination Act 1995 and Equality Act 2010. Other countries have their own acts.",
+          "pages": "431-432"
+        },
+        {
+          "name": "Types of disability",
+          "detail": "Visual (blindness, low vision, color blindness), hearing, motor (for example cerebral palsy, multiple sclerosis, Parkinson's) and cognitive (learning differences, memory impairment, autism spectrum). Disability rates rise with age.",
+          "pages": "433-434"
+        },
+        {
+          "name": "Assistive technologies",
+          "detail": "Visual: screen readers such as JAWS, magnifiers, Braille displays, voice recognition. Hearing: captions and transcripts. Motor: devices that work through or emulate the keyboard, such as mouth sticks, head wands, switches and eye tracking. Cognitive: no dedicated technology.",
+          "pages": "436-438"
+        },
+        {
+          "name": "Designing for cognitive disabilities",
+          "detail": "Break complex processes into smaller steps, add supplemental media, build highly structured pages with headings and lists, and use short, simple, unambiguous phrases.",
+          "pages": "438"
+        },
+        {
+          "name": "W3C and WAI guidelines",
+          "detail": "The W3C's Web Accessibility Initiative has three guideline sets: WCAG for content, ATAG for authoring tools, and UAAG for browsers and media players.",
+          "pages": "441"
+        },
+        {
+          "name": "WCAG layers",
+          "detail": "Four layers: principles, 12 guidelines (not testable themselves), success criteria at levels A, AA and AAA (A is minimal, AA covers most legal regulations), and sufficient and advisory techniques.",
+          "pages": "442"
+        },
+        {
+          "name": "POUR principles",
+          "detail": "Perceivable (text alternatives, time-based media alternatives, adaptable, distinguishable), Operable (keyboard, enough time, no seizures, navigable), Understandable (readable, predictable, input assistance) and Robust (compatible with user agents and assistive technology).",
+          "pages": "444-450"
+        },
+        {
+          "name": "Accessible responsive design figures",
+          "detail": "Text at least 16px and zoomable to 200% without horizontal scroll, contrast ratio 4.5:1, visible focus indicators, and touch targets of at least 44px on mobile.",
+          "pages": "451"
+        },
+        {
+          "name": "Section 508",
+          "detail": "US accessibility standards for federal agency sites and contractors, with 16 pass/fail HTML standards and 12 written standards for scripts, plug-ins and Java. Meeting them does not guarantee an accessible or usable site.",
+          "pages": "452, 468"
+        },
+        {
+          "name": "Evaluating accessibility",
+          "detail": "Three approaches: automated tools as a first pass, testing by usability or accessibility experts (keyboard-only, screen reader, guidelines check), and usability testing with people who have disabilities.",
+          "pages": "458-468"
+        }
+      ],
+      "principles": [
+        "Automated checkers are a first pass only; always check manually as well (pp. 460, 466).",
+        "Working with a screen reader does not prove a site is accessible; screen reader users are one group among many (p. 465).",
+        "Usability testing with people who have disabilities gives the best insight into their real experience (p. 468).",
+        "Link labels must be descriptive; \"click here\" fails screen reader users who list links (p. 465).",
+        "Never rely on color alone, and keep foreground-background contrast strong (p. 469).",
+        "Everything must work from the keyboard, with a logical tab order (pp. 446, 464).",
+        "Build accessibility into the UX process with accessibility personas (p. 453).",
+        "Accessibility is a collaboration between business, designers and developers and needs dedicated resources (p. 468)."
+      ],
+      "methods": [
+        {
+          "name": "Expert keyboard test",
+          "when": "When checking a site for issues automated tools miss.",
+          "steps": [
+            "Put the mouse aside and use only the keyboard",
+            "Check that tab order through links is logical",
+            "Confirm all links and form fields can be reached and completed",
+            "Resize text",
+            "Check dialogs, rollover content and cascading menus are reachable by keyboard"
+          ],
+          "pages": "464"
+        },
+        {
+          "name": "Screen reader test",
+          "when": "When checking how content is conveyed non-visually.",
+          "steps": [
+            "Listen to the whole page and confirm all content is read",
+            "Check link labels are descriptive out of context",
+            "Check tables announce row and column headers",
+            "Where possible, test with an actual screen reader user"
+          ],
+          "pages": "465"
+        },
+        {
+          "name": "Usability testing with people with disabilities",
+          "when": "To validate real-world accessibility beyond guideline compliance.",
+          "steps": [
+            "Recruit people with a variety of disabilities",
+            "Learn about interacting with persons with disabilities",
+            "Make sure the test location is accessible and barrier-free",
+            "Observe task performance with participants' own assistive technology"
+          ],
+          "pages": "467"
+        }
+      ]
+    },
+    {
+      "title": "Section 9: Internationalization",
+      "overview": "Distinguishes internationalization from localization and explains why cultural differences matter. It lists the detailed design elements that vary by locale and describes a user-centered process, including a cultural review framework, for global products.",
+      "concepts": [
+        {
+          "name": "Internationalization",
+          "detail": "Adapting the interface for potential use anywhere: cultural content is removed to leave a generic core, with locale-specific material in separate modules. Your own country is treated as just another market.",
+          "pages": "474, 503"
+        },
+        {
+          "name": "Localization",
+          "detail": "Adapting an internationalized product to be usable and viable in a particular market. It has technical, national and cultural aspects.",
+          "pages": "474, 503"
+        },
+        {
+          "name": "Why culture matters",
+          "detail": "Translation can go wrong, and metaphors differ. Culturally congruent content lowers the cognitive effort of categorizing and interpreting information and creates a more positive attitude to the design.",
+          "pages": "475"
+        },
+        {
+          "name": "Hofstede's cultural dimensions",
+          "detail": "A model for comparing national cultures with relative scores. The dimensions are descriptive, not value judgments, and do not replace user research. Dimensions referenced include power distance, individualism versus collectivism, masculinity, uncertainty avoidance and long-term orientation.",
+          "pages": "481, 500"
+        },
+        {
+          "name": "Power distance",
+          "detail": "Acceptance of power and hierarchy. High power distance cultures respond to company hierarchy and important people, awards and certifications, top-management vision statements, and structured, restricted access to information.",
+          "pages": "482"
+        },
+        {
+          "name": "Individualism versus collectivism",
+          "detail": "The looseness of the social framework. Collectivist cultures respond to community relations, loyalty programs, clubs and message boards, links to local partners, subdued hyperbole and products shown with groups.",
+          "pages": "483, 501"
+        },
+        {
+          "name": "Reading direction and layout",
+          "detail": "Not all languages read left to right. Arabic and Hebrew are bi-directional, and Arabic characters change shape when combined. Reading direction changes page layout.",
+          "pages": "487-488"
+        },
+        {
+          "name": "Text expansion",
+          "detail": "Allow 200-300% extra space for English strings under 20 characters, 150% for 21-50 characters and 130% for more than 50. Placing input fields below labels helps.",
+          "pages": "489"
+        },
+        {
+          "name": "Numbers, currency, dates and time",
+          "detail": "Decimal and thousands separators, negative number formats and currency formats vary. Date order varies (MM DD YYYY in the US, DD MM YYYY in most of Europe, YYYY MM DD in parts of Asia); DD Month YYYY suits most of the world. Use UTC as the time reference.",
+          "pages": "491, 495-496"
+        },
+        {
+          "name": "Contact information",
+          "detail": "Names, address lines, postal codes and phone formats differ by country. Allow extra fields and country codes, avoid alphabetic phone numbers, and do not split fields unnecessarily.",
+          "pages": "492"
+        },
+        {
+          "name": "Symbols, colors and units",
+          "detail": "Numbers and colors carry cultural meaning (13, 4, 8; red in China), and a check mark is not universal. Hand gestures must never be used as icons. Metric versus imperial units and paper sizes also differ.",
+          "pages": "493-494"
+        },
+        {
+          "name": "Hybrid organizational approach",
+          "detail": "HFI advocates core home-office delivery staff plus local \"cultural factors\" professionals as needed, supported by an ecosystem model of the target population and training that blends human factors, cultural anthropology and social psychology.",
+          "pages": "498-499"
+        }
+      ],
+      "principles": [
+        "Choose translators who know the subject and are native speakers of the target language (p. 486).",
+        "Never use hand shapes or gestures as icons (p. 493).",
+        "Use DD Month YYYY to suit most of the world and UTC as the time reference (p. 496).",
+        "Do not assume neighboring regions or emerging markets are alike (p. 484).",
+        "Test both the internationalized base product and each localized version, using in-country resources (p. 504).",
+        "Interpret participants' behavior within the context of the local culture (p. 504).",
+        "Adapt information architecture and interaction patterns to local mental models instead of imposing Western patterns (p. 497)."
+      ],
+      "methods": [
+        {
+          "name": "Cultural review framework",
+          "when": "When reviewing designs for several target countries.",
+          "steps": [
+            "Apply a model such as Hofstede's dimensions to the target countries",
+            "Cluster countries with similar cultural values",
+            "Review page designs against the design implications of those values",
+            "Make recommendations for each cluster"
+          ],
+          "pages": "500-501"
+        },
+        {
+          "name": "Internationalize, then localize",
+          "when": "When preparing a product for multiple markets.",
+          "steps": [
+            "Remove cultural content from the product and everything shipped with it",
+            "Build a generic core with locale-specific information in separate modules",
+            "Add locale content, documentation, packaging and marketing for each market",
+            "Arrange local resources such as translators, test facilities and support",
+            "Test the base product and the localized versions"
+          ],
+          "pages": "503-504"
+        }
+      ]
+    },
+    {
+      "title": "Section 10: Beyond Design Knowledge",
+      "overview": "Design knowledge alone does not guarantee good outcomes. The section names the barriers to UCD, the skills practitioners need, ways to stay current and certified, and what a mature UX practice requires.",
+      "concepts": [
+        {
+          "name": "Four barrier types",
+          "detail": "UCD runs into technology, legal, marketing (business) and organizational barriers.",
+          "pages": "509"
+        },
+        {
+          "name": "Technology barriers",
+          "detail": "The most common set. Designers lose credibility when they do not research technology standards, do not understand the technology stack, fail to use developers' processes, accept \"it cannot be done\" unchecked, or do not lead on workarounds.",
+          "pages": "510"
+        },
+        {
+          "name": "Legal barriers",
+          "detail": "Regulation such as the US Patriot Act and Sarbanes-Oxley, EU law, licensing agreements and medical-device compliance can add steps and produce sub-optimal task flows mapped by regulators.",
+          "pages": "511"
+        },
+        {
+          "name": "Business and marketing barriers",
+          "detail": "Business requirements can directly oppose user needs. Marketing may cling to legacy nomenclature, bad reputations linger after fixes, and marketing and UCD roles overlap in gathering user requirements.",
+          "pages": "512"
+        },
+        {
+          "name": "Organizational barriers",
+          "detail": "No executive champion, no accountable owner of the user experience, no key usability measures, distributed teams, lack of knowledge, failure to share data and role conflicts.",
+          "pages": "513"
+        },
+        {
+          "name": "Removing barriers",
+          "detail": "Practitioners improve their knowledge, skills and abilities, understand other stakeholders and collaborate. Organizations need an executive champion and must shift feature-first and technology-first mindsets.",
+          "pages": "514"
+        },
+        {
+          "name": "Practitioner skills",
+          "detail": "Three areas: user-centered research and analysis, applying design principles (standards, prototyping tools, technology implications, change management), and evaluating designs through usability testing.",
+          "pages": "515"
+        },
+        {
+          "name": "CUA exam facts",
+          "detail": "100 multiple-choice questions with four responses: UX foundations 20%, user-centered analysis 30%, web and application design 30%, usability testing 20%. About 70% test facts and 30% application. Time limit 2.5 hours, or 4 hours for non-fluent English speakers.",
+          "pages": "520-522"
+        },
+        {
+          "name": "Socializing UX",
+          "detail": "UX is a means to a business end. Speak in terms of ROI, start small, communicate and educate stakeholders, and measure with metrics that resonate with the organization.",
+          "pages": "524"
+        },
+        {
+          "name": "Agile integration",
+          "detail": "Use \"Iteration 0\" for foundational research and overall structure so the big picture is not lost in individual user stories. Later iterations include just-in-time page design, research for future iterations and evaluation of earlier ones.",
+          "pages": "528-529"
+        },
+        {
+          "name": "Executive champion and governance",
+          "detail": "The champion is an individual, not a committee, with the will and budget to influence design practice. Governance manages competing priorities and establishes who owns the user experience, for example through a UX steering committee.",
+          "pages": "531-532"
+        },
+        {
+          "name": "Structure and staffing",
+          "detail": "With good methodology, training and governance, UX staff need not do all the work, but about 10% of the staff delivering products should be UX.",
+          "pages": "533"
+        }
+      ],
+      "principles": [
+        "Check whether \"it cannot be done\" is genuine, and lead on creative technical workarounds (p. 510).",
+        "Translate usability gains into business terms such as reduced learning time and money saved (p. 524).",
+        "Start small: ask for limited access to users and build an ecosystem model from it (p. 524).",
+        "Integrate user requirements with business and marketing requirements instead of ignoring them (pp. 512, 514).",
+        "Set an overall design direction before work is split into releases and iterations (p. 529).",
+        "A mature practice needs an executive champion, strong governance, and the right structure and staffing (p. 531)."
+      ],
+      "methods": [
+        {
+          "name": "Socializing UX in an organization",
+          "when": "When building support for a more mature UX practice.",
+          "steps": [
+            "Frame proposals in the language of business and ROI",
+            "Start with a small, limited user-research effort",
+            "Educate stakeholders on why each UCD step is valuable",
+            "Identify and report UX metrics that resonate with the organization"
+          ],
+          "pages": "523-524"
+        },
+        {
+          "name": "UCD within Agile",
+          "when": "When the organization develops in sprints.",
+          "steps": [
+            "Use Iteration 0 for user research and overall structural design",
+            "Design pages just in time for each user story",
+            "Research ahead for future iterations",
+            "Run usability evaluations of previous iterations"
+          ],
+          "pages": "528-529"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Accumulator",
+      "definition": "A control, also called a list builder or add-remove control, for moving multiple items from a long list into a selected set."
+    },
+    {
+      "term": "Adaptive design",
+      "definition": "Delivering pre-defined layouts for specific device sizes so each can be optimized, as opposed to one fluid layout."
+    },
+    {
+      "term": "Affordance",
+      "definition": "The degree to which a control's appearance signals how it behaves, such as a button that looks clickable."
+    },
+    {
+      "term": "Atomic Design",
+      "definition": "A methodology that builds interfaces from atoms, molecules, organisms, templates and pages."
+    },
+    {
+      "term": "Breadcrumbs",
+      "definition": "A trail of links showing the page's place in the hierarchy, the path taken or the attributes selected, and allowing movement back up."
+    },
+    {
+      "term": "Chromostereopsis",
+      "definition": "A vibrating or floating visual effect when saturated colors from opposite ends of the spectrum, such as red and blue, are side by side."
+    },
+    {
+      "term": "Combo box",
+      "definition": "A text entry field joined to a list so users can pick an option or type a value not on the list."
+    },
+    {
+      "term": "Common area",
+      "definition": "The Gestalt principle that items within a shared bounded region are seen as a group."
+    },
+    {
+      "term": "Connotation",
+      "definition": "The emotional or implied meaning a word carries beyond its literal definition."
+    },
+    {
+      "term": "Content strategy",
+      "definition": "A plan for creating, presenting, delivering and governing content."
+    },
+    {
+      "term": "Deferred create",
+      "definition": "Showing additional input fields only after a prior selection makes them relevant; also called progressive disclosure or selection-dependent input."
+    },
+    {
+      "term": "Denotation",
+      "definition": "The literal dictionary meaning of a word."
+    },
+    {
+      "term": "Design system",
+      "definition": "A documented, organized library of connected design elements and rules for an application or organization."
+    },
+    {
+      "term": "Design token",
+      "definition": "The smallest value in a design system, such as a color, spacing or font size, comparable to a CSS property."
+    },
+    {
+      "term": "Faceted search",
+      "definition": "Search that lets users narrow results by adding and removing metadata filters in any order; also called parametric search."
+    },
+    {
+      "term": "False bottom",
+      "definition": "A layout whose elements line up at the fold so the page wrongly appears to end there."
+    },
+    {
+      "term": "Fidelity",
+      "definition": "The level of design detail, visual quality or functional complexity in a wireframe."
+    },
+    {
+      "term": "Fixation",
+      "definition": "A pause of the eye to focus on a visual object."
+    },
+    {
+      "term": "Function allocation",
+      "definition": "Deciding which functions people should perform and which technology should perform."
+    },
+    {
+      "term": "Gestalt principles",
+      "definition": "Rules describing how people perceive order and grouping in a visual field, such as similarity, proximity, common area and connectedness."
+    },
+    {
+      "term": "Heuristic evaluation",
+      "definition": "An expert inspection of an interface against established usability rules of thumb, done without users."
+    },
+    {
+      "term": "Hierarchical drill-down",
+      "definition": "Modal, down-and-back navigation through transient menus, for tasks completed one at a time."
+    },
+    {
+      "term": "Internationalization",
+      "definition": "Generalizing a product into a culturally neutral core that can serve many locales without redesign."
+    },
+    {
+      "term": "Inverted pyramid",
+      "definition": "A writing structure that puts conclusions first and details last."
+    },
+    {
+      "term": "Leading",
+      "definition": "The vertical space between lines of text; also called line spacing or line-height."
+    },
+    {
+      "term": "Localization",
+      "definition": "Adapting an internationalized product to the language, culture and requirements of a specific market."
+    },
+    {
+      "term": "Mega menu",
+      "definition": "A cascading menu that shows grouped options, and sometimes content, in one large panel."
+    },
+    {
+      "term": "Persistent navigation",
+      "definition": "Navigation that stays available at a given level, giving random, non-modal access."
+    },
+    {
+      "term": "POUR",
+      "definition": "The four WCAG principles: Perceivable, Operable, Understandable and Robust."
+    },
+    {
+      "term": "Responsive design",
+      "definition": "One site whose fluid layout and flexible media adjust to the device's screen size."
+    },
+    {
+      "term": "Saccade",
+      "definition": "A rapid eye movement between fixations."
+    },
+    {
+      "term": "Sequential navigation",
+      "definition": "Navigation that leads users through a step-by-step procedure, as in a wizard or checkout."
+    },
+    {
+      "term": "Wireframe",
+      "definition": "A sketch of UI design concepts used to explore options and gather feedback before full development."
+    },
+    {
+      "term": "Wizard",
+      "definition": "A sequential interface that guides users through a complex task in short, logical steps."
+    },
+    {
+      "term": "X-height",
+      "definition": "The height of a typeface's lowercase x, which affects how large and legible the type appears."
+    }
+  ]
+}

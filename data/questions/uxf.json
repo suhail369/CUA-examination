@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "UXF-001",
+    "module": "UXF",
+    "section": "Section 1: Introduction",
+    "type": "factual",
+    "question": "In common usage today, how does Customer Experience (CX) differ in scope from User Experience (UX)?",
+    "options": [
+      "CX covers the digital interactions, while UX covers all interactions with the organisation",
+      "CX covers all interactions with an organisation, while UX covers the digital subset",
+      "CX covers routine campaigns and offerings, while UX covers innovation and new concepts",
+      "CX covers persuasion and emotion, while UX covers speed and accuracy of task completion"
+    ],
+    "answer": 1,
+    "explanation": "The material positions CX as the umbrella for every interaction a customer has with an organisation, with UX as the portion that happens through digital channels. \"CX/UX design\" is then distinguished from design thinking (innovation), journey mapping (tactical improvements) and business as usual.",
+    "distractorNotes": [
+      "This reverses the relationship: CX is the broader umbrella and UX is its digital subset.",
+      "",
+      "Routine campaigns belong to \"business as usual\" and innovation to design thinking; neither defines the CX/UX split.",
+      "That is the usability-versus-PET split inside UX, not the difference between CX and UX."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "6"
+    }
+  },
+  {
+    "id": "UXF-002",
+    "module": "UXF",
+    "section": "Section 1: Introduction",
+    "type": "factual",
+    "question": "In the VIMM model, which design principle is listed under Memory (minimising memory load)?",
+    "options": [
+      "Providing previews and easy escapes",
+      "Using good grouping and labeling",
+      "Using natural response mappings",
+      "Providing sensible default values"
+    ],
+    "answer": 3,
+    "explanation": "VIMM assigns three memory principles: make options visible, design for recognition rather than recall, and provide defaults. Each of the other options is a genuine VIMM principle, but belongs to the Visual, Intellectual or Motor component.",
+    "distractorNotes": [
+      "This is an Intellectual principle; it simplifies decision making rather than reducing memory load.",
+      "This is a Visual principle aimed at optimising visual comprehension.",
+      "This is a Motor principle aimed at minimising movement time and interactions.",
+      ""
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "27"
+    }
+  },
+  {
+    "id": "UXF-003",
+    "module": "UXF",
+    "section": "Section 1: Introduction",
+    "type": "factual",
+    "question": "User experience is described as two halves: usability and PET (persuasion, emotion, trust). Which user activity sits on the PET half?",
+    "options": [
+      "Convert",
+      "Comprehend",
+      "Consume",
+      "Interact"
+    ],
+    "answer": 0,
+    "explanation": "The usability half groups browse, search, consume, comprehend and interact - whether people can do things. The PET half groups engage, connect, persuade, convert and return - whether people will do things. Conversion is therefore a persuasion-engineering outcome.",
+    "distractorNotes": [
+      "",
+      "Comprehending content is a usability (performance) activity, alongside browse, search, consume and interact.",
+      "Consuming content is on the usability half; it is about whether people can use the content at all.",
+      "Interacting with controls is a usability activity; PET concerns engage, connect, persuade, convert and return."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "23"
+    }
+  },
+  {
+    "id": "UXF-004",
+    "module": "UXF",
+    "section": "Section 1: Introduction",
+    "type": "factual",
+    "question": "A study compared index, horizontal cascading and vertical cascading menu layouts. What did it find?",
+    "options": [
+      "Horizontal was fastest to search, and index performed worst overall",
+      "Vertical was fastest to search, and horizontal performed worst overall",
+      "Index was fastest to search, and horizontal performed worst overall",
+      "Index was fastest to search, and vertical performed worst overall"
+    ],
+    "answer": 2,
+    "explanation": "The cited research ranked the layouts index (best), vertical (better) and horizontal (merely OK). The index layout produced faster search than either cascading layout, and the horizontal layout did worst on both performance and preference measures.",
+    "distractorNotes": [
+      "This inverts the finding; the horizontal layout was the poorest both objectively and subjectively.",
+      "Horizontal was indeed worst, but the index layout, not the vertical cascade, gave the fastest search.",
+      "",
+      "Index was fastest, but the vertical cascade ranked in the middle; horizontal was the worst."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "39-40"
+    }
+  },
+  {
+    "id": "UXF-005",
+    "module": "UXF",
+    "section": "Section 1: Introduction",
+    "type": "factual",
+    "question": "The measurable impact of UX work is grouped into designs being useful, usable and compelling. Which measure belongs to \"compelling\" rather than \"usable\"?",
+    "options": [
+      "Accuracy",
+      "Training",
+      "Retention",
+      "Safety"
+    ],
+    "answer": 2,
+    "explanation": "Usable designs are measured by speed, accuracy, training (self-evidence), satisfaction and safety. Compelling designs are measured by conversion, up-sell and cross-sell, and retention.",
+    "distractorNotes": [
+      "Accuracy is one of the five usability measures (speed, accuracy, training, satisfaction, safety).",
+      "Training - how self-evident the design is - is a usability measure, not a persuasion outcome.",
+      "",
+      "Safety is listed with the usability measures, not with the compelling (persuasion) outcomes."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "34"
+    }
+  },
+  {
+    "id": "UXF-006",
+    "module": "UXF",
+    "section": "Section 1: Introduction",
+    "type": "scenario",
+    "question": "An online store finds shoppers abandon the cart when they see a $6 shipping fee. The order summary already contains a large discount that is shown only as a small footnote. The fee itself cannot be changed. Which persuasion technique best addresses this?",
+    "options": [
+      "Display the large amount saved prominently beside the shipping fee",
+      "Move the shipping fee to a later screen, after the payment details are entered",
+      "Show the shipping fee in a low-contrast colour within the summary",
+      "Add a progress indicator so shoppers feel the order is incomplete"
+    ],
+    "answer": 0,
+    "explanation": "People judge amounts relatively, not absolutely. Under the contrast principle, placing the shipping cost next to a much larger saving makes the shipping cost look small.",
+    "distractorNotes": [
+      "",
+      "Hiding the fee is not the technique taught and does not change how large the fee is perceived to be.",
+      "Reducing legibility is a visual-design violation, not the contrast principle, which concerns relative judgement of amounts.",
+      "This leans on the Zeigarnik effect for memory of unfinished tasks; it does not alter how the fee is judged."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "24-25"
+    }
+  },
+  {
+    "id": "UXF-007",
+    "module": "UXF",
+    "section": "Section 1: Introduction",
+    "type": "scenario",
+    "question": "On an excavator, the operator must push the boom joystick left or right to close or dump the bucket, and operators keep making errors. A redesign has the operator tilt a half-cylinder handle forward to close and backward to dump, so the hand moves like the bucket. Which VIMM principle does the redesign apply?",
+    "options": [
+      "Matching screen flow to task flow",
+      "Designing for recognition versus recall",
+      "Using short distances and large targets",
+      "Using natural response mappings"
+    ],
+    "answer": 3,
+    "explanation": "Operators would not naturally expect a left-right movement to close and dump a bucket. Making the control motion mirror the bucket motion is a natural response mapping, one of the Motor principles in VIMM.",
+    "distractorNotes": [
+      "This Visual principle concerns the order of information on displays, not how a control movement relates to its effect.",
+      "This Memory principle is about showing options instead of requiring retrieval; the problem here is control-to-action mapping.",
+      "This is the Fitts' Law principle about pointing time; the joystick problem is the direction of movement, not its distance.",
+      ""
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "12-13, 27"
+    }
+  },
+  {
+    "id": "UXF-008",
+    "module": "UXF",
+    "section": "Section 2: Visual",
+    "type": "factual",
+    "question": "How does the brain produce what feels like a continuous visual experience?",
+    "options": [
+      "By recording the whole visual field at uniform high resolution, much as a digital camera sensor does",
+      "By assembling a sequence of fixations and saccades, largely ignoring the blurry saccadic input",
+      "By assembling a sequence of fixations and saccades, taking most detail from the saccadic input",
+      "By holding each image in iconic memory for several seconds until the next image replaces it"
+    ],
+    "answer": 1,
+    "explanation": "Vision is not continuous. The eyes stop (fixations) and jump (saccades), and the brain stitches the fixations together; information taken in during a saccade is blurry because the eye is moving, so it is often ignored.",
+    "distractorNotes": [
+      "The material stresses that vision is not like a camera; only the fovea gives sharp detail.",
+      "",
+      "The eyes are moving during saccades, so that input is blurred and is usually discarded, not relied upon.",
+      "Iconic memory lasts under a second and is a memory store, not the mechanism of scanning."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "56"
+    }
+  },
+  {
+    "id": "UXF-009",
+    "module": "UXF",
+    "section": "Section 2: Visual",
+    "type": "factual",
+    "question": "In eye-tracking data, what do long fixation durations (long dwell times) indicate?",
+    "options": [
+      "Higher cognitive load",
+      "Lower search efficiency",
+      "Stronger orienting response",
+      "Greater visual attraction"
+    ],
+    "answer": 0,
+    "explanation": "Two eye-tracking measures are distinguished: fixation count reflects search efficiency (many fixations mean the scan is hard), while fixation duration reflects cognitive load (long dwell means more mental work).",
+    "distractorNotes": [
+      "",
+      "Search efficiency is indicated by the number of fixations, not by how long each one lasts.",
+      "The orienting response is a reflex toward novel or moving stimuli, not something read from dwell time.",
+      "What attracts the scan first (faces, saturated colour, dark or complex areas) is a separate question from dwell time."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "62-63"
+    }
+  },
+  {
+    "id": "UXF-010",
+    "module": "UXF",
+    "section": "Section 2: Visual",
+    "type": "factual",
+    "question": "What is described as the main value of eye tracking for design?",
+    "options": [
+      "Revealing what people say they like",
+      "Revealing how fast people can read text",
+      "Revealing what people do not look at",
+      "Revealing which colours people confuse"
+    ],
+    "answer": 2,
+    "explanation": "The key payoff of eye tracking is discovering the content that receives little or no scanning - the things users never view. That tells the designer which elements are being missed.",
+    "distractorNotes": [
+      "Preference is self-report data; eye tracking records gaze behaviour, not stated opinion.",
+      "Reading speed is discussed with visual angle and speed limits, not as the key payoff of eye tracking.",
+      "",
+      "Colour confusion is assessed with tests such as Ishihara plates, not with an oculometer."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "61"
+    }
+  },
+  {
+    "id": "UXF-011",
+    "module": "UXF",
+    "section": "Section 2: Visual",
+    "type": "factual",
+    "question": "Which statement matches the research findings on how people scan displays?",
+    "options": [
+      "They start at the upper left and nearly always follow an F-shaped pattern on websites",
+      "They start at the upper left but spend most time in the centre, avoiding the edges",
+      "They start at the centre and then prefer to scan diagonally toward the corners",
+      "They start at the upper left and spend most time along the edges of the display"
+    ],
+    "answer": 1,
+    "explanation": "Research shows search begins in the upper left, yet most search time is spent in the centre of the field while the edges are avoided. People also dislike diagonal scanning, learn to skip useless content such as banner ads, and scan patterns depend on the task.",
+    "distractorNotes": [
+      "The material states that websites are not generally scanned in an F shape; patterns vary with the task.",
+      "",
+      "People dislike diagonal scanning and tend not to do it, and search begins at the upper left.",
+      "Search time concentrates in the centre of the visual field; the edges are avoided."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "69-70"
+    }
+  },
+  {
+    "id": "UXF-012",
+    "module": "UXF",
+    "section": "Section 2: Visual",
+    "type": "factual",
+    "question": "What visual angle of text is associated with optimal reading speed?",
+    "options": [
+      "About 5 minutes of arc",
+      "About 20 minutes of arc",
+      "About 30 minutes of arc",
+      "About 17 minutes of arc"
+    ],
+    "answer": 3,
+    "explanation": "Text subtending 5 minutes of arc is the 20/20 threshold, but reading is fastest at about 17 minutes of arc (a little less than one third of a degree). The shortcut offered is to divide viewing distance by 200 to get a good x-height.",
+    "distractorNotes": [
+      "Five minutes of arc is the size a person with 20/20 vision can just read; it defines acuity, not optimal speed.",
+      "This is a near-miss number; the figure given is 17 minutes, a little under a third of a degree.",
+      "Half a degree is larger than the stated optimum of roughly 17 minutes of arc.",
+      ""
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "86-88"
+    }
+  },
+  {
+    "id": "UXF-013",
+    "module": "UXF",
+    "section": "Section 2: Visual",
+    "type": "factual",
+    "question": "Among men, which type of colour deficiency is the most common?",
+    "options": [
+      "Protanopia (red deficient)",
+      "Tritanopia (blue deficient)",
+      "Achromatopsia (rod monochromacy)",
+      "Deuteranopia (green deficient)"
+    ],
+    "answer": 3,
+    "explanation": "Red/green confusion affects roughly 7-10% of men. Within that, green deficiency (M-cone absent or defective) is the largest group at about 6.2%, compared with about 2.6% for red deficiency.",
+    "distractorNotes": [
+      "Red deficiency is the second most common form in men at about 2.6%, versus about 6.2% for green deficiency.",
+      "Blue/yellow confusion is very rare, affecting around a thousandth of a percent of men.",
+      "Complete absence of working cones is the rarest condition listed.",
+      ""
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "96"
+    }
+  },
+  {
+    "id": "UXF-014",
+    "module": "UXF",
+    "section": "Section 2: Visual",
+    "type": "factual",
+    "question": "What is the design implication of small-field tritanopia?",
+    "options": [
+      "Red is hard to read as text but works well as a background",
+      "Blue is hard to read as text but works well as a background",
+      "Blue and red placed together appear to float at different depths",
+      "Blue and yellow are confused by a large share of male users"
+    ],
+    "answer": 1,
+    "explanation": "The fovea is largely insensitive to blue, so small blue elements such as text or thin icons are harder to see than other colours. Blue therefore suits large areas such as backgrounds rather than fine detail.",
+    "distractorNotes": [
+      "The effect concerns blue: the fovea has little blue sensitivity. Red is not the colour involved.",
+      "",
+      "That describes chromostereopsis, which arises from red and blue side by side.",
+      "Blue/yellow confusion (tritanopia as a colour deficiency) is very rare and is a different matter from the small-field effect."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "103"
+    }
+  },
+  {
+    "id": "UXF-015",
+    "module": "UXF",
+    "section": "Section 2: Visual",
+    "type": "factual",
+    "question": "What minimum contrast ratio does WCAG 2.0 level AA require for normal-size text?",
+    "options": [
+      "3:1",
+      "7:1",
+      "4.5:1",
+      "5:1"
+    ],
+    "answer": 2,
+    "explanation": "Level AA calls for at least 4.5:1 for normal text and 3:1 for large text. Level AAA raises these to 7:1 and 4.5:1 respectively. Contrast depends on both colour and brightness differences.",
+    "distractorNotes": [
+      "This is the level AA requirement for large text, not normal text.",
+      "This is the level AAA requirement for normal text.",
+      "",
+      "This is not a WCAG threshold; the stated values are 3:1, 4.5:1 and 7:1."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "104"
+    }
+  },
+  {
+    "id": "UXF-016",
+    "module": "UXF",
+    "section": "Section 2: Visual",
+    "type": "scenario",
+    "question": "A system status panel marks failed services in red and healthy services in green, with no other difference between them. The operators are mostly men, and several report they cannot tell the states apart. What is the recommended fix?",
+    "options": [
+      "Apply redundant coding, such as a colour plus a box or symbol",
+      "Apply more saturated versions of the same red and green hues",
+      "Apply a blue and red pair instead of the red and green pair",
+      "Apply an Ishihara screening test to each operator on hiring"
+    ],
+    "answer": 0,
+    "explanation": "With roughly 7-10% of men having red/green confusion, colour alone is an unreliable cue. Redundant coding gives the user more than one way to pick up the signal - for example colour plus an outline, or a visual warning plus a beep.",
+    "distractorNotes": [
+      "",
+      "Saturation does not help users with red/green confusion, who still receive only a single colour cue.",
+      "Swapping hues still relies on colour alone, and red with blue brings its own legibility problems.",
+      "The Ishihara test identifies colour deficiency; it does not make the display usable for those who have it."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "96-98"
+    }
+  },
+  {
+    "id": "UXF-017",
+    "module": "UXF",
+    "section": "Section 2: Visual",
+    "type": "scenario",
+    "question": "A landing page uses a large photo of a person next to a new product. Eye tracking shows visitors lock onto the face and seldom look at the product. The team wants to keep the photo but steer attention to the product. What should they change?",
+    "options": [
+      "Use a photo in which the person is looking straight at the visitor",
+      "Use a photo in which the person is looking toward the new product",
+      "Use a photo in which the person is shown at a much smaller size",
+      "Use a photo in which the person is replaced by an illustration"
+    ],
+    "answer": 1,
+    "explanation": "An eye-tracking study with 106 participants found people are drawn to a face immediately, but also look where the face is looking. A direct gaze suits emotional connection; a gaze aimed at the product directs attention to it.",
+    "distractorNotes": [
+      "A direct gaze builds emotional connection with the viewer; it holds attention on the face rather than redirecting it.",
+      "",
+      "Shrinking the face is not the finding; the research is about gaze direction pulling attention.",
+      "People are sensitive to facial detail and drawn to real faces; this discards the cue instead of using it."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "77"
+    }
+  },
+  {
+    "id": "UXF-018",
+    "module": "UXF",
+    "section": "Section 2: Visual",
+    "type": "scenario",
+    "question": "A banner shows saturated red lettering directly on a saturated blue panel. Reviewers say the letters seem to hover in front of the panel and shimmer. Which visual effect is this?",
+    "options": [
+      "Chromostereopsis",
+      "Small-field tritanopia",
+      "The Stroop effect",
+      "The Purkinje shift"
+    ],
+    "answer": 0,
+    "explanation": "Chromostereopsis is the floating or vibrating appearance that arises when colours from opposite ends of the spectrum, typically red and blue, sit side by side. It is why red on blue and pure blue on red are to be avoided.",
+    "distractorNotes": [
+      "",
+      "That is the fovea's low sensitivity to blue, which makes small blue items hard to see; it does not create depth or shimmer.",
+      "The Stroop effect is interference when a colour and its meaning conflict, such as a colour word in a different ink.",
+      "The Purkinje shift is the change in relative colour sensitivity as light levels fall, not a depth illusion."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "102"
+    }
+  },
+  {
+    "id": "UXF-019",
+    "module": "UXF",
+    "section": "Section 2: Visual",
+    "type": "scenario",
+    "question": "An icon set shows a kettle from directly overhead and a chair from underneath. In testing, people take a long time to work out what the icons represent. How should the icons be redrawn?",
+    "options": [
+      "From the side, in strict profile with no rotation or elevation",
+      "From the front, as a photorealistic rendering with full shading and texture",
+      "From overhead, but with a text label placed beneath each icon",
+      "From the front, slightly elevated and rotated a little to the left"
+    ],
+    "answer": 3,
+    "explanation": "Most objects have a canonic perspective - the view people expect - usually from the front, raised slightly and turned a few degrees left. Pictures drawn that way are recognised faster, and the chosen view should be confirmed with visual (affordance) testing.",
+    "distractorNotes": [
+      "A flat profile is not the typical canonic view described, which combines front, slight elevation and left rotation.",
+      "Realism is not the issue; shape and expected viewpoint drive recognition, and simple line drawings convey the essentials.",
+      "Labels may help, yet the viewpoint would still be non-canonic and slow to recognise.",
+      ""
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "109-112"
+    }
+  },
+  {
+    "id": "UXF-020",
+    "module": "UXF",
+    "section": "Section 3: Intellectual",
+    "type": "factual",
+    "question": "Roughly how long does a person take to respond to a simple visual signal?",
+    "options": [
+      "150 ms",
+      "300 ms",
+      "200 ms",
+      "700 ms"
+    ],
+    "answer": 2,
+    "explanation": "Reaction time varies by sensory channel: about 150 ms for sound, 200 ms for sight, 300 ms for smell and 700 ms for pain. Designers should assume at least 200 ms, and more when events are unexpected or the response is complex.",
+    "distractorNotes": [
+      "This is the typical time to respond to an auditory signal, which is faster than vision.",
+      "This is the typical time given for responding to a smell.",
+      "",
+      "This is the time given for sensing pain, the slowest channel listed."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "139, 148"
+    }
+  },
+  {
+    "id": "UXF-021",
+    "module": "UXF",
+    "section": "Section 3: Intellectual",
+    "type": "factual",
+    "question": "How does ageing affect reaction time and error rate?",
+    "options": [
+      "Reaction time rises about 20 ms per year, with no rise in errors",
+      "Reaction time rises about 20 ms per decade, and errors rise as well",
+      "Reaction time rises about 20 ms per decade, with no rise in errors",
+      "Reaction time stays constant, but errors rise about 2% per decade"
+    ],
+    "answer": 2,
+    "explanation": "Reaction time lengthens by about 20 ms for each decade of age, roughly 2 ms a year. The same material notes that older people do not commit more errors.",
+    "distractorNotes": [
+      "The yearly figure is about 2 ms; 20 ms is the change per decade.",
+      "The material states explicitly that people do not make more errors as they age.",
+      "",
+      "Reaction time does slow with age, and no age-related rise in errors is reported."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "139"
+    }
+  },
+  {
+    "id": "UXF-022",
+    "module": "UXF",
+    "section": "Section 3: Intellectual",
+    "type": "factual",
+    "question": "What relationship does the Hick-Hyman Law describe?",
+    "options": [
+      "Movement time increases as target distance grows and target width shrinks",
+      "Performance increases with arousal up to a point and then falls away",
+      "Detection accuracy decreases as the number of colours on a display increases",
+      "Response time increases as the number of alternative choices increases"
+    ],
+    "answer": 3,
+    "explanation": "Hick-Hyman relates decision time to the number of alternatives: more possible stimuli or choices mean a longer time to respond, with the curve flattening as alternatives are added. It is the basis for limiting how much is presented at once.",
+    "distractorNotes": [
+      "This is Fitts' Law, which models pointing movement rather than choice decisions.",
+      "This is the Yerkes-Dodson Law relating stimulation to performance.",
+      "This is a signal detection finding about noise, not the choice reaction-time law.",
+      ""
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "141"
+    }
+  },
+  {
+    "id": "UXF-023",
+    "module": "UXF",
+    "section": "Section 3: Intellectual",
+    "type": "factual",
+    "question": "What is the psychological refractory period?",
+    "options": [
+      "The delay in stopping one response and switching to a different one",
+      "The delay between a stimulus appearing and the first response made to it",
+      "The interval during which sensory memory holds an image",
+      "The interval needed to resume a task after an external interruption"
+    ],
+    "answer": 0,
+    "explanation": "Once a response has started, there is a lag before a person can stop it and do something else. When a second stimulus arrives during the first response, the second response is delayed; designers should expect users to need time to stop.",
+    "distractorNotes": [
+      "",
+      "That is ordinary reaction time; the refractory period concerns a second stimulus arriving while a response is under way.",
+      "That describes sensory information storage, a memory concept, not a response-timing concept.",
+      "Task-resumption time comes from interruption research and is measured in minutes, not milliseconds."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "142, 148"
+    }
+  },
+  {
+    "id": "UXF-024",
+    "module": "UXF",
+    "section": "Section 3: Intellectual",
+    "type": "factual",
+    "question": "According to signal detection theory as applied to displays, beyond how many colours does detection start to degrade?",
+    "options": [
+      "3-4 colours",
+      "5-6 colours",
+      "7-9 colours",
+      "10-12 colours"
+    ],
+    "answer": 1,
+    "explanation": "Every extra colour adds visual and intellectual load, raising the noise against which a signal must be found. More than about five or six colours on a display degrades detection, which is why highlighting should be used sparingly.",
+    "distractorNotes": [
+      "This echoes the 3-4 chunking rule from the memory material, not the colour limit for displays.",
+      "",
+      "This is close to the 5-9 items users can discriminate per channel, but the display colour limit is lower.",
+      "This is well beyond the stated threshold; detection is already degraded at this point."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "153"
+    }
+  },
+  {
+    "id": "UXF-025",
+    "module": "UXF",
+    "section": "Section 3: Intellectual",
+    "type": "factual",
+    "question": "What does the Yerkes-Dodson Law predict about stimulation and performance?",
+    "options": [
+      "Performance peaks at a moderate level of stimulation",
+      "Performance rises steadily as stimulation increases",
+      "Performance falls steadily as stimulation increases",
+      "Performance is unaffected once a skill is well learned"
+    ],
+    "answer": 0,
+    "explanation": "Published in 1908, the law describes an inverted-U: under-stimulated users are bored and tired, over-stimulated users are stressed and restless, and performance is best in the focused, engaged middle. The design implication is to raise stimulation for bored users and lower it for overwhelmed ones.",
+    "distractorNotes": [
+      "",
+      "Performance improves only up to a point; too much stimulation leaves people stressed and restless.",
+      "Low stimulation is also harmful: people are bored and tired and perform poorly.",
+      "Highly learned skills resist stress better, but that is a separate point and not what this law states."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "162"
+    }
+  },
+  {
+    "id": "UXF-026",
+    "module": "UXF",
+    "section": "Section 3: Intellectual",
+    "type": "scenario",
+    "question": "A car maker is designing a voice email feature for use while driving. Research on in-vehicle speech interfaces is available to guide what the feature should allow. Which design decision is best supported by that research?",
+    "options": [
+      "Let drivers hear emails and dictate replies, since both are hands-free",
+      "Let drivers hear emails read aloud, but defer replying until stopped",
+      "Let drivers dictate replies, but defer hearing emails until stopped",
+      "Let drivers read emails on the centre display in a large typeface"
+    ],
+    "answer": 1,
+    "explanation": "People are single-channel processors: they can respond to one thing while perceiving another, but cannot respond to two things at once. The cited study found listening to emails did not degrade driving, whereas answering them by voice did.",
+    "distractorNotes": [
+      "Replying by speech did worsen driving in the study; hands-free does not remove the attention demand of responding.",
+      "",
+      "This is the reverse of the finding: listening was not harmful, responding was.",
+      "Reading competes directly with the visual demands of driving and is not what the research supports."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "134-137"
+    }
+  },
+  {
+    "id": "UXF-027",
+    "module": "UXF",
+    "section": "Section 3: Intellectual",
+    "type": "scenario",
+    "question": "A team is designing a phone app that people will use to call for help during a medical emergency. Users will be frightened, rushed and possibly in a noisy place. Which design approach fits what is known about stress?",
+    "options": [
+      "Make it rich in options, so users can pick the most precise action for their situation",
+      "Make it novel and distinctive, so users pay closer attention to it",
+      "Make it very simple, as if for a child, and build on existing habits",
+      "Make it dependent on fine gestures, so accidental calls are avoided"
+    ],
+    "answer": 2,
+    "explanation": "Under high stress people regress to basic, child-like behaviour, get tunnel vision, lose fine motor control and repeat failing strategies. The guidance is to design for efficiency and simplicity and to rely on established training and habits.",
+    "distractorNotes": [
+      "Stress narrows cognition and weakens short-term memory; many options add load when capacity is lowest.",
+      "Under stress people revert to training and habit; unfamiliar interactions are exactly what fails.",
+      "",
+      "Loss of fine motor skill is one of the listed consequences of stress, so precise gestures become unreliable."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "160-166"
+    }
+  },
+  {
+    "id": "UXF-028",
+    "module": "UXF",
+    "section": "Section 4: Memory",
+    "type": "factual",
+    "question": "How long does echoic (auditory) sensory memory hold information?",
+    "options": [
+      "Less than 1 second",
+      "About 10 seconds",
+      "15-20 seconds",
+      "3-4 seconds"
+    ],
+    "answer": 3,
+    "explanation": "Sensory information storage is very high resolution but brief and cannot be extended because it is physiological. Visual (iconic) storage lasts under a second, auditory (echoic) 3-4 seconds and touch (haptic) about 10 seconds.",
+    "distractorNotes": [
+      "This is the duration of iconic (visual) sensory memory.",
+      "This is the approximate duration of haptic (touch) sensory memory.",
+      "This is the duration of short-term memory, not of a sensory store.",
+      ""
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "173"
+    }
+  },
+  {
+    "id": "UXF-029",
+    "module": "UXF",
+    "section": "Section 4: Memory",
+    "type": "factual",
+    "question": "According to more recent research, what is the capacity of short-term (working) memory?",
+    "options": [
+      "7 plus or minus 2 items",
+      "5 plus or minus 2 items",
+      "9 plus or minus 1 items",
+      "4 plus or minus 1 items"
+    ],
+    "answer": 3,
+    "explanation": "The classic estimate is 7 plus or minus 2 items, but recent work puts capacity at 4 plus or minus 1 (three to five things), held for about 15-20 seconds. The store is fragile, is displaced by new information and works better when content is chunked.",
+    "distractorNotes": [
+      "This is the classic figure; newer research cited in the material puts the limit lower.",
+      "This is not a figure given; the two stated estimates are 7 plus or minus 2 and 4 plus or minus 1.",
+      "Nine is only the upper end of the classic range, not a capacity estimate in itself.",
+      ""
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "181, 196"
+    }
+  },
+  {
+    "id": "UXF-030",
+    "module": "UXF",
+    "section": "Section 4: Memory",
+    "type": "factual",
+    "question": "What is the recommended maximum time for a transition between screens, unless a longer wait is expected and an in-progress message is shown?",
+    "options": [
+      "150 milliseconds",
+      "1 second",
+      "2 seconds",
+      "20 seconds"
+    ],
+    "answer": 2,
+    "explanation": "Because short-term memory is brief and fragile, slow systems cause users to lose track. The recommendation is about 150 ms for a response to an on-screen action and at most 2 seconds between screens unless the delay is expected and signalled.",
+    "distractorNotes": [
+      "This is the recommended response time for an action on the current screen, not for moving between screens.",
+      "This is a plausible near miss, but the stated ceiling for screen transitions is two seconds.",
+      "",
+      "This is roughly how long short-term memory lasts; a transition this long would lose the user's context."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "188"
+    }
+  },
+  {
+    "id": "UXF-031",
+    "module": "UXF",
+    "section": "Section 4: Memory",
+    "type": "factual",
+    "question": "In the Loftus and Palmer study, viewers of a filmed car accident were asked about it using either \"hit\" or \"smashed\". What did the result demonstrate?",
+    "options": [
+      "Question wording had no effect, showing visual memory is stored like a recording",
+      "Question wording altered what people recalled, showing memory is reconstructed",
+      "Question order altered what people recalled, showing a strong primacy effect",
+      "Question wording altered answers only briefly, showing short-term memory decay"
+    ],
+    "answer": 1,
+    "explanation": "With \"smashed\" people estimated a higher speed (41 versus 34 mph) and were more likely to report broken glass (32% versus 14%), although there was none. The conclusion is that memories are rebuilt at retrieval and can be changed by the words in a question.",
+    "distractorNotes": [
+      "The verb changed both speed estimates and reports of broken glass, contradicting the recording view of memory.",
+      "",
+      "The manipulation was the verb used, not the order of questions; primacy concerns list position.",
+      "The study concerns long-term memory reconstruction, not decay from short-term storage."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "200-201"
+    }
+  },
+  {
+    "id": "UXF-032",
+    "module": "UXF",
+    "section": "Section 4: Memory",
+    "type": "factual",
+    "question": "What does the Zeigarnik effect describe?",
+    "options": [
+      "People tend to remember tasks that are left incomplete or lack closure",
+      "People tend to remember the first items they encounter in a sequence",
+      "People tend to remember the most recent items unless interference occurs",
+      "People tend to remember items placed along an imagined familiar route"
+    ],
+    "answer": 0,
+    "explanation": "Unfinished or unresolved things stay more available in memory than completed ones. It is listed among the ways to help users remember, along with recognition, repetition, association, spatial location, mnemonics and primacy/recency.",
+    "distractorNotes": [
+      "",
+      "This is the primacy effect.",
+      "This is the recency effect; interference after the last item produces the suffix effect.",
+      "This is the method of loci, a spatial mnemonic technique."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "216"
+    }
+  },
+  {
+    "id": "UXF-033",
+    "module": "UXF",
+    "section": "Section 4: Memory",
+    "type": "factual",
+    "question": "How is a schema defined?",
+    "options": [
+      "A set of three to four chunks of three to four items each",
+      "A packet of information with fixed cues and variable cues",
+      "An artificial representation created to aid later retrieval",
+      "A tendency to interpret new information to fit prior beliefs"
+    ],
+    "answer": 1,
+    "explanation": "A schema bundles what is always present (fixed cues, such as eyes on a head) with what may vary (such as glasses). Schemas can nest, can be concrete or abstract, come from knowledge and experience, and shape both encoding and retrieval - so designs should hang new knowledge on users' existing schemata.",
+    "distractorNotes": [
+      "This is the 3-4 rule for grouping information, not the definition of a schema.",
+      "",
+      "This describes a mnemonic, such as an acronym or rhyme.",
+      "This is confirmation bias, which schemas give rise to but which is a separate concept."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "219, 223"
+    }
+  },
+  {
+    "id": "UXF-034",
+    "module": "UXF",
+    "section": "Section 4: Memory",
+    "type": "scenario",
+    "question": "A funds-transfer wizard has five steps, each on its own screen. In testing, users reach step four and cannot remember which account they chose in step one, so they go back to check. What is the most appropriate fix?",
+    "options": [
+      "Add a short tutorial before step one explaining what each step will ask",
+      "Shorten each step's time limit so users finish before the memory fades",
+      "Carry the earlier selections forward and display them on each later step",
+      "Ask users to re-enter the account number at step four as a confirmation"
+    ],
+    "answer": 2,
+    "explanation": "Wizards are modal and typically do not show information from prior steps, which loads short-term memory - only three to five items for roughly 20 seconds. The remedy is to display the needed information so the user does not have to remember it.",
+    "distractorNotes": [
+      "A tutorial adds more to remember and does nothing to show the earlier selection when it is needed.",
+      "Time pressure is a stressor that further weakens short-term memory; it does not remove the memory demand.",
+      "",
+      "This relies on recall of the very information users have already lost, increasing memory load."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "186-187"
+    }
+  },
+  {
+    "id": "UXF-035",
+    "module": "UXF",
+    "section": "Section 4: Memory",
+    "type": "scenario",
+    "question": "A researcher wants to learn how nurses actually use a medication-ordering system. One plan is to interview nurses in a meeting room about how they placed orders over the past month. Another is to watch them place orders on the ward. Which plan is better supported, and why?",
+    "options": [
+      "Watching on the ward, because recalled accounts of behaviour are reconstructed",
+      "Interviewing in the room, because recall without cues is free of distraction",
+      "Interviewing in the room, because long-term memory has no known capacity limit",
+      "Watching on the ward, because being observed reliably raises performance"
+    ],
+    "answer": 0,
+    "explanation": "Long-term memories are rebuilt from fragments, mixed with other memories and filled in with what seems probable. For that reason self-reports of remembered behaviour are risky, and observing behaviour is more accurate than asking people to recall it.",
+    "distractorNotes": [
+      "",
+      "Out-of-context interviews are flagged as unreliable; people cannot accurately describe how they behaved.",
+      "Unlimited capacity does not mean accuracy; what is retrieved is an interpretation with gaps filled in.",
+      "That is the Hawthorne effect, a validity threat, not a reason to prefer observation."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "199-202"
+    }
+  },
+  {
+    "id": "UXF-036",
+    "module": "UXF",
+    "section": "Section 4: Memory",
+    "type": "scenario",
+    "question": "A language-learning app wants users to retain new vocabulary for months. The team is choosing how to schedule review of each word. Which schedule is best supported by the memory research?",
+    "options": [
+      "Show the word many times in a row during the first session only",
+      "Show the word at fixed daily intervals without asking for recall",
+      "Quiz the word once, immediately after it is first presented",
+      "Quiz the word repeatedly, with the gap between reviews growing each time"
+    ],
+    "answer": 3,
+    "explanation": "Repetition helps, but not the same thing at the same time. People remember best when they try to recall an item repeatedly with increasing delays, so the interval between reviews should lengthen.",
+    "distractorNotes": [
+      "Massed repetition of the same thing at the same time is specifically discouraged.",
+      "Passive re-exposure omits the attempt to retrieve, and fixed spacing misses the benefit of increasing delays.",
+      "A single immediate test taps short-term memory and gives no spaced repetition.",
+      ""
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "209-211"
+    }
+  },
+  {
+    "id": "UXF-037",
+    "module": "UXF",
+    "section": "Section 5: Motor",
+    "type": "factual",
+    "question": "What is the approximate speed limit given for typing on a full keyboard?",
+    "options": [
+      "85 words per minute",
+      "215 words per minute",
+      "150 words per minute",
+      "30 words per minute"
+    ],
+    "answer": 2,
+    "explanation": "The listed limits are handwriting 30, smart watch 35, smartphone 85, typing 150, conversational speech 215, reading aloud 300, silent reading 590 and RSVP 700 words per minute. Knowing them lets a designer pick the most efficient entry method and estimate task time.",
+    "distractorNotes": [
+      "This is the figure given for text entry on a smartphone.",
+      "This is the figure given for conversational speech.",
+      "",
+      "This is the figure given for handwriting."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "234"
+    }
+  },
+  {
+    "id": "UXF-038",
+    "module": "UXF",
+    "section": "Section 5: Motor",
+    "type": "factual",
+    "question": "What did research comparing speech recognition with keyboard text entry on mobile devices find for English?",
+    "options": [
+      "Speech was about 2.9 times faster and also left fewer errors",
+      "Speech was about 2.9 times faster but left slightly more errors",
+      "Speech was about 1.5 times faster but left far more errors",
+      "Speech was about as fast as the keyboard but left fewer errors"
+    ],
+    "answer": 1,
+    "explanation": "Voice input reached about 153 wpm against 52 wpm for the mobile keyboard in English, roughly 2.9 times faster. After entry was finished, speech left a slightly higher error rate, so the trade-off between methods keeps shifting.",
+    "distractorNotes": [
+      "Speech was faster, but its residual error rate was slightly higher (0.55% versus 0.35%).",
+      "",
+      "The speed advantage was nearly threefold and the error difference was small.",
+      "Speech was much faster (153 versus 52 wpm), and it was the keyboard that left fewer errors."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "235"
+    }
+  },
+  {
+    "id": "UXF-039",
+    "module": "UXF",
+    "section": "Section 5: Motor",
+    "type": "factual",
+    "question": "According to Fitts' Law, which two factors determine the time needed to move to a target?",
+    "options": [
+      "Number of targets and how familiar they are",
+      "Distance to the target and colour of the target",
+      "Width of the target and age of the person moving",
+      "Distance to the target and width of the target"
+    ],
+    "answer": 3,
+    "explanation": "Movement time grows as the target gets farther away and shrinks as the target gets wider, giving a speed-accuracy trade-off. The practical rules are big targets and short movements, with diminishing returns once targets consume too much screen.",
+    "distractorNotes": [
+      "Number of alternatives is the variable in the Hick-Hyman Law of choice reaction time.",
+      "Colour affects detection, not movement time; the law uses target width along the axis of motion.",
+      "Age affects reaction time, but it is not a term in Fitts' equation.",
+      ""
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "238, 246"
+    }
+  },
+  {
+    "id": "UXF-040",
+    "module": "UXF",
+    "section": "Section 5: Motor",
+    "type": "factual",
+    "question": "What minimum touch-target size is recommended when the user is moving or distracted?",
+    "options": [
+      "8 millimetres",
+      "6 millimetres",
+      "16 millimetres",
+      "20 millimetres"
+    ],
+    "answer": 0,
+    "explanation": "The device registers the centre of the touched area, so visible and touched targets differ. The minimum reliable target is 6 mm, rising to 8 mm when the user is moving or distracted; the adult index finger is about 16-20 mm wide.",
+    "distractorNotes": [
+      "",
+      "This is the minimum for a reliable touch target under ordinary conditions.",
+      "This is the lower bound of the average adult index-finger width, not the minimum target.",
+      "This is the upper bound of average index-finger width given in the material."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "244-245"
+    }
+  },
+  {
+    "id": "UXF-041",
+    "module": "UXF",
+    "section": "Section 5: Motor",
+    "type": "scenario",
+    "question": "A team is specifying the physical dimensions of a public ticket kiosk that adults of all builds will use. They have a manufacturer drawing of an \"average user\" standing upright at the screen. How should they set the dimensions?",
+    "options": [
+      "Design for the 5th to 95th percentile and check how people really stand",
+      "Design for the 50th percentile and accept the drawing's upright posture",
+      "Design for the 25th to 75th percentile and check how people really stand",
+      "Design for the 5th to 95th percentile and accept the drawing's posture"
+    ],
+    "answer": 0,
+    "explanation": "Anthropometric guidance is to look up body dimensions and design for the 5th to 95th percentile, or more if the stakes are high. Measurements must also reflect how people actually position themselves rather than an idealised diagram.",
+    "distractorNotes": [
+      "",
+      "Designing for the average excludes large parts of the population, and diagrams may not reflect real posture.",
+      "This range is too narrow; the stated standard is the 5th to 95th percentile, or wider when stakes are high.",
+      "The range is right, but the material warns that diagrams may not match users' actual physical positions."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "254-257"
+    }
+  },
+  {
+    "id": "UXF-042",
+    "module": "UXF",
+    "section": "Section 6: Know Thy User",
+    "type": "factual",
+    "question": "How does a user profile differ from a persona?",
+    "options": [
+      "It adds a fictional name, photograph and personal back-story",
+      "It adds the high-level organisational objectives and business goals for the project",
+      "It adds the physical and social setting in which users operate",
+      "It adds aggregate data such as demographics, mental models and skills"
+    ],
+    "answer": 3,
+    "explanation": "A persona is the story-level picture of a user. A user profile contains more: aggregate data including demographics, mental models, skills, knowledge and cultural aspects of the segment.",
+    "distractorNotes": [
+      "These are the story-level features of a persona itself, not what the profile adds.",
+      "That describes the Executive Intent object, not a user profile.",
+      "That describes the Environments object in the set of UX objects.",
+      ""
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "268"
+    }
+  },
+  {
+    "id": "UXF-043",
+    "module": "UXF",
+    "section": "Section 6: Know Thy User",
+    "type": "factual",
+    "question": "Among the eleven types of UX objects, what is an \"artifact\"?",
+    "options": [
+      "A standard screen type or pattern used across designs",
+      "A tool or object of interest that you are not designing",
+      "A description of activities completed by one or more users",
+      "A specification for something that the team is designing"
+    ],
+    "answer": 1,
+    "explanation": "Artifacts describe tools or interesting objects in the user's world that are outside what the team is designing. The other object types include projects, UX specifications, executive intent, needs and opportunities, user profiles, scenarios, environments, UX methods, UI standards, and tools/research/training.",
+    "distractorNotes": [
+      "This is the definition of UI Standards.",
+      "",
+      "This is the definition of Scenarios.",
+      "This is the definition of UX Specifications; artifacts are explicitly things you are not designing."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "269-270"
+    }
+  },
+  {
+    "id": "UXF-044",
+    "module": "UXF",
+    "section": "Section 6: Know Thy User",
+    "type": "factual",
+    "question": "In the accessibility checklist organised by interaction style, which requirement relates to magnification?",
+    "options": [
+      "All functionality can be operated by keyboard without focus traps",
+      "All non-text content is provided with an equivalent alternative",
+      "Content can be zoomed to 200% without losing content or function",
+      "Content can be read and acted upon without restrictive time limits"
+    ],
+    "answer": 2,
+    "explanation": "The magnification group asks that effects of an action appear near the focus, that text has decent contrast, that zooming to 200% loses nothing, and that images are not used for text except logos. Other groups cover keyboard use, screen readers, and deafness and cognitive issues.",
+    "distractorNotes": [
+      "These are keyboard-use checks, not magnification checks.",
+      "This is a screen-reader check (WCAG 1.1.1).",
+      "",
+      "This appears under the deafness and cognitive group of checks."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "278"
+    }
+  },
+  {
+    "id": "UXF-045",
+    "module": "UXF",
+    "section": "Section 6: Know Thy User",
+    "type": "scenario",
+    "question": "A UX team starts work on a health-insurance portal. The marketing department hands over its customer segments and survey research and suggests no further research is needed. How should the UX team proceed?",
+    "options": [
+      "Adopt the marketing segments as given and move directly into design",
+      "Set the marketing segments aside and build new ones from first principles",
+      "Merge the marketing segments into one general user to simplify design",
+      "Start from the marketing segments, then adapt them and add UX research"
+    ],
+    "answer": 3,
+    "explanation": "Marketing usually supplies an initial set of segments, which UX may need to modify or expand. UX practitioners need more and different data than market research provides, so they should take in everything marketing offers and then do their own research.",
+    "distractorNotes": [
+      "Marketing research does not supply all the data UX needs; serious UX research is still expected.",
+      "Marketing normally provides the initial set, which should be taken on board rather than discarded.",
+      "The guidance is to know target segments and tailor the design to specific types of people.",
+      ""
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "266, 281"
+    }
+  },
+  {
+    "id": "UXF-046",
+    "module": "UXF",
+    "section": "Section 7: Research",
+    "type": "factual",
+    "question": "Which bias is the tendency of survey respondents to agree with statements, especially when in doubt?",
+    "options": [
+      "Acquiescence bias",
+      "Social desirability bias",
+      "Recall bias",
+      "Confirmation bias"
+    ],
+    "answer": 0,
+    "explanation": "Acquiescence, or \"yea-saying\", is a form of response bias in which respondents lean toward agreeing or giving positive answers. It differs from social desirability bias, which is driven by wanting to look good to others.",
+    "distractorNotes": [
+      "",
+      "This is answering so as to be viewed favourably, by over-reporting good or under-reporting undesirable behaviour.",
+      "This arises in the question itself, from relying on respondents remembering earlier events correctly.",
+      "This is interpreting information to fit existing beliefs; it is a memory and reasoning bias, not a survey-answering pattern."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "291"
+    }
+  },
+  {
+    "id": "UXF-047",
+    "module": "UXF",
+    "section": "Section 7: Research",
+    "type": "factual",
+    "question": "At a significance threshold of p = .05, how often would a study produce its result through random chance alone?",
+    "options": [
+      "One study in 5",
+      "One study in 50",
+      "One study in 20",
+      "One study in 100"
+    ],
+    "answer": 2,
+    "explanation": "Most psychologists treat p < .05 as statistically significant, which still means one study in twenty is just chance. For high-stakes work a lower tolerance such as p < .01 is advised, and statistical significance does not by itself mean the effect matters.",
+    "distractorNotes": [
+      "That would correspond to p = .20, far looser than the conventional threshold.",
+      "That would correspond to p = .02, not .05.",
+      "",
+      "That corresponds to p = .01, the stricter level suggested for high-stakes studies."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "305"
+    }
+  },
+  {
+    "id": "UXF-048",
+    "module": "UXF",
+    "section": "Section 7: Research",
+    "type": "scenario",
+    "question": "A call centre repaints its walls red and agent productivity rises for a few weeks. Later it repaints them green and productivity rises again. A manager concludes that wall colour drives productivity. What is the more likely explanation?",
+    "options": [
+      "The Yerkes-Dodson Law: both colours raised the agents' arousal to the optimal level",
+      "The Hawthorne effect: any change has a temporary effect because attention is paid",
+      "The Stroop effect: the colours no longer conflicted with their meaning",
+      "The Zeigarnik effect: the unfinished repainting kept agents more alert"
+    ],
+    "answer": 1,
+    "explanation": "The Hawthorne effect is that any change will, at least temporarily, improve performance simply because people are being paid attention to. It is a threat to validity: the study may be measuring the attention rather than the variable of interest.",
+    "distractorNotes": [
+      "This would need evidence about arousal levels; the pattern of any change helping briefly is the signature of another effect.",
+      "",
+      "The Stroop effect concerns interference between a colour and a conflicting meaning, not workplace productivity.",
+      "This effect is about remembering incomplete tasks and has nothing to do with responses to being studied."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "297-298"
+    }
+  },
+  {
+    "id": "UXF-049",
+    "module": "UXF",
+    "section": "Section 7: Research",
+    "type": "scenario",
+    "question": "An A/B test with several hundred thousand visitors shows the new checkout is faster than the old one at p < .0001. The actual difference is a few hundredths of a second per order. How should the team interpret this?",
+    "options": [
+      "The difference is real but may be too small to matter to users in practice",
+      "The difference is large, because a very small p value means a big effect",
+      "The difference is unreliable, because p must be above .05 to be significant",
+      "The difference is causal proof that the new layout improves satisfaction"
+    ],
+    "answer": 0,
+    "explanation": "A tiny p value says the result is very unlikely to be random chance. It does not say the effect is large; statistical significance may not mean practical significance, so the size of the difference still has to be judged.",
+    "distractorNotes": [
+      "",
+      "A p value expresses how unlikely chance is, not how big or important the difference is.",
+      "Significance requires p below .05; p < .0001 is strongly significant.",
+      "The test measured time, not satisfaction, and significance alone does not establish importance."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "302-305"
+    }
+  },
+  {
+    "id": "UXF-050",
+    "module": "UXF",
+    "section": "Section 8: Summary",
+    "type": "factual",
+    "question": "In the VIMM system, what is the design goal attached to the Intellectual component?",
+    "options": [
+      "Optimise visual comprehension",
+      "Simplify the decision making",
+      "Minimise the memory load",
+      "Minimise movement time and interactions"
+    ],
+    "answer": 1,
+    "explanation": "VIMM pairs each human capability with a goal: Visual - optimise visual comprehension; Intellectual - simplify decision making; Memory - minimise memory load; Motor - minimise movement time and interactions. The course closes by restating it as the core model to carry forward.",
+    "distractorNotes": [
+      "This is the goal of the Visual component.",
+      "",
+      "This is the goal of the Memory component.",
+      "This is the goal of the Motor component."
+    ],
+    "source": {
+      "doc": "UXF Participant Manual",
+      "pages": "323"
+    }
+  }
+]
