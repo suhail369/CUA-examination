@@ -6,6 +6,8 @@
  *
  *   node build.js          validate + bundle
  *   node build.js --check  validate only
+ *   node build.js --dist   validate + bundle + write a deploy-ready dist/ folder
+ *                          (only the files the browser needs – no source JSON or scripts)
  */
 'use strict';
 const fs = require('fs');
@@ -106,6 +108,20 @@ if (process.argv.indexOf('--check') === -1) {
     'window.CUA_DATA = ' + JSON.stringify({ builtAt: new Date().toISOString(), questions: questions, kb: kb }) + ';\n';
   fs.writeFileSync(path.join(ROOT, 'data', 'bank.js'), out);
   console.log('\nWrote data/bank.js – ' + questions.length + ' questions, ' + kb.length + ' knowledge-base modules.');
+
+  if (process.argv.indexOf('--dist') !== -1) {
+    const DIST = path.join(ROOT, 'dist');
+    const FILES = ['index.html', 'styles.css', 'app.js', 'data/bank.js'];
+    fs.rmSync(DIST, { recursive: true, force: true });
+    FILES.forEach(function (f) {
+      fs.mkdirSync(path.dirname(path.join(DIST, f)), { recursive: true });
+      fs.copyFileSync(path.join(ROOT, f), path.join(DIST, f));
+    });
+    // Keep the site out of search engines (Netlify sites are public by default).
+    fs.writeFileSync(path.join(DIST, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
+    const size = FILES.reduce(function (n, f) { return n + fs.statSync(path.join(DIST, f)).size; }, 0);
+    console.log('Wrote dist/ – ' + (FILES.length + 1) + ' files, ' + Math.round(size / 1024) + ' KB. Deploy this folder.');
+  }
 } else {
   console.log('\nOK – ' + questions.length + ' questions valid.');
 }

@@ -1,0 +1,14 @@
+# Netlify config – used when the site is deployed from the GitHub repo.
+# No dependencies to install: Netlify runs the build script with its default Node.
+[build]
+  command = "node build.js --dist"
+  publish = "dist"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Personal study site: keep it out of search engines.
+    X-Robots-Tag = "noindex, nofollow"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    X-Frame-Options = "DENY"
